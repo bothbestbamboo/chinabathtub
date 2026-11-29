@@ -12,8 +12,6 @@ Choose a **shower enclosure** if complete water containment, warm air retention,
 
 Although homeowners and remodelers often use these terms interchangeably, a shower enclosure and a shower screen solve two distinct architectural problems. One creates a sealed micro-climate inside the bathroom; the other acts as a splash baffle that preserves open floor sightlines. Comparing their structural specs, drainage rules, hardware wear, and installation tolerances makes the right choice clear before tile work even begins.
 
-![Modern frameless shower enclosure and walk-in shower screen side-by-side layout](@assets/images/blog/20261128-shower-enclosure-vs-shower-screen.jpg)
-
 ## Core Structural Differences and Technical Specifications
 
 A shower enclosure is a multi-panel glass structure with an operable hinged, pivot, or sliding door that seals the wet area on all sides, whereas a shower screen is a single fixed or hinged glass panel that leaves at least one entry side open.
