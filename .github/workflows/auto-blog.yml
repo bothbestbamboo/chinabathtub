@@ -40,7 +40,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "没有新生成的博文需要提交"
           else
-            git commit -m "chore(blog): auto-publish new post [skip ci]"
+            git commit -m "chore(blog): auto-publish new post"
             git pull --rebase origin main || git pull --rebase origin master
             git push
           fi
