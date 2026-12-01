@@ -41,3 +41,41 @@ Wide 16:9 photorealistic bathroom installation planning mockup, floor plan outli
 ```
 
 ---
+## Measure Your Bathroom for a Perfect-Fit Shower Room: Precision Sizing & Layout Rules
+- **发布时间**: 2026-12-01T16:18:02.202Z
+- **生成模型**: `${actualUsedModel}`
+- **文章 Slug**: `measure-bathroom-perfect-fit-shower-room`
+- **图片总计**: 1 张封面图 + 3 张正文配图（全部为 16:9）
+
+### 封面图（仅用于 Frontmatter，不进正文）：`${post.coverImage.filename}`
+- **保存路径**: `src/assets/images/blog/measure-bathroom-perfect-fit-shower-room.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Architectural interior photography of a modern luxury tiled bathroom during final pre-installation inspection, a laser distance meter resting on a honed travertine shower curb casting a crisp red laser line across matte porcelain wall tiles, a brushed stainless steel shower enclosure frame sample and brass caliper nearby, soft natural daylight streaming through a frosted window, subtle laser-etched 'XC Bath' emblem on the lower corner of a wall-mounted frameless mirror, 16:9 aspect ratio, ultra-sharp editorial interior photography.
+```
+
+### 正文配图 1：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Laser distance meter and spirit level checking wall plumb inside a tiled shower alcove](@assets/images/blog/laser-measuring-shower-alcove-plumb-check.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Close-up editorial photograph of a finished ceramic-tiled shower alcove showing a professional anodized aluminum spirit level held vertically against the left tile wall alongside a digital laser distance meter projecting a red dot onto the opposite wall, crisp grout lines, stainless steel linear floor drain visible at the base, subtle brushed metal 'ChinaBathtub' specification tag resting on the shower curb, natural warm lighting, 16:9 aspect ratio.
+```
+
+### 正文配图 2：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Three-quarter architectural bathroom visualization showing hinged shower door swing radius and vanity clearance](@assets/images/blog/shower-door-swing-clearance-layout-comparison.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Clean architectural 3D interior visualization of a compact modern bathroom from a high three-quarter angle, showing a frameless glass shower room beside a floating timber vanity and wall-hung toilet, translucent amber arc lines indicating the outward hinged door swing clearance zone next to the vanity edge, brushed nickel hardware, subtle 'XC Bath' architectural plaque mounted neatly on the tiled wall, realistic daylighting, 16:9 aspect ratio.
+```
+
+### 正文配图 3：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Close-up detail of 10mm frameless tempered glass seated on a sloped stone shower curb with bottom sweep seal](@assets/images/blog/frameless-tempered-glass-curb-seal-detail.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Macro architectural product photograph focusing on the lower corner of a 10mm clear tempered glass shower panel seated on a honed basalt stone curb with a brushed stainless steel U-channel and translucent bottom water sweep seal, subtle laser-etched 'XC Bath' mark on the lower glass corner, crisp studio lighting, shallow depth of field, 16:9 aspect ratio.
+```
+
+---
