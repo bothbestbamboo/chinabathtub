@@ -5,7 +5,7 @@ author: "XC Bath"
 date: 2026-11-29T08:30:00.000Z
 image: "@assets/images/blog/20261129-led-mirror-bathroom-vanity.jpg"
 imageAlt: "LED Mirror Bathroom Vanity Installed Above Modern Floating Cabinet"
-isFeatured: false
+isFeatured: true
 ---
 
 Upgrading to an LED mirror bathroom vanity is worth the extra hardware cost for most bathroom remodels. While a quality integrated LED mirror costs $120 to $350 more than a plain framed mirror, it eliminates the need to buy and wire separate wall sconces. When hardware, electrical rough-in labor, and 10-year energy consumption are calculated together, an LED vanity mirror typically saves $90 to $220 over a traditional mirror-and-sconce setup while delivering shadow-free facial lighting and built-in anti-fog performance.
