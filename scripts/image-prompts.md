@@ -117,3 +117,41 @@ A 16:9 wide architectural shot of a contemporary tropical wet-room bathroom feat
 ```
 
 ---
+## Freestanding Bathtub Sizes Explained: Dimensions, Clearances, and Fit
+- **发布时间**: 2026-12-02T21:45:04.497Z
+- **生成模型**: `${actualUsedModel}`
+- **文章 Slug**: `freestanding-bathtub-sizes-dimensions-fit`
+- **图片总计**: 1 张封面图 + 3 张正文配图（全部为 16:9）
+
+### 封面图（仅用于 Frontmatter，不进正文）：`${post.coverImage.filename}`
+- **保存路径**: `src/assets/images/blog/freestanding-bathtub-sizes-dimensions-fit.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+16:9 architectural photography of a serene, high-end contemporary bathroom showroom displaying three white freestanding bathtubs in compact, standard, and oversized silhouettes arranged side by side on honed travertine flooring. Soft morning daylight enters through floor-to-ceiling black steel-framed windows. Subtle brushed brass plaque mounted on the travertine wall in the background cleanly engraved with 'XC Bath'. Crisp focus, natural shadows, realistic material textures, ultra-detailed interior design.
+```
+
+### 正文配图 1：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Architect inspecting freestanding bathtub length, width, and soaking depth measurements in a design studio](@assets/images/blog/freestanding-bathtub-dimensions-chart.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+16:9 editorial photograph inside a modern sanitary ware engineering studio showing a matte white oval freestanding bathtub next to a clean architectural blueprint board illustrating length, width, and soaking depth callouts. A brass laser tape measure rests on the tub rim, and a subtle anodized metal product badge on the tub base reads 'ChinaBathtub'. Bright neutral studio lighting, photorealistic, sharp detail.
+```
+
+### 正文配图 2：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Modern bathroom layout demonstrating proper wall perimeter clearance and floor-mounted tub filler spacing](@assets/images/blog/freestanding-bathtub-clearance-layout.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+16:9 wide-angle architectural interior photo of a minimalist master bathroom featuring a sculptural freestanding soaking tub positioned six inches away from a textured limestone accent wall, paired with a brushed nickel floor-mounted tub filler. A recessed mirror corner in the background carries a subtle laser-etched 'XC Bath' mark. Warm architectural lighting, clean sightlines, photorealistic rendering.
+```
+
+### 正文配图 3：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Close-up architectural view of a thick-walled stone resin freestanding bathtub rim and overflow slot](@assets/images/blog/stone-resin-bathtub-rim-thickness.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+16:9 macro architectural photograph highlighting the smooth, solid-surface rim profile and integrated slotted overflow of a matte white stone resin freestanding bathtub. Natural water droplets rest near the edge, while a subtle brushed stainless steel showroom tag on the adjacent wooden vanity bench reads 'ChinaBathtub'. Soft directional lighting emphasizing surface density and precision craftsmanship.
+```
+
+---
