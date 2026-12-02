@@ -79,3 +79,41 @@ Macro architectural product photograph focusing on the lower corner of a 10mm cl
 ```
 
 ---
+## Most Durable Bathroom Cabinet Materials for Humid Climates: Performance & Lifespan
+- **发布时间**: 2026-12-02T00:00:59.305Z
+- **生成模型**: `${actualUsedModel}`
+- **文章 Slug**: `durable-bathroom-cabinet-materials-humid-climates`
+- **图片总计**: 1 张封面图 + 3 张正文配图（全部为 16:9）
+
+### 封面图（仅用于 Frontmatter，不进正文）：`${post.coverImage.filename}`
+- **保存路径**: `src/assets/images/blog/durable-bathroom-cabinet-materials-humid-climates.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+A wide-angle 16:9 architectural photograph of a luxury humid-climate bathroom interior featuring a floating vanity crafted from dark walnut-veneered marine-grade plywood and brushed 304 stainless steel accents beside a matte white freestanding soaking tub. Soft morning steam and natural diffused daylight stream through louvered teak shutters, highlighting condensation-free cabinet surfaces and precision mitered joints. A small brushed brass plaque subtly engraved with 'XC Bath' is mounted cleanly on the lower side panel of the vanity. Ultra-realistic architectural digest style, crisp material textures, shallow depth of field, 8k resolution, 16:9 aspect ratio.
+```
+
+### 正文配图 1：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Cross-section samples of marine-grade plywood, high-density PVC foam board, aluminum honeycomb, and teak wood in a bathroom showroom](@assets/images/blog/bathroom-cabinet-moisture-resistant-materials-cross-section.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+A 16:9 macro studio photograph showing four precision-cut architectural material cross-section blocks arranged neatly on a warm travertine stone surface: 13-ply WBP marine-grade birch plywood, closed-cell high-density white PVC foam board, anodized aluminum honeycomb composite with sintered stone top, and kiln-dried solid teak hardwood. Subtle moisture droplets rest on the stone surface to demonstrate waterproof testing. A clean matte black architectural display tag in the corner features subtle laser-etched silver lettering reading 'ChinaBathtub'. Crisp industrial design photography, neutral studio lighting, sharp focus on edge layers and core density, 16:9 aspect ratio.
+```
+
+### 正文配图 2：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Close-up of PUR edge-banded marine-grade plywood bathroom cabinet frame with 304 stainless steel soft-close hinge](@assets/images/blog/marine-grade-plywood-vanity-joinery-detail.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+A 16:9 detailed interior joinery photograph looking inside an open luxury bathroom vanity drawer and cabinet carcass made of multi-layer birch marine plywood with seamless PUR waterproof edge banding. A heavy-duty brushed 304 stainless steel concealed soft-close hinge is mounted cleanly onto the cabinet wall, with 'XC Bath' finely laser-etched onto the stainless steel hinge cup cover. Warm recessed LED cabinet lighting illuminates the fine wood grain and zero-gap adhesive seam. Authentic high-end millwork photography, crisp detail, 16:9 aspect ratio.
+```
+
+### 正文配图 3：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Floating aluminum-core and sintered stone bathroom cabinet installed in a tropical wet-room bathroom](@assets/images/blog/waterproof-floating-vanity-humid-bathroom.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+A 16:9 wide architectural shot of a contemporary tropical wet-room bathroom featuring a wall-hung floating vanity constructed with a charcoal anodized aluminum frame and matte porcelain sintered stone fronts, positioned next to a frameless glass walk-in rainfall shower. Lush tropical foliage is visible outside a misted window, indicating high ambient humidity. In the bottom right corner of the backlit vanity mirror, a minimalist frosted white monogram logo reading 'ChinaBathtub' is subtly etched into the glass. Clean contemporary design, natural stone textures, realistic reflections, 16:9 aspect ratio.
+```
+
+---
