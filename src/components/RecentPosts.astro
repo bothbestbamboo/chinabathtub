@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import { Picture } from "astro:assets";
 import { formatDate } from "@js/utils";
 
 const allPosts = await getCollection("blog");
@@ -37,22 +38,34 @@ const recentPosts = allPosts
 			{
 				recentPosts.map((post) => {
 					const formattedDate = post.data.date ? formatDate(post.data.date) : "";
-					const imageSrc = post.data.image
-						? typeof post.data.image === "object"
-							? post.data.image.src
-							: post.data.image
-						: "/assets/images/default-blog.jpg";
+					const isAssetImage = post.data.image && typeof post.data.image === "object";
+					const fallbackSrc =
+						typeof post.data.image === "string"
+							? post.data.image
+							: "/assets/images/default-blog.jpg";
 
 					return (
 						<article class="blog-card">
 							<div class="image-wrapper">
 								<a href={`/news/${post.id}/`}>
-									<img
-										src={imageSrc}
-										alt={post.data.imageAlt || post.data.title}
-										loading="lazy"
-										decoding="async"
-									/>
+									{isAssetImage ? (
+										<Picture
+											pictureAttributes={{ class: "card-picture" }}
+											src={post.data.image}
+											quality="mid"
+											formats={["avif", "webp"]}
+											alt={post.data.imageAlt || post.data.title}
+											loading="lazy"
+											decoding="async"
+										/>
+									) : (
+										<img
+											src={fallbackSrc}
+											alt={post.data.imageAlt || post.data.title}
+											loading="lazy"
+											decoding="async"
+										/>
+									)}
 								</a>
 							</div>
 
@@ -224,9 +237,18 @@ const recentPosts = allPosts
 			border-radius: 12px;
 			margin-bottom: (16/16rem);
 
+			a,
+			.card-picture {
+				display: block;
+				width: 100%;
+				height: 100%;
+			}
+
 			img {
 				width: 100%;
 				height: 100%;
+				max-width: 100%;
+				display: block;
 				object-fit: cover;
 				transition: transform 0.3s ease;
 			}
