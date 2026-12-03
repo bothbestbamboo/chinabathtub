@@ -277,9 +277,18 @@ function createUniqueImageFromPlaceholder(desiredSlug) {
   const files = fs.readdirSync(IMAGES_DIR);
   const placeholderFile = files.find((f) => f.toLowerCase() === 'placeholder.jpg');
 
-  if (placeholderFile) {
-    fs.copyFileSync(path.join(IMAGES_DIR, placeholderFile), targetPath);
-    console.log(`[图片占位] 已复制 ${placeholderFile} -> ${targetFilename}`);
+    if (placeholderFile) {
+    const sourcePath = path.join(IMAGES_DIR, placeholderFile);
+    
+    // 1. 读取原文件内容并写入新文件
+    const buffer = fs.readFileSync(sourcePath);
+    fs.writeFileSync(targetPath, buffer);
+    
+    // 2. 强制将文件的访问时间和修改时间更新为当前时间
+    const now = new Date();
+    fs.utimesSync(targetPath, now, now);
+    
+    console.log(`[图片占位] 已创建全新占位图 ${placeholderFile} -> ${targetFilename}`);
   } else {
     console.warn(
       `[警告] 未在 ${IMAGES_DIR} 找到 placeholder.jpg 或 placeholder.JPG，请确保手动放入占位图！`
