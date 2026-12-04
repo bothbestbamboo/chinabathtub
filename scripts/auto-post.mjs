@@ -258,6 +258,43 @@ function toSafeSlug(raw, fallback = 'bathroom-guide') {
   return cleaned || fallback;
 }
 
+// 清除 JPEG 中的 EXIF 元数据（APP1 区块），避免 Windows 优先显示旧的“拍摄日期”
+function stripJpegExif(buffer) {
+  if (buffer.length < 2 || buffer[0] !== 0xff || buffer[1] !== 0xd8) {
+    return buffer; // 非标准 JPEG 原样返回
+  }
+
+  const chunks = [buffer.subarray(0, 2)]; // 保留 JPEG 文件头 (FF D8)
+  let offset = 2;
+
+  while (offset < buffer.length) {
+    if (buffer[offset] !== 0xff) {
+      chunks.push(buffer.subarray(offset));
+      break;
+    }
+
+    const marker = buffer[offset + 1];
+
+    // 遇到图像数据开始 (FF DA) 或文件结束 (FF D9)，保留剩余全部数据
+    if (marker === 0xda || marker === 0xd9) {
+      chunks.push(buffer.subarray(offset));
+      break;
+    }
+
+    const segmentLength = buffer.readUInt16BE(offset + 2);
+    const nextOffset = offset + 2 + segmentLength;
+
+    // 跳过 APP1 (FF E1，存放 EXIF 拍摄日期的区块)
+    if (marker !== 0xe1) {
+      chunks.push(buffer.subarray(offset, nextOffset));
+    }
+
+    offset = nextOffset;
+  }
+
+  return Buffer.concat(chunks);
+}
+
 function createUniqueImageFromPlaceholder(desiredSlug) {
   let candidateSlug = toSafeSlug(desiredSlug);
   let targetFilename = `${candidateSlug}.jpg`;
@@ -277,17 +314,18 @@ function createUniqueImageFromPlaceholder(desiredSlug) {
   const files = fs.readdirSync(IMAGES_DIR);
   const placeholderFile = files.find((f) => f.toLowerCase() === 'placeholder.jpg');
 
-    if (placeholderFile) {
+  if (placeholderFile) {
     const sourcePath = path.join(IMAGES_DIR, placeholderFile);
-    
-    // 1. 读取原文件内容并写入新文件
-    const buffer = fs.readFileSync(sourcePath);
-    fs.writeFileSync(targetPath, buffer);
-    
+
+    // 1. 读取原文件内容并剥离旧 EXIF 拍摄日期，再写入新文件
+    const rawBuffer = fs.readFileSync(sourcePath);
+    const cleanBuffer = stripJpegExif(rawBuffer);
+    fs.writeFileSync(targetPath, cleanBuffer);
+
     // 2. 强制将文件的访问时间和修改时间更新为当前时间
     const now = new Date();
     fs.utimesSync(targetPath, now, now);
-    
+
     console.log(`[图片占位] 已创建全新占位图 ${placeholderFile} -> ${targetFilename}`);
   } else {
     console.warn(
