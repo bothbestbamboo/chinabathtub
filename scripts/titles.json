@@ -30,10 +30,10 @@
     "model": "deepseek-flash"
   },
   {
-    "title": "Acrylic vs. Solid Surface Freestanding Bathtubs: Which Is Better?",
-    "slug": "",
-    "published": false,
-    "model": ""
+    "title": "Acrylic vs. Solid Surface Freestanding Bathtubs: Material & Performance Guide",
+    "slug": "acrylic-vs-solid-surface-freestanding-bathtubs",
+    "published": true,
+    "model": "gemini-4-hydrogen"
   },
   {
     "title": "Cast Iron vs. Acrylic Drop-In Bathtubs: Pros, Cons, and Lifespan",
