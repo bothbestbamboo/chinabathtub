@@ -42,10 +42,10 @@
     "model": "gemini-3.8-flash"
   },
   {
-    "title": "Floor-Mounted Freestanding Bathtub Faucets: Valve and Rough-In",
-    "slug": "",
-    "published": false,
-    "model": ""
+    "title": "Floor-Mounted Freestanding Bathtub Faucets: Valve and Rough-In Engineering Specs",
+    "slug": "floor-mounted-freestanding-bathtub-faucets-valve-rough-in",
+    "published": true,
+    "model": "gemini-4-hydrogen"
   },
   {
     "title": "Wall-Hung Toilets and Concealed Cisterns: Frame and Load Guide",
