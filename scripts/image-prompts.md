@@ -43,3 +43,41 @@ Clean architectural interior photograph, 16:9 aspect ratio, angled close-up of a
 ```
 
 ---
+## Wall-Hung Toilets and Concealed Cisterns: Frame and Load Capacity Guide
+- **发布时间**: 2026-12-09T11:44:34.235Z
+- **生成模型**: `${actualUsedModel}`
+- **文章 Slug**: `wall-hung-toilets-concealed-cisterns-frame-load-capacity-guide`
+- **图片总计**: 1 张封面图 + 3 张正文配图（全部为 16:9）
+
+### 封面图（仅用于 Frontmatter，不进正文）：`${post.coverImage.filename}`
+- **保存路径**: `src/assets/images/blog/wall-hung-toilets-concealed-cisterns-frame-load-capacity-guide.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic architectural interior cover image, 16:9 aspect ratio, modern bathroom with a wall-hung toilet mounted on a floating tiled wall, a clean cutaway section revealing a galvanized steel carrier frame and concealed cistern inside the wall cavity, warm neutral lighting, crisp shadows, large-format stone tiles, subtle brushed metal showroom plaque on the wall reading XC Bath in small elegant letters, premium sanitary ware catalog style, no people, no text overlays except the plaque, highly detailed, realistic materials.
+```
+
+### 正文配图 1：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Cutaway view of a wall-hung toilet steel carrier frame showing load path to wall and floor](@assets/images/blog/wall-hung-toilet-carrier-frame-load-path-cutaway.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic technical showroom cutaway image, 16:9 aspect ratio, wall-hung toilet carrier frame made of powder-coated steel anchored to a concrete structural wall and floor, visible adjustable feet with lock nuts, threaded pan fixings, concealed cistern positioned inside the frame, subtle load arrows and clean engineering display lighting, small laser-etched XC Bath logo on the frame upright, neutral gray and white background, high detail, no people, no oversized text.
+```
+
+### 正文配图 2：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Concealed cistern inside a wall frame with flush plate removed for service access](@assets/images/blog/concealed-cistern-flush-plate-service-access.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic close-up image, 16:9 aspect ratio, concealed cistern installed inside a steel carrier frame behind a tiled bathroom wall, flush plate removed to show the inlet valve, float, and dual-flush valve through a rectangular service opening, clean hands-free access zone, small subtle ChinaBathtub logo printed on the cistern body label, realistic tile edges and sealed pipe entries, crisp showroom lighting, no people, no oversized text.
+```
+
+### 正文配图 3：`${img.filename}`
+- **保存路径**: `src/assets/images/blog/${img.filename}`
+- **正文嵌入代码**: `![Installer checking a wall-hung toilet frame with a spirit level before closing the wall](@assets/images/blog/wall-hung-toilet-installation-load-test-commissioning.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic installation scene, 16:9 aspect ratio, professional bathroom installer using a spirit level and torque wrench on a wall-hung toilet carrier frame before wall closure, concealed cistern connected with inlet and soil pipe, clean construction site with protective floor covering, small XC Bath branding badge on the frame crossbar, realistic tools, natural work light, high detail, no people faces visible, no oversized text.
+```
+
+---

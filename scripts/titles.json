@@ -48,10 +48,10 @@
     "model": "gemini-4-hydrogen"
   },
   {
-    "title": "Wall-Hung Toilets and Concealed Cisterns: Frame and Load Guide",
-    "slug": "",
-    "published": false,
-    "model": ""
+    "title": "Wall-Hung Toilets and Concealed Cisterns: Frame and Load Capacity Guide",
+    "slug": "wall-hung-toilets-concealed-cisterns-frame-load-capacity-guide",
+    "published": true,
+    "model": "deepseek-flash"
   },
   {
     "title": "How to Descale Shower Glass and Faucets in Hard Water Regions",
