@@ -66,10 +66,10 @@
     "model": "deepseek-flash"
   },
   {
-    "title": "Frameless vs. Semi-Frameless Shower Enclosures: Glass & Hardware",
-    "slug": "",
-    "published": false,
-    "model": ""
+    "title": "Frameless vs. Semi-Frameless Shower Enclosures: Glass & Hardware Comparison",
+    "slug": "frameless-vs-semi-frameless-shower-enclosures-glass-hardware",
+    "published": true,
+    "model": "gemini-4-hydrogen"
   },
   {
     "title": "Thermostatic Shower Mixer Valves: Temperature Control and Setup",
