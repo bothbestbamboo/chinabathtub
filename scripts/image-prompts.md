@@ -118,3 +118,25 @@ High-resolution commercial product and engineering photograph in 16:9 aspect rat
 ```
 
 ---
+## Optimized title with core keywords at the very beginning
+- **发布时间**: 2026-12-13T08:55:29.729Z
+- **生成模型**: `gemini-web-account`
+- **文章 Slug**: `keyword-rich-article-slug`
+- **图片总计**: 1 张封面图 + 1 张正文配图（全部为 16:9）
+
+### 封面图（仅用于 Frontmatter，不进正文）：`keyword-rich-article-slug.jpg`
+- **保存路径**: `src/assets/images/blog/keyword-rich-article-slug.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Detailed English 16:9 cover image prompt including XC Bath or ChinaBathtub branding
+```
+
+### 正文配图 1：`keyword-rich-inline-image-1-slug.jpg`
+- **保存路径**: `src/assets/images/blog/keyword-rich-inline-image-1-slug.jpg`
+- **正文嵌入代码**: `![Descriptive alt text for inline image 1](@assets/images/blog/keyword-rich-inline-image-1-slug.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Detailed English 16:9 image prompt for inline image 1 including XC Bath or ChinaBathtub branding
+```
+
+---

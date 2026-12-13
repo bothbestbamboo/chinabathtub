@@ -84,10 +84,10 @@
     "model": "gemini-web-account"
   },
   {
-    "title": "Subfloor Reinforcement for Heavy Stone and Cast Iron Bathtubs",
-    "slug": "",
-    "published": false,
-    "model": ""
+    "title": "Optimized title with core keywords at the very beginning",
+    "slug": "keyword-rich-article-slug",
+    "published": true,
+    "model": "gemini-web-account"
   },
   {
     "title": "PVC vs. Plywood Bathroom Vanities in High-Humidity Climates",
