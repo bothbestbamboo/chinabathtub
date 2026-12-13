@@ -118,25 +118,42 @@ High-resolution commercial product and engineering photograph in 16:9 aspect rat
 ```
 
 ---
-## Optimized title with core keywords at the very beginning
-- **发布时间**: 2026-12-13T08:55:29.729Z
-- **生成模型**: `gemini-web-account`
-- **文章 Slug**: `keyword-rich-article-slug`
-- **图片总计**: 1 张封面图 + 1 张正文配图（全部为 16:9）
 
-### 封面图（仅用于 Frontmatter，不进正文）：`keyword-rich-article-slug.jpg`
-- **保存路径**: `src/assets/images/blog/keyword-rich-article-slug.jpg`
+## Subfloor Reinforcement for Heavy Stone and Cast Iron Bathtubs: Load Limits & Framing Guide
+- **发布时间**: 2026-12-13T09:06:48.066Z
+- **生成模型**: `gemini-web-account`
+- **文章 Slug**: `subfloor-reinforcement-heavy-stone-cast-iron-bathtubs`
+- **图片总计**: 1 张封面图 + 3 张正文配图（全部为 16:9）
+
+### 封面图（仅用于 Frontmatter，不进正文）：`subfloor-reinforcement-heavy-stone-cast-iron-bathtubs.jpg`
+- **保存路径**: `src/assets/images/blog/subfloor-reinforcement-heavy-stone-cast-iron-bathtubs.jpg`
 - **英文生图提示词 (16:9)**:
 ```text
-Detailed English 16:9 cover image prompt including XC Bath or ChinaBathtub branding
+Photorealistic 16:9 architectural cutaway rendering of a modern luxury bathroom renovation showing a heavy matte white freestanding stone soaking bathtub positioned over an exposed, newly reinforced wood-framed subfloor. Sistered Douglas fir joists, solid timber cross-blocking, steel structural brackets, and thick exterior-grade tongue-and-groove plywood decking are clearly visible beneath large-format porcelain floor tile. Crisp natural daylight enters from a tall side window. A subtle brushed stainless steel architectural specification plaque delicately laser-etched with the 'XC Bath' logo sits neatly on the edge of the marble vanity ledge in the background. Editorial architectural photography style, ultra-sharp wood grain and honed stone textures, balanced framing, 16:9 aspect ratio.
 ```
 
-### 正文配图 1：`keyword-rich-inline-image-1-slug.jpg`
-- **保存路径**: `src/assets/images/blog/keyword-rich-inline-image-1-slug.jpg`
-- **正文嵌入代码**: `![Descriptive alt text for inline image 1](@assets/images/blog/keyword-rich-inline-image-1-slug.jpg)`
+### 正文配图 1：`heavy-bathtub-floor-load-distribution-comparison.jpg`
+- **保存路径**: `src/assets/images/blog/heavy-bathtub-floor-load-distribution-comparison.jpg`
+- **正文嵌入代码**: `![Architectural cross-section illustrating downward static load distribution of a heavy stone and cast iron bathtub across perpendicular floor joists](@assets/images/blog/heavy-bathtub-floor-load-distribution-comparison.jpg)`
 - **英文生图提示词 (16:9)**:
 ```text
-Detailed English 16:9 image prompt for inline image 1 including XC Bath or ChinaBathtub branding
+Clean, photorealistic 16:9 architectural cross-section illustration showing downward static load distribution of a filled freestanding solid stone bathtub resting perpendicularly across five reinforced wood floor joists above a load-bearing foundation wall. Subtle minimalist architectural alignment lines show weight transferring cleanly into a double-beam girder and concrete footing without cluttered text overlays. Realistic timber grain, matte stone textures, and clean studio architectural lighting, with a subtle brushed aluminum architectural project plate engraved with 'ChinaBathtub' mounted cleanly on the lower left display frame, 16:9 aspect ratio.
+```
+
+### 正文配图 2：`joist-sistering-solid-blocking-subfloor-reinforcement.jpg`
+- **保存路径**: `src/assets/images/blog/joist-sistering-solid-blocking-subfloor-reinforcement.jpg`
+- **正文嵌入代码**: `![Full-span sistered LVL floor joists and solid wood cross-blocking installed beneath a bathroom subfloor around a brass drain rough-in](@assets/images/blog/joist-sistering-solid-blocking-subfloor-reinforcement.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 editorial construction photograph captured inside a clean, well-lit luxury bathroom remodel showing structural subfloor reinforcement in progress. New laminated veneer lumber LVL beams are sistered tightly alongside existing wood floor joists using staggered structural screws and tight-fitting solid timber cross-blocking across bays surrounding a centered brass bathtub drain rough-in pipe. On the adjacent plywood work platform rests a clean kraft cardboard plumbing installation kit box subtly printed with a minimalist 'XC Bath' brand logo. Natural daylight, sharp carpentry detail, authentic jobsite craftsmanship, 16:9 aspect ratio.
+```
+
+### 正文配图 3：`stone-bathtub-subfloor-waterproofing-leveling-prep.jpg`
+- **保存路径**: `src/assets/images/blog/stone-bathtub-subfloor-waterproofing-leveling-prep.jpg`
+- **正文嵌入代码**: `![Heavy matte stone soaking bathtub staged beside a leveled and waterproofed reinforced bathroom subfloor ready for final placement](@assets/images/blog/stone-bathtub-subfloor-waterproofing-leveling-prep.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 luxury bathroom installation photograph showing a freshly leveled gray cementitious underlayment and orange uncoupling waterproofing membrane covering a reinforced bathroom floor, with a sculpted matte-white solid stone soaking bathtub resting on protective pads beside the centered brass floor drain rough-in. A precision brushed aluminum 6-foot spirit level lies flat across the membrane. In the background, the bottom right corner of a frameless architectural wall mirror features a subtle, finely laser-etched 'XC Bath' emblem. Bright diffused natural daylight, ultra-sharp editorial interior photography, 16:9 aspect ratio.
 ```
 
 ---

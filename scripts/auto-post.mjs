@@ -113,7 +113,6 @@ function readClipboardText() {
   }
 }
 
-
 async function requestGeminiWeb(prompt) {
   const endpoint = await ensureDedicatedChrome();
   const browser = await chromium.connectOverCDP(endpoint);
@@ -343,7 +342,17 @@ function stripJpegExif(buffer) {
   return Buffer.concat(chunks);
 }
 
+function findPlaceholderImage() {
+  const files = fs.readdirSync(IMAGES_DIR);
+  return files.find((f) => f.toLowerCase() === 'placeholder.jpg') || null;
+}
+
 function createUniqueImageFromPlaceholder(desiredSlug) {
+  const placeholderFile = findPlaceholderImage();
+  if (!placeholderFile) {
+    throw new Error(`未在 ${IMAGES_DIR} 找到 placeholder.jpg，无法生成配图，终止发布以防构建报 ImageNotFound。`);
+  }
+
   let candidateSlug = toSafeSlug(desiredSlug);
   let targetFilename = `${candidateSlug}.jpg`;
   let counter = 2;
@@ -358,23 +367,15 @@ function createUniqueImageFromPlaceholder(desiredSlug) {
   }
 
   const targetPath = path.join(IMAGES_DIR, targetFilename);
-  const files = fs.readdirSync(IMAGES_DIR);
-  const placeholderFile = files.find((f) => f.toLowerCase() === 'placeholder.jpg');
+  const sourcePath = path.join(IMAGES_DIR, placeholderFile);
+  const rawBuffer = fs.readFileSync(sourcePath);
+  const cleanBuffer = stripJpegExif(rawBuffer);
+  fs.writeFileSync(targetPath, cleanBuffer);
 
-  if (placeholderFile) {
-    const sourcePath = path.join(IMAGES_DIR, placeholderFile);
-    const rawBuffer = fs.readFileSync(sourcePath);
-    const cleanBuffer = stripJpegExif(rawBuffer);
-    fs.writeFileSync(targetPath, cleanBuffer);
+  const now = new Date();
+  fs.utimesSync(targetPath, now, now);
 
-    const now = new Date();
-    fs.utimesSync(targetPath, now, now);
-
-    console.log(`[图片占位] 已创建全新占位图 ${placeholderFile} -> ${targetFilename}`);
-  } else {
-    console.warn(`[警告] 未在 ${IMAGES_DIR} 找到 placeholder.jpg，请确保已放入占位图！`);
-  }
-
+  console.log(`[图片占位] 已创建全新占位图 ${placeholderFile} -> ${targetFilename}`);
   return targetFilename;
 }
 
@@ -392,6 +393,35 @@ function extractJsonObject(rawText) {
     cleaned = cleaned.slice(firstBrace, lastBrace + 1);
   }
   return JSON.parse(cleaned);
+}
+
+function validateGeneratedPayload(parsed) {
+  if (!parsed || !parsed.title || !parsed.slug || !parsed.content) {
+    throw new Error('JSON 缺少必要字段 (title / slug / content)');
+  }
+
+  const titleLower = String(parsed.title).toLowerCase();
+  const slugLower = String(parsed.slug).toLowerCase();
+  const contentStr = String(parsed.content);
+  const coverPromptLower = String(parsed.coverImage?.prompt || '').toLowerCase();
+
+  const forbiddenPlaceholders = [
+    'keyword-rich-article-slug',
+    'keyword-rich-inline-image-1-slug',
+    'optimized title with core keywords at the very beginning',
+    'detailed english 16:9 cover image prompt',
+    'detailed english 16:9 image prompt',
+    '@assets/images/blog/filenameslug.jpg',
+  ];
+
+  const combinedCheck = `${titleLower}\n${slugLower}\n${contentStr.toLowerCase()}\n${coverPromptLower}`;
+  if (forbiddenPlaceholders.some((marker) => combinedCheck.includes(marker))) {
+    throw new Error('检测到提示词模板占位词，拒绝保存坏数据');
+  }
+
+  if (contentStr.trim().length < 500) {
+    throw new Error(`正文长度过短（仅 ${contentStr.trim().length} 字符），疑似生成不完整`);
+  }
 }
 
 // 自动修复因剪贴板或网页编码转换产生的 \uFFFD () 乱码符号
@@ -413,9 +443,10 @@ function repairCorruptedSymbols(text) {
 
 function processAndSanitizePost(rawJsonText) {
   const parsed = extractJsonObject(rawJsonText);
+  validateGeneratedPayload(parsed);
 
-  if (!parsed.title || !parsed.slug || !parsed.content) {
-    throw new Error('JSON 缺少必要字段 (title / slug / content)');
+  if (!findPlaceholderImage()) {
+    throw new Error(`未在 ${IMAGES_DIR} 找到 placeholder.jpg，终止发布`);
   }
 
   let finalSlug = toSafeSlug(parsed.slug);
@@ -490,7 +521,13 @@ function processAndSanitizePost(rawJsonText) {
     });
   }
 
-    const cleanTitle = repairCorruptedSymbols(parsed.title.trim());
+  // 清理正文和 Frontmatter 中可能残留的未解析 filenameSlug.jpg 字面量图片引用
+  safeContent = safeContent.replace(
+    /!\[[^\]]*\]\(@assets\/images\/blog\/filenameslug(?:-detail-\d+)?\.jpe?g\)\s*/gi,
+    ''
+  );
+
+  const cleanTitle = repairCorruptedSymbols(parsed.title.trim());
   const cleanDescription = repairCorruptedSymbols((parsed.description || parsed.title).trim());
   const cleanContent = repairCorruptedSymbols(safeContent);
 
@@ -506,7 +543,6 @@ function processAndSanitizePost(rawJsonText) {
     inlineImages: processedInlineImages,
     content: cleanContent,
   };
-
 }
 
 // ================= 8. 自动推送到 GitHub =================
@@ -559,7 +595,7 @@ async function main() {
     try {
       console.log(`[网页版 Gemini] 第 ${attempt}/2 次尝试...`);
       rawResponse = await requestGeminiWeb(prompt);
-      extractJsonObject(rawResponse);
+      validateGeneratedPayload(extractJsonObject(rawResponse));
       break;
     } catch (err) {
       console.warn(`[网页版 Gemini] 第 ${attempt} 次失败: ${err.message}`);
