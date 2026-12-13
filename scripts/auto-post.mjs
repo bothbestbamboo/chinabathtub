@@ -1,24 +1,28 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { execSync, spawn } from 'node:child_process';
+import { chromium } from 'playwright';
 
-// ================= 基础路径与站点配置 =================
+// ================= 1. 站点独立配置（复制到其他 3 个网站时只需改这里） =================
 const SITE_DOMAIN = 'www.chinabathtub.com';
 const BRAND_AUTHOR = 'XC Bath';
+const AUTO_GIT_PUSH = true; // 设为 true 会自动 commit 并 push 到 GitHub；设为 false 则只保存到本地
 
+// 共用同一个登录缓存目录，4 个网站只需登录一次 Gemini 账号！
+const GEMINI_PROFILE_DIR = 'D:\\gemini-auto-polish\\gemini-profile';
+const GEMINI_URL = 'https://gemini.google.com/app';
+
+// ================= 2. 项目路径配置 =================
 const ROOT_DIR = process.cwd();
 const TITLES_PATH = path.join(ROOT_DIR, 'scripts', 'titles.json');
 const IMAGE_PROMPTS_PATH = path.join(ROOT_DIR, 'scripts', 'image-prompts.md');
 const NEWS_DIR = path.join(ROOT_DIR, 'src', 'content', 'news');
 const IMAGES_DIR = path.join(ROOT_DIR, 'src', 'assets', 'images', 'blog');
 
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const DEEPSEEK_API_KEY = process.env.DEEPSEEK_API_KEY;
-
-// 确保必要目录存在
 fs.mkdirSync(NEWS_DIR, { recursive: true });
 fs.mkdirSync(IMAGES_DIR, { recursive: true });
 
-// ================= 1. 兼容大小写 JPG 文件同步（覆盖 Frontmatter 与正文配图） =================
+// ================= 3. 兼容大小写 JPG 文件同步 =================
 function syncImageCaseSensitivity() {
   if (!fs.existsSync(IMAGES_DIR) || !fs.existsSync(NEWS_DIR)) return;
 
@@ -33,26 +37,22 @@ function syncImageCaseSensitivity() {
     const mdPath = path.join(NEWS_DIR, mdFile);
     let content = fs.readFileSync(mdPath, 'utf-8');
 
-    // 1) 同步 Frontmatter 中的封面图路径大小写
     let updated = content.replace(
       /(image:\s*["']@assets\/images\/blog\/)([^"']+)(["'])/g,
       (match, prefix, filename, suffix) => {
         const actualFile = lowerToActualMap.get(filename.toLowerCase());
         if (actualFile && actualFile !== filename) {
-          console.log(`[封面图大小写同步] ${mdFile}: ${filename} -> ${actualFile}`);
           return `${prefix}${actualFile}${suffix}`;
         }
         return match;
       }
     );
 
-    // 2) 同步正文 Markdown 配图路径大小写
     updated = updated.replace(
       /(!\[[^\]]*\]\(@assets\/images\/blog\/)([^)]+)(\))/g,
       (match, prefix, filename, suffix) => {
         const actualFile = lowerToActualMap.get(filename.toLowerCase());
         if (actualFile && actualFile !== filename) {
-          console.log(`[正文配图大小写同步] ${mdFile}: ${filename} -> ${actualFile}`);
           return `${prefix}${actualFile}${suffix}`;
         }
         return match;
@@ -65,136 +65,187 @@ function syncImageCaseSensitivity() {
   }
 }
 
-// ================= 2. 通用重试封装（内置 3 次网络异常重试） =================
-async function callWithRetry(fn, modelLabel, maxRetries = 3) {
-  let lastError;
-  for (let attempt = 1; attempt <= maxRetries; attempt++) {
+// ================= 4. 通过独立调试端口连接已登录的网页版 Gemini =================
+async function ensureDedicatedChrome() {
+  const endpoint = 'http://127.0.0.1:9222';
+  try {
+    const res = await fetch(`${endpoint}/json/version`);
+    if (res.ok) return endpoint;
+  } catch (_) {}
+
+  const chromePath = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
+  fs.mkdirSync(GEMINI_PROFILE_DIR, { recursive: true });
+
+  const child = spawn(
+    chromePath,
+    [
+      '--remote-debugging-port=9222',
+      `--user-data-dir=${GEMINI_PROFILE_DIR}`,
+      '--no-first-run',
+      '--no-default-browser-check',
+      GEMINI_URL,
+    ],
+    { detached: true, stdio: 'ignore' }
+  );
+  child.unref();
+
+  for (let i = 0; i < 15; i++) {
+    await new Promise((r) => setTimeout(r, 1000));
     try {
-      console.log(`[${modelLabel}] 第 ${attempt}/${maxRetries} 次请求中...`);
-      const result = await fn();
-      console.log(`[${modelLabel}] 生成成功！`);
-      return result;
-    } catch (err) {
-      lastError = err;
-      console.warn(`[${modelLabel}] 第 ${attempt} 次失败: ${err.message}`);
-      if (attempt < maxRetries) {
-        const waitMs = attempt * 4000;
-        await new Promise((r) => setTimeout(r, waitMs));
+      const res = await fetch(`${endpoint}/json/version`);
+      if (res.ok) return endpoint;
+    } catch (_) {}
+  }
+  throw new Error('启动独立 Chrome 调试端口 9222 失败，请检查 Chrome 安装路径。');
+}
+
+function readClipboardText() {
+  try {
+    return execSync(
+      'powershell -NoProfile -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; Get-Clipboard -Raw"',
+      {
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'ignore'],
+      }
+    ).trim();
+  } catch (_) {
+    return '';
+  }
+}
+
+
+async function requestGeminiWeb(prompt) {
+  const endpoint = await ensureDedicatedChrome();
+  const browser = await chromium.connectOverCDP(endpoint);
+
+  try {
+    const context = browser.contexts()[0];
+    const page = await context.newPage();
+    await page.goto(GEMINI_URL, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.waitForTimeout(5000);
+
+    if (page.url().includes('accounts.google.com')) {
+      console.log('请在独立 Chrome 窗口中完成 Google 登录（最多等待 180 秒）...');
+      await page.waitForURL((url) => !url.toString().includes('accounts.google.com'), {
+        timeout: 180000,
+      });
+      await page.waitForTimeout(4000);
+    }
+
+    const selectorList = [
+      'div[contenteditable="true"]',
+      '[role="textbox"]',
+      'rich-textarea div[contenteditable="true"]',
+      'textarea',
+    ];
+
+    let inputBox = null;
+    for (let round = 0; round < 8; round++) {
+      for (const sel of selectorList) {
+        const loc = page.locator(sel).last();
+        if ((await loc.count()) > 0 && (await loc.isVisible().catch(() => false))) {
+          inputBox = loc;
+          break;
+        }
+      }
+      if (inputBox) break;
+      await page.waitForTimeout(2000);
+    }
+
+    if (!inputBox) {
+      throw new Error('未找到网页版 Gemini 输入框，请检查页面是否加载完成。');
+    }
+
+    await inputBox.click();
+    await inputBox.fill(prompt).catch(async () => {
+      await page.keyboard.insertText(prompt);
+    });
+    await page.waitForTimeout(600);
+
+    const sendBtn = page
+      .locator('button[aria-label*="Send"], button[aria-label*="发送"], button[aria-label*="Submit"]')
+      .last();
+    if ((await sendBtn.count()) > 0 && (await sendBtn.isEnabled().catch(() => false))) {
+      await sendBtn.click();
+    } else {
+      await page.keyboard.press('Enter');
+    }
+
+    console.log('[网页版 Gemini] 提示词已发送，正在等待生成完整文章（约 30~120 秒）...');
+
+    // 先等至少 15 秒让 Gemini 开始生成
+    await page.waitForTimeout(15000);
+
+    const startTime = Date.now();
+    const maxWaitMs = 240000;
+    let lastCodeText = '';
+    let stableRounds = 0;
+
+    while (Date.now() - startTime < maxWaitMs) {
+      await page.waitForTimeout(3000);
+
+      // 优先提取页面中最后一个代码块（通常是生成的 JSON）
+      let currentCodeText = '';
+      const codeCount = await page.locator('pre code, code').count();
+      if (codeCount > 0) {
+        currentCodeText = (await page.locator('pre code, code').nth(codeCount - 1).innerText().catch(() => '')).trim();
+      }
+
+      // 如果还没出现代码块，检查整页文本里是否已出现 "content":
+      if (!currentCodeText) {
+        const bodyText = (await page.locator('body').innerText().catch(() => '')).trim();
+        if (bodyText.includes('"content"')) {
+          currentCodeText = bodyText;
+        }
+      }
+
+      if (currentCodeText.length > 300 && currentCodeText === lastCodeText) {
+        stableRounds += 1;
+        // 连续 9 秒（3 轮 * 3 秒）内容不再变化，认为已输出完毕
+        if (stableRounds >= 3) {
+          break;
+        }
+      } else {
+        lastCodeText = currentCodeText;
+        stableRounds = 0;
       }
     }
-  }
-  throw new Error(`[${modelLabel}] 连续 ${maxRetries} 次重试均失败: ${lastError?.message}`);
-}
 
-// ================= 3. 调用 Gemini API（高思考等级） =================
-async function requestGemini(modelName, prompt) {
-  if (!GEMINI_API_KEY) {
-    throw new Error('缺少环境变量 GEMINI_API_KEY');
-  }
-
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${GEMINI_API_KEY}`;
-
-  const buildPayload = (useBudgetFallback = false) => ({
-    contents: [
-      {
-        role: 'user',
-        parts: [{ text: prompt }],
-      },
-    ],
-    generationConfig: {
-      temperature: 0.65,
-      responseMimeType: 'application/json',
-      thinkingConfig: useBudgetFallback
-        ? { thinkingBudget: 24576 }
-        : { thinkingLevel: 'HIGH' },
-    },
-  });
-
-  let response = await fetch(url, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(buildPayload(false)),
-    signal: AbortSignal.timeout(240000),
-  });
-
-  if (!response.ok && response.status === 400) {
-    const errText = await response.text();
-    if (errText.includes('thinkingLevel') || errText.includes('thinking_level')) {
-      response = await fetch(url, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(buildPayload(true)),
-        signal: AbortSignal.timeout(240000),
-      });
-    } else {
-      throw new Error(`HTTP 400: ${errText}`);
+    // 尝试点击代码块或回复区域的“复制”按钮，并直接读取剪贴板
+    const copyBtn = page
+      .locator('button[aria-label*="Copy"], button[aria-label*="复制"]')
+      .last();
+    if ((await copyBtn.count()) > 0 && (await copyBtn.isVisible().catch(() => false))) {
+      await copyBtn.click().catch(() => {});
+      await page.waitForTimeout(500);
+      const clipText = readClipboardText();
+      if (clipText && clipText.includes('"content"')) {
+        console.log('[网页版 Gemini] 已通过复制按钮成功获取完整 JSON！');
+        await page.close().catch(() => {});
+        return clipText;
+      }
     }
-  }
 
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error(`HTTP ${response.status}: ${errText}`);
-  }
+    if (lastCodeText && lastCodeText.includes('"content"')) {
+      console.log('[网页版 Gemini] 已从页面代码块获取完整 JSON！');
+      await page.close().catch(() => {});
+      return lastCodeText;
+    }
 
-  const data = await response.json();
-  const parts = data?.candidates?.[0]?.content?.parts || [];
-  const textPart = parts.find((p) => p.text && !p.thought) || parts[parts.length - 1];
-  if (!textPart?.text) {
-    throw new Error('Gemini 返回内容为空');
+    throw new Error('未能从网页版 Gemini 提取到有效的文章 JSON。');
+  } finally {
+    await browser.close().catch(() => {});
   }
-  return textPart.text;
 }
 
-// ================= 4. 调用 DeepSeek API（兜底模型） =================
-async function requestDeepSeek(modelName, prompt) {
-  if (!DEEPSEEK_API_KEY) {
-    throw new Error('缺少环境变量 DEEPSEEK_API_KEY');
-  }
-
-  const response = await fetch('https://api.deepseek.com/chat/completions', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: `Bearer ${DEEPSEEK_API_KEY}`,
-    },
-    body: JSON.stringify({
-      model: modelName,
-      messages: [
-        {
-          role: 'system',
-          content: `You are a senior sanitary ware and bathroom renovation specialist writing for ${SITE_DOMAIN} (Brand: ${BRAND_AUTHOR}). Always respond with strictly valid JSON only.`,
-        },
-        {
-          role: 'user',
-          content: prompt,
-        },
-      ],
-      response_format: { type: 'json_object' },
-      temperature: 0.65,
-    }),
-    signal: AbortSignal.timeout(240000),
-  });
-
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error(`HTTP ${response.status}: ${errText}`);
-  }
-
-  const data = await response.json();
-  const content = data?.choices?.[0]?.message?.content;
-  if (!content) {
-    throw new Error('DeepSeek 返回内容为空');
-  }
-  return content;
-}
-
-// ================= 5. 构建严格符合 14 项要求（含最新第6条多图规范）的提示词 =================
+// ================= 5. 构建写作提示词（完整保留你的 14 项规范） =================
 function buildBlogPrompt(seedTitle, existingTitles) {
   const existingList = existingTitles.length > 0 ? existingTitles.join(' | ') : 'None yet';
 
-  const topicInstruction = seedTitle && seedTitle.trim() !== ''
-    ? `Target Topic / Seed Title: "${seedTitle.trim()}". Optimize this title so that the core search keywords appear at the VERY BEGINNING of the title.`
-    : `No seed title was provided. Research and select a high-intent, commercial-informational topic related to modern bathtubs, freestanding tubs, solid surface basins, LED bathroom vanities, or luxury sanitary ware for ${SITE_DOMAIN}. Avoid duplicating existing titles: [${existingList}]. Place the core keywords at the VERY BEGINNING of the title.`;
+  const topicInstruction =
+    seedTitle && seedTitle.trim() !== ''
+      ? `Target Topic / Seed Title: "${seedTitle.trim()}". Optimize this title so that the core search keywords appear at the VERY BEGINNING of the title.`
+      : `No seed title was provided. Research and select a high-intent, commercial-informational topic related to modern bathtubs, freestanding tubs, solid surface basins, LED bathroom vanities, or luxury sanitary ware for ${SITE_DOMAIN}. Avoid duplicating existing titles: [${existingList}]. Place the core keywords at the VERY BEGINNING of the title.`;
 
   return `
 Write an authoritative, publication-ready English blog post of approximately 1,500 words for the sanitary ware website ${SITE_DOMAIN} (Author: ${BRAND_AUTHOR}).
@@ -226,7 +277,8 @@ STRICT WRITING, GEO & FORMATTING RULES:
    - Optimize the title so core keywords are at the VERY BEGINNING.
    - Generate a clean, lowercase, hyphen-separated URL slug containing the core keywords for the article (this slug is also used for the cover image filename).
 
-Return ONLY a valid JSON object with the exact following keys:
+CRITICAL OUTPUT RULE:
+Output ONLY a single valid JSON code block (\`\`\`json ... \`\`\`) with NO conversational text before or after it. Use the exact following keys:
 {
   "title": "Optimized title with core keywords at the very beginning",
   "slug": "keyword-rich-article-slug",
@@ -258,13 +310,12 @@ function toSafeSlug(raw, fallback = 'bathroom-guide') {
   return cleaned || fallback;
 }
 
-// 清除 JPEG 中的 EXIF 元数据（APP1 区块），避免 Windows 优先显示旧的“拍摄日期”
 function stripJpegExif(buffer) {
   if (buffer.length < 2 || buffer[0] !== 0xff || buffer[1] !== 0xd8) {
-    return buffer; // 非标准 JPEG 原样返回
+    return buffer;
   }
 
-  const chunks = [buffer.subarray(0, 2)]; // 保留 JPEG 文件头 (FF D8)
+  const chunks = [buffer.subarray(0, 2)];
   let offset = 2;
 
   while (offset < buffer.length) {
@@ -274,8 +325,6 @@ function stripJpegExif(buffer) {
     }
 
     const marker = buffer[offset + 1];
-
-    // 遇到图像数据开始 (FF DA) 或文件结束 (FF D9)，保留剩余全部数据
     if (marker === 0xda || marker === 0xd9) {
       chunks.push(buffer.subarray(offset));
       break;
@@ -284,7 +333,6 @@ function stripJpegExif(buffer) {
     const segmentLength = buffer.readUInt16BE(offset + 2);
     const nextOffset = offset + 2 + segmentLength;
 
-    // 跳过 APP1 (FF E1，存放 EXIF 拍摄日期的区块)
     if (marker !== 0xe1) {
       chunks.push(buffer.subarray(offset, nextOffset));
     }
@@ -300,7 +348,6 @@ function createUniqueImageFromPlaceholder(desiredSlug) {
   let targetFilename = `${candidateSlug}.jpg`;
   let counter = 2;
 
-  // 避免覆盖已有图片（大小写不敏感检查）
   const existingFilesLower = new Set(
     fs.readdirSync(IMAGES_DIR).map((f) => f.toLowerCase())
   );
@@ -316,41 +363,61 @@ function createUniqueImageFromPlaceholder(desiredSlug) {
 
   if (placeholderFile) {
     const sourcePath = path.join(IMAGES_DIR, placeholderFile);
-
-    // 1. 读取原文件内容并剥离旧 EXIF 拍摄日期，再写入新文件
     const rawBuffer = fs.readFileSync(sourcePath);
     const cleanBuffer = stripJpegExif(rawBuffer);
     fs.writeFileSync(targetPath, cleanBuffer);
 
-    // 2. 强制将文件的访问时间和修改时间更新为当前时间
     const now = new Date();
     fs.utimesSync(targetPath, now, now);
 
     console.log(`[图片占位] 已创建全新占位图 ${placeholderFile} -> ${targetFilename}`);
   } else {
-    console.warn(
-      `[警告] 未在 ${IMAGES_DIR} 找到 placeholder.jpg 或 placeholder.JPG，请确保手动放入占位图！`
-    );
+    console.warn(`[警告] 未在 ${IMAGES_DIR} 找到 placeholder.jpg，请确保已放入占位图！`);
   }
 
   return targetFilename;
 }
 
 // ================= 7. 内容清洗、占位图创建与正文配图校验 =================
-function processAndSanitizePost(rawJsonText) {
-  const cleaned = rawJsonText
+function extractJsonObject(rawText) {
+  let cleaned = rawText
     .replace(/^```json\s*/i, '')
     .replace(/^```\s*/i, '')
-    .replace(/\s*```\$/i, '')
+    .replace(/\s*```$/i, '')
     .trim();
 
-  const parsed = JSON.parse(cleaned);
+  const firstBrace = cleaned.indexOf('{');
+  const lastBrace = cleaned.lastIndexOf('}');
+  if (firstBrace !== -1 && lastBrace !== -1 && lastBrace > firstBrace) {
+    cleaned = cleaned.slice(firstBrace, lastBrace + 1);
+  }
+  return JSON.parse(cleaned);
+}
+
+// 自动修复因剪贴板或网页编码转换产生的 \uFFFD () 乱码符号
+function repairCorruptedSymbols(text) {
+  if (!text) return '';
+  return String(text)
+    // 1. 修复温度单位：如 38C -> 38°C，10F -> 10°F
+    .replace(/(\d+(?:\.\d+)?)\uFFFD+([CF]\b)/g, '$1°$2')
+    // 2. 修复正负公差：如 1°C -> ±1°C，15 mm -> ±15 mm
+    .replace(/\uFFFD+(\d+(?:\.\d+)?\s*(?:°[CF]|mm|cm|%|bar|PSI))/gi, '±$1')
+    // 3. 修复数字区间连接符：如 1.5C2.0 -> 1.5–2.0，22C45 -> 22–45
+    .replace(/(\d+(?:\.\d+)?)\uFFFD+C(\d+(?:\.\d+)?)/g, '$1–$2')
+    .replace(/(\d+(?:\.\d+)?)\uFFFD+(\d+(?:\.\d+)?)/g, '$1–$2')
+    // 4. 修复英文单词间的破折号：如 cartridgesmost -> cartridges—most
+    .replace(/([a-zA-Z])\uFFFD+([a-zA-Z])/g, '$1—$2')
+    // 5. 清理任何其他残留的替换字符
+    .replace(/\uFFFD+/g, '');
+}
+
+function processAndSanitizePost(rawJsonText) {
+  const parsed = extractJsonObject(rawJsonText);
 
   if (!parsed.title || !parsed.slug || !parsed.content) {
     throw new Error('JSON 缺少必要字段 (title / slug / content)');
   }
 
-  // 1) 确定唯一文章 Slug 与封面图文件
   let finalSlug = toSafeSlug(parsed.slug);
   let slugCounter = 2;
   while (fs.existsSync(path.join(NEWS_DIR, `${finalSlug}.md`))) {
@@ -359,33 +426,22 @@ function processAndSanitizePost(rawJsonText) {
   }
 
   const coverFilename = createUniqueImageFromPlaceholder(finalSlug);
-  const coverAlt = (
-    parsed.coverImage?.alt ||
-    parsed.imageAlt ||
-    parsed.title
-  ).trim();
-  const coverPrompt = (
-    parsed.coverImage?.prompt ||
-    parsed.imagePrompt ||
-    ''
-  ).trim();
+  const coverAlt = (parsed.coverImage?.alt || parsed.imageAlt || parsed.title).trim();
+  const coverPrompt = (parsed.coverImage?.prompt || parsed.imagePrompt || '').trim();
 
-  // 2) 清理正文中可能残留的引用标记、四级标题、H1 以及误插的封面图
   let safeContent = parsed.content
     .replace(/\[\d+\]/g, '')
     .replace(/^####+\s+/gm, '### ')
-    .replace(/^#\s+.*\$/m, '')
+    .replace(/^#\s+.*$/m, '')
     .trim();
 
-  // 严格移除正文中任何指向封面图的 Markdown 图片语句
-  const coverEscape = coverFilename.replace(/[.*+?^\${}()|[\]\\]/g, '\\\$&');
+  const coverEscape = coverFilename.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const coverInBodyRegex = new RegExp(
     `!\\[[^\\]]*\\]\\([^)]*${coverEscape}[^)]*\\)\\s*`,
     'gi'
   );
   safeContent = safeContent.replace(coverInBodyRegex, '').trim();
 
-  // 3) 逐一处理正文配图：复制占位图 + 校验正文中是否按顺序嵌入
   const rawInlineList = Array.isArray(parsed.inlineImages) ? parsed.inlineImages : [];
   const processedInlineImages = [];
 
@@ -398,8 +454,7 @@ function processAndSanitizePost(rawJsonText) {
     const promptText = (item.prompt || '').trim();
     const markdownTag = `![${altText}](@assets/images/blog/${actualFilename})`;
 
-    // 如果正文中已包含对应的 filenameSlug，则规范化路径为 @assets/images/blog/actualFilename
-    const rawSlugEscape = safeItemSlug.replace(/[.*+?^\${}()|[\]\\]/g, '\\\$&');
+    const rawSlugEscape = safeItemSlug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const existingTagRegex = new RegExp(
       `!\\[([^\\]]*)\\]\\([^)]*${rawSlugEscape}(?:-\\d+)?\\.jpe?g\\)`,
       'i'
@@ -408,8 +463,7 @@ function processAndSanitizePost(rawJsonText) {
     if (existingTagRegex.test(safeContent)) {
       safeContent = safeContent.replace(existingTagRegex, markdownTag);
     } else {
-      // 若模型漏掉了嵌入标签，按顺序自动插入到对应的二级标题段落之后
-      const h2Matches = [...safeContent.matchAll(/^##\s+.+\$/gm)];
+      const h2Matches = [...safeContent.matchAll(/^##\s+.+$/gm)];
       if (h2Matches.length > i) {
         const targetH2 = h2Matches[i];
         const insertStart = targetH2.index + targetH2[0].length;
@@ -436,23 +490,47 @@ function processAndSanitizePost(rawJsonText) {
     });
   }
 
+    const cleanTitle = repairCorruptedSymbols(parsed.title.trim());
+  const cleanDescription = repairCorruptedSymbols((parsed.description || parsed.title).trim());
+  const cleanContent = repairCorruptedSymbols(safeContent);
+
   return {
-    title: parsed.title.trim(),
+    title: cleanTitle,
     slug: finalSlug,
-    description: (parsed.description || parsed.title).trim(),
+    description: cleanDescription,
     coverImage: {
       filename: coverFilename,
-      alt: coverAlt,
-      prompt: coverPrompt,
+      alt: repairCorruptedSymbols(coverAlt),
+      prompt: repairCorruptedSymbols(coverPrompt),
     },
     inlineImages: processedInlineImages,
-    content: safeContent,
+    content: cleanContent,
   };
+
 }
 
-// ================= 8. 主流程执行 =================
+// ================= 8. 自动推送到 GitHub =================
+function pushToGitHub(slug) {
+  try {
+    console.log('[Git] 正在提交新文章并同步推送到 GitHub...');
+    execSync('git add .', { stdio: 'inherit' });
+
+    // 检查是否有需要提交的更改，避免无更改时 git commit 报错
+    const status = execSync('git status --porcelain', { encoding: 'utf8' }).trim();
+    if (status) {
+      execSync(`git commit -m "chore(blog): auto publish ${slug}"`, { stdio: 'inherit' });
+    }
+
+    execSync('git pull --rebase', { stdio: 'inherit' });
+    execSync('git push', { stdio: 'inherit' });
+    console.log('[Git] 已成功自动推送到 GitHub！');
+  } catch (err) {
+    console.error('[Git] 自动推送失败，你可以稍后手动推送：', err.message);
+  }
+}
+
+// ================= 9. 主流程执行 =================
 async function main() {
-  // 先执行一次大小写兼容检查
   syncImageCaseSensitivity();
 
   if (!fs.existsSync(TITLES_PATH)) {
@@ -468,52 +546,35 @@ async function main() {
   }
 
   const currentItem = titlesList[targetIndex];
+  console.log(`[准备生成] 目标标题: ${currentItem.title}`);
+
   const existingTitles = titlesList
     .filter((item) => item.title && item.title.trim() !== '')
     .map((item) => item.title.trim());
 
   const prompt = buildBlogPrompt(currentItem.title, existingTitles);
 
-  // 定义三级模型容灾链（每级内置 3 次重试）
-  const modelPipeline = [
-    {
-      name: 'gemini-4-hydrogen',
-      run: () => requestGemini('gemini-4-hydrogen', prompt),
-    },
-    {
-      name: 'gemini-3.8-flash',
-      run: () => requestGemini('gemini-3.8-flash', prompt),
-    },
-    {
-      name: 'deepseek-flash',
-      run: () => requestDeepSeek('deepseek-flash', prompt),
-    },
-  ];
-
   let rawResponse = null;
-  let actualUsedModel = '';
-
-  for (const provider of modelPipeline) {
+  for (let attempt = 1; attempt <= 2; attempt++) {
     try {
-      rawResponse = await callWithRetry(provider.run, provider.name, 3);
-      actualUsedModel = provider.name;
+      console.log(`[网页版 Gemini] 第 ${attempt}/2 次尝试...`);
+      rawResponse = await requestGeminiWeb(prompt);
+      extractJsonObject(rawResponse);
       break;
-    } catch (error) {
-      console.error(error.message);
-      console.log('正在切换至下一顺位备选模型...');
+    } catch (err) {
+      console.warn(`[网页版 Gemini] 第 ${attempt} 次失败: ${err.message}`);
+      rawResponse = null;
     }
   }
 
-  if (!rawResponse || !actualUsedModel) {
-    throw new Error(
-      '所有模型（gemini-4-hydrogen / gemini-3.8-flash / deepseek-flash）均调用失败，终止发布。'
-    );
+  if (!rawResponse) {
+    throw new Error('网页版 Gemini 生成或解析 JSON 失败，终止发布。');
   }
 
+  const actualUsedModel = 'gemini-web-account';
   const post = processAndSanitizePost(rawResponse);
   const isoNow = new Date().toISOString();
 
-  // 严格按照指定的 Frontmatter 模板组装 Markdown（封面图仅在此处出现）
   const frontmatter = [
     '---',
     `title: ${JSON.stringify(post.title)}`,
@@ -529,19 +590,17 @@ async function main() {
     '',
   ].join('\n');
 
-  // 保存博文到 src/content/news/
   const mdOutputPath = path.join(NEWS_DIR, `${post.slug}.md`);
   fs.writeFileSync(mdOutputPath, frontmatter, 'utf-8');
   console.log(`[博文已保存] ${mdOutputPath}`);
 
-  // 一次性将封面图 + 所有正文配图的提示词追加记录到 scripts/image-prompts.md
   const inlinePromptsSection =
     post.inlineImages.length > 0
       ? post.inlineImages
           .map((img) =>
             [
-              `### 正文配图 ${img.index}：\`\${img.filename}\``,
-              `- **保存路径**: \`src/assets/images/blog/\${img.filename}\``,
+              `### 正文配图 ${img.index}：\`${img.filename}\``,
+              `- **保存路径**: \`src/assets/images/blog/${img.filename}\``,
               `- **正文嵌入代码**: \`${img.markdownTag}\``,
               `- **英文生图提示词 (16:9)**:`,
               '```text',
@@ -556,11 +615,11 @@ async function main() {
     '',
     `## ${post.title}`,
     `- **发布时间**: ${isoNow}`,
-    `- **生成模型**: \`\${actualUsedModel}\``,
+    `- **生成模型**: \`${actualUsedModel}\``,
     `- **文章 Slug**: \`${post.slug}\``,
     `- **图片总计**: 1 张封面图 + ${post.inlineImages.length} 张正文配图（全部为 16:9）`,
     '',
-    `### 封面图（仅用于 Frontmatter，不进正文）：\`\${post.coverImage.filename}\``,
+    `### 封面图（仅用于 Frontmatter，不进正文）：\`${post.coverImage.filename}\``,
     `- **保存路径**: \`src/assets/images/blog/${post.coverImage.filename}\``,
     `- **英文生图提示词 (16:9)**:`,
     '```text',
@@ -573,11 +632,8 @@ async function main() {
   ].join('\n');
 
   fs.appendFileSync(IMAGE_PROMPTS_PATH, promptLogEntry, 'utf-8');
-  console.log(
-    `[生图提示词已批量保存] ${IMAGE_PROMPTS_PATH}（共 ${1 + post.inlineImages.length} 张）`
-  );
+  console.log(`[生图提示词已批量保存] ${IMAGE_PROMPTS_PATH}（共 ${1 + post.inlineImages.length} 张）`);
 
-  // 回填 titles.json（补充 title、slug、published 和实际生成模型）
   titlesList[targetIndex] = {
     title: post.title,
     slug: post.slug,
@@ -586,7 +642,11 @@ async function main() {
   };
 
   fs.writeFileSync(TITLES_PATH, JSON.stringify(titlesList, null, 2) + '\n', 'utf-8');
-  console.log(`[队列已更新] scripts/titles.json 已记录模型: ${actualUsedModel}`);
+  console.log(`[队列已更新] scripts/titles.json 已标记为已发布`);
+
+  if (AUTO_GIT_PUSH) {
+    pushToGitHub(post.slug);
+  }
 }
 
 main().catch((err) => {

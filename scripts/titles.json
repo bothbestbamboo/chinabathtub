@@ -72,16 +72,16 @@
     "model": "gemini-4-hydrogen"
   },
   {
-    "title": "Thermostatic Shower Mixer Valves: Temperature Control and Setup",
-    "slug": "",
-    "published": false,
-    "model": ""
+    "title": "Thermostatic Shower Mixer Valves: Temperature Control, Specs, and Setup",
+    "slug": "thermostatic-shower-mixer-valves-temperature-control-setup",
+    "published": true,
+    "model": "gemini-web-account"
   },
   {
-    "title": "Smart Bidet Toilets vs. Handheld Shattaf Sprayers: Water Setup",
-    "slug": "",
-    "published": false,
-    "model": ""
+    "title": "Smart Bidet Toilets vs. Handheld Shattaf Sprayers: Water Supply & Plumbing Setup",
+    "slug": "smart-bidet-toilets-vs-handheld-shattaf-sprayers-water-setup",
+    "published": true,
+    "model": "gemini-web-account"
   },
   {
     "title": "Subfloor Reinforcement for Heavy Stone and Cast Iron Bathtubs",
