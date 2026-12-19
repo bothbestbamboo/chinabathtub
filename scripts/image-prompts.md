@@ -118,3 +118,50 @@ Architectural three-panel split lighting comparison photograph in 16:9 aspect ra
 ```
 
 ---
+
+## Walk-In Bathtubs: Door Seals, Drain Speed, and Safety Specs
+- **发布时间**: 2026-12-19T16:08:24.012Z
+- **生成模型**: `gemini-web-account`
+- **文章 Slug**: `walk-in-bathtubs-door-seals-drain-speed-safety`
+- **图片总计**: 1 张封面图 + 4 张正文配图（16:9）
+
+### 封面图：`walk-in-bathtubs-door-seals-drain-speed-safety.jpg`
+- **保存路径**: `src/assets/images/blog/walk-in-bathtubs-door-seals-drain-speed-safety.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 architectural wide-angle photograph of a serene, sunlit accessible bathroom featuring a crisp white cast-acrylic walk-in bathtub with an inward-swinging sealed door, brushed 304 stainless steel compression latch, low step-in threshold, warm limestone wall tiles, oak vanity, and walk-in glass shower enclosure. Natural morning daylight enters from a frosted side window. Mounted subtly on the wall beside a recessed towel niche is a small brushed-metal plaque reading 'XC Bath'. Crisp editorial composition, realistic reflections, no watermarks, no overlaid graphics.
+```
+
+### 正文配图 1：`walk-in-bathtub-door-seal-gasket-cutaway.jpg`
+- **保存路径**: `src/assets/images/blog/walk-in-bathtub-door-seal-gasket-cutaway.jpg`
+- **正文嵌入代码**: `![Walk-in bathtub door seal cutaway showing silicone compression gasket and stainless steel latch mechanism](@assets/images/blog/walk-in-bathtub-door-seal-gasket-cutaway.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 engineering cutaway showroom display of a walk-in bathtub door frame edge, cross-sectioned cleanly to expose the multi-layer acrylic-and-fiberglass shell, twin-lip platinum-cured silicone compression gasket seated in a precision channel, heavy-duty hinge pin, and 304 stainless steel cam latch rod. Set on a light concrete plinth in a bright technical showroom with a subtle satin-silver baseplate reading 'ChinaBathtub'. Sharp macro clarity, balanced studio lighting, authentic material textures, no overlaid arrows or text callouts.
+```
+
+### 正文配图 2：`walk-in-bathtub-rapid-dual-drain-plumbing.jpg`
+- **保存路径**: `src/assets/images/blog/walk-in-bathtub-rapid-dual-drain-plumbing.jpg`
+- **正文嵌入代码**: `![Exposed walk-in bathtub plumbing bay with dual 2-inch rapid drain valves and galvanized steel leveling frame](@assets/images/blog/walk-in-bathtub-rapid-dual-drain-plumbing.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 technical behind-the-panel photograph of a walk-in bathtub resting on an inspection rig with its front service apron removed, revealing a welded galvanized steel leveling frame with adjustable feet, dual 2-inch rigid drain manifolds, cable-driven waste valves, an inline electric speed-drain pump with check valve, and braided stainless quick-fill supply lines. Bright, tidy manufacturing engineering bay with a discreet muted-slate wall stencil reading 'XC Bath' in the background. Clear depth of field, documentary lighting, no overlaid labels.
+```
+
+### 正文配图 3：`walk-in-bathtub-interior-safety-grab-bars.jpg`
+- **保存路径**: `src/assets/images/blog/walk-in-bathtub-interior-safety-grab-bars.jpg`
+- **正文嵌入代码**: `![Interior view of a walk-in bathtub showing textured slip-resistant floor, comfort-height seat, and stainless grab bars](@assets/images/blog/walk-in-bathtub-interior-safety-grab-bars.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 high-angle interior architectural photograph looking into an accessible white walk-in bathtub basin, showing a micro-textured diamond slip-resistant floor pad, contoured comfort-height built-in seat, two brushed 304 stainless steel angled grab bars bolted to reinforced backing, a Roman quick-fill spout, thermostatic temperature dial, and handheld shower wand. Warm travertine bathroom walls and soft overhead lighting. A small understated satin-finish metal tag reading 'XC Bath' sits flush on the deck rim corner. Clean realistic photography, no promotional text.
+```
+
+### 正文配图 4：`walk-in-bathtub-factory-hydrostatic-leak-test.jpg`
+- **保存路径**: `src/assets/images/blog/walk-in-bathtub-factory-hydrostatic-leak-test.jpg`
+- **正文嵌入代码**: `![Factory quality control technician checking a filled walk-in bathtub door seam during hydrostatic leak testing](@assets/images/blog/walk-in-bathtub-factory-hydrostatic-leak-test.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 documentary-style industrial photograph inside a modern sanitary ware testing bay, showing a technician in neat navy workwear holding a white dry inspection cloth and handheld moisture meter along the lower outer door seal of a walk-in bathtub filled nearly to the overflow rim with clear water. Clean gray epoxy floor with dry perimeter paper strips around the tub base and a restrained vertical signage panel reading 'ChinaBathtub' on the rear bay wall. Crisp diffused bay lighting, realistic textures, no overlaid text.
+```
+
+---
