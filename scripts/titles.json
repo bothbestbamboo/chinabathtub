@@ -120,10 +120,10 @@
     "model": "gemini-web-account"
   },
   {
-    "title": "Bathroom Waterproofing Membrane Guide for Wet Rooms and Showers",
-    "slug": "",
-    "published": false,
-    "model": ""
+    "title": "Bathroom Waterproofing Membrane: Wet Room and Shower Spec Guide",
+    "slug": "bathroom-waterproofing-membrane-wet-room-shower-spec-guide",
+    "published": true,
+    "model": "gemini-web-account"
   },
   {
     "title": "Rainfall Shower Heads: Water Pressure and Flow Rate Selection",

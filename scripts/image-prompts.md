@@ -126,3 +126,42 @@ Photorealistic 16:9 documentary-style industrial photograph inside a modern sani
 ```
 
 ---
+
+## Bathroom Waterproofing Membrane: Wet Room and Shower Spec Guide
+- **发布时间**: 2026-12-20T16:12:49.091Z
+- **生成模型**: `gemini-web-account`
+- **文章 Slug**: `bathroom-waterproofing-membrane-wet-room-shower-spec-guide`
+- **图片总计**: 1 张封面图 + 3 张正文配图（16:9）
+
+### 封面图：`bathroom-waterproofing-membrane-wet-room-shower-spec-guide.jpg`
+- **保存路径**: `src/assets/images/blog/bathroom-waterproofing-membrane-wet-room-shower-spec-guide.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Editorial architectural photograph in 16:9 widescreen aspect ratio of an upscale hospitality wet room during final finishing, showing a clean cutaway wall and floor corner exposing layered cement backer board, bonded orange polyethylene waterproofing sheet membrane, notched thin-set mortar, and matte grey large-format porcelain tile beside a minimalist white freestanding soaking tub. Soft natural daylight enters through frosted glass, highlighting a stainless steel linear floor drain and brushed nickel wall valve. Resting subtly on the dry vanity ledge is a small matte ceramic sample card stamped with clean minimalist text reading "XC Bath". Shot on a 35mm architectural tilt-shift lens, sharp vertical lines, photorealistic editorial photography, balanced contrast, no watermarks or clutter.
+```
+
+### 正文配图 1：`bathroom-waterproofing-membrane-layer-comparison.jpg`
+- **保存路径**: `src/assets/images/blog/bathroom-waterproofing-membrane-layer-comparison.jpg`
+- **正文嵌入代码**: `![Side-by-side cutaway showing bonded sheet membrane, liquid elastomeric coating, and cementitious mortar layers](@assets/images/blog/bathroom-waterproofing-membrane-layer-comparison.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Clean technical studio photograph in 16:9 widescreen aspect ratio comparing three mounted architectural wall-and-floor mock-up assemblies side by side on a light concrete workbench: left shows a textured polyethylene bonded sheet membrane over cement board, center shows a cured teal liquid-applied elastomeric membrane with embedded reinforcing mesh, and right shows a grey two-component flexible cementitious waterproofing layer beneath notched thin-set mortar and porcelain tile. Crisp diffused overhead studio lighting, sharp material textures, and a small discreet brushed-aluminum specifier plaque placed at the corner edge of the workbench reading "ChinaBathtub". Photorealistic B2B architectural sample style, clean neutral background, no floating graphics or arrows.
+```
+
+### 正文配图 2：`wet-room-linear-drain-waterproofing-flange-detail.jpg`
+- **保存路径**: `src/assets/images/blog/wet-room-linear-drain-waterproofing-flange-detail.jpg`
+- **正文嵌入代码**: `![Installer sealing a prefabricated waterproof collar around a stainless linear wet room drain flange](@assets/images/blog/wet-room-linear-drain-waterproofing-flange-detail.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Close-up documentary construction photograph in 16:9 widescreen aspect ratio inside a commercial hotel wet room during waterproofing installation. Gloved installer hands press a nonwoven waterproofing sealing band smoothly into fresh thin-set mortar around a stainless steel linear drain bonding flange and an inside floor-to-wall corner transition. A notched trowel, seam roller, and rolled membrane coil rest nearby on the sloped concrete screed. Bright even worklight highlights mortar ridges and membrane overlaps. On a drying rack in the background rests a white contractor specification binder displaying subtle clean lettering reading "XC Bath" on the spine. Photorealistic trade-craft photography, crisp natural depth of field.
+```
+
+### 正文配图 3：`commercial-wet-room-bathtub-flood-test-inspection.jpg`
+- **保存路径**: `src/assets/images/blog/commercial-wet-room-bathtub-flood-test-inspection.jpg`
+- **正文嵌入代码**: `![Completed waterproofing flood test inside a modern wet room built for a freestanding acrylic bathtub](@assets/images/blog/commercial-wet-room-bathtub-flood-test-inspection.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Wide architectural inspection photograph in 16:9 widescreen aspect ratio of a bright commercial multi-family wet room undergoing a standing-water flood test before tiling. Clear still water fills the recessed curbless shower zone enclosed by a temporary sealed dam, coated in a cured slate-blue elastomeric waterproofing membrane extending cleanly up the perimeter walls and around rough-in plumbing valves, while an adjacent platform awaits a freestanding soaking tub. An inspector clipboard, moisture meter, and a compact white hard hat resting near the doorway carry subtle clean lettering reading "ChinaBathtub". Natural window light reflects cleanly across the calm water surface. Photorealistic engineering inspection photography, crisp geometry.
+```
+
+---
