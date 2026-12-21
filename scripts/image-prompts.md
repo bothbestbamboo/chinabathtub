@@ -165,3 +165,41 @@ Wide architectural inspection photograph in 16:9 widescreen aspect ratio of a br
 ```
 
 ---
+## Rainfall Shower Heads: Water Pressure and Flow Rate Selection Standards
+- **发布时间**: 2026-12-21T16:08:41.285Z
+- **生成模型**: `gemini-web-account`
+- **文章 Slug**: `rainfall-shower-heads-water-pressure-flow-rate-selection`
+- **图片总计**: 1 张封面图 + 3 张正文配图（16:9）
+
+### 封面图：`rainfall-shower-heads-water-pressure-flow-rate-selection.jpg`
+- **保存路径**: `src/assets/images/blog/rainfall-shower-heads-water-pressure-flow-rate-selection.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Editorial architectural photograph in 16:9 widescreen aspect ratio of a sunlit luxury stone bathroom featuring a flush ceiling-mounted 300 mm brushed stainless steel rainfall shower head releasing crisp, evenly spaced vertical rain droplets over warm honed travertine walls, recessed wall niche, matte brushed nickel wall-mounted thermostatic mixer plate, clear frameless glass partition, natural side daylight showing water clarity, subtle laser-etched XC Bath branding along the lower corner of the brushed stainless wall escutcheon plate, ultra-sharp commercial interior photography, zero clutter, realistic plumbing proportions.
+```
+
+### 正文配图 1：`rainfall-shower-head-dynamic-pressure-cross-section.jpg`
+- **保存路径**: `src/assets/images/blog/rainfall-shower-head-dynamic-pressure-cross-section.jpg`
+- **正文嵌入代码**: `![Technical cutaway illustration of a stainless steel rainfall shower head showing internal water chamber, silicone anti-scale nozzles, and swivel ball joint](@assets/images/blog/rainfall-shower-head-dynamic-pressure-cross-section.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Clean architectural technical cutaway illustration in 16:9 widescreen aspect ratio showing a cross-section of a 300 mm brushed 304 stainless steel rainfall shower head with solid brass swivel ball joint, shallow baffled internal water distribution chamber, directional blue laminar water flow paths filling evenly from center to perimeter, and flexible gray silicone rubber anti-scale nozzles emitting uniform rain droplets, minimal light neutral studio background, clean sans-serif minimal engineering callouts with discreet ChinaBathtub branding badge in the lower right corner, photorealistic industrial rendering style.
+```
+
+### 正文配图 2：`concealed-thermostatic-shower-valve-supply-manifold.jpg`
+- **保存路径**: `src/assets/images/blog/concealed-thermostatic-shower-valve-supply-manifold.jpg`
+- **正文嵌入代码**: `![Exposed rough-in installation of a three-quarter-inch DZR brass concealed thermostatic shower valve and dual-outlet manifold inside a stone-clad wall cavity](@assets/images/blog/concealed-thermostatic-shower-valve-supply-manifold.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Realistic commercial construction detail photograph in 16:9 widescreen aspect ratio showing a concealed 3/4-inch solid DZR brass thermostatic mixing valve body with integrated check valves, isolation stops, dual overhead and hand-shower outlet ports, swept copper and thick-wall PPR supply risers connected cleanly inside a waterproofed cement-board bathroom wall cavity prior to tiling, crisp directional workshop lighting highlighting brass machining quality, discreet stamped XC Bath logo mark on the matte stainless rough-in plaster guard frame, authoritative architectural engineering photography.
+```
+
+### 正文配图 3：`oversized-ceiling-rainfall-shower-head-high-rise-suite.jpg`
+- **保存路径**: `src/assets/images/blog/oversized-ceiling-rainfall-shower-head-high-rise-suite.jpg`
+- **正文嵌入代码**: `![Recessed 400 mm brushed stainless steel rainfall shower head inside a high-rise luxury hotel suite with linear floor drain](@assets/images/blog/oversized-ceiling-rainfall-shower-head-high-rise-suite.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Wide architectural interior photograph in 16:9 widescreen aspect ratio of a contemporary high-rise hospitality wet room featuring a recessed 400 mm brushed 316 stainless steel ceiling rainfall shower canopy running smoothly above warm gray limestone floor tiles fitted with a long perimeter stainless linear drain, wall-mounted hand shower rail and dual-control thermostatic trim, diffused recessed cove lighting, calm panoramic frosted daylight window, subtle etched XC Bath watermark discreetly placed in the bottom left glass corner, high-end architectural digest style.
+```
+
+---
