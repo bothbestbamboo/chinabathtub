@@ -37,3 +37,7 @@ scripts/deleted/
 *.7z
 
 .gemini-profile/
+scripts/titles.bak.json
+scripts/titles-preview.json
+scripts/auto-titles.log
+
