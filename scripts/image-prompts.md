@@ -165,3 +165,42 @@ Wide architectural interior photograph in 16:9 widescreen aspect ratio of a cont
 ```
 
 ---
+
+## 6mm vs. 8mm vs. 10mm Tempered Glass for Shower Rooms: Specs, Hardware, and Cost
+- **发布时间**: 2026-12-22T22:05:59.715Z
+- **生成模型**: `gemini-web-account`
+- **文章 Slug**: `6mm-vs-8mm-vs-10mm-tempered-glass-shower-rooms`
+- **图片总计**: 1 张封面图 + 3 张正文配图（16:9）
+
+### 封面图：`6mm-vs-8mm-vs-10mm-tempered-glass-shower-rooms.jpg`
+- **保存路径**: `src/assets/images/blog/6mm-vs-8mm-vs-10mm-tempered-glass-shower-rooms.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Editorial architectural photography in 16:9 aspect ratio showing a bright luxury bathroom showroom displaying three minimalist walk-in glass shower enclosure panels aligned slightly in perspective to highlight edge thickness differences across 6mm, 8mm, and 10mm tempered glass, polished chrome and brushed brass hardware, pale travertine stone walls, warm natural daylight catching subtle pale green and ultra-clear glass edges, sleek minimalist etched glass signage near the lower corner softly reading 'XC Bath', crisp realistic camera optics, clean uncluttered commercial sanitary ware catalog aesthetic
+```
+
+### 正文配图 1：`tempered-glass-edge-thickness-6mm-8mm-10mm-comparison.jpg`
+- **保存路径**: `src/assets/images/blog/tempered-glass-edge-thickness-6mm-8mm-10mm-comparison.jpg`
+- **正文嵌入代码**: `![Macro cross-section view of polished 6mm, 8mm, and 10mm tempered shower glass edges](@assets/images/blog/tempered-glass-edge-thickness-6mm-8mm-10mm-comparison.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Studio macro product photograph in 16:9 aspect ratio showing three vertically positioned tempered shower glass sample panels side by side on a matte dark slate countertop: 6mm clear glass on the left, 8mm flat-polished edge in the center, and thick 10mm ultra-clear low-iron flat-polished edge on the right, dramatic side lighting emphasizing crystal clarity and refractive thickness differences, subtle brushed aluminum laser-etched sample badge resting beside the panels reading 'ChinaBathtub', razor sharp edge polish details, clean technical specification photography
+```
+
+### 正文配图 2：`shower-door-hinge-hardware-8mm-10mm-glass-load.jpg`
+- **保存路径**: `src/assets/images/blog/shower-door-hinge-hardware-8mm-10mm-glass-load.jpg`
+- **正文嵌入代码**: `![Heavy-duty solid stainless steel wall-to-glass shower hinge mounted on thick frameless tempered glass](@assets/images/blog/shower-door-hinge-hardware-8mm-10mm-glass-load.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Architectural detail close-up photograph in 16:9 aspect ratio inside a contemporary shower room showing a heavy-duty solid stainless steel brushed nickel wall-to-glass pivot hinge securely mounted to a thick 10mm frameless tempered glass shower door, clean transparent silicone gasket visible inside the notch cutout, large-format warm porcelain tile wall backdrop, subtle laser-engraved mark reading 'XC Bath' on the stainless hinge cover plate, crisp natural side lighting highlighting precision machining and glass edge clarity, realistic commercial bathroom photography
+```
+
+### 正文配图 3：`low-iron-frameless-shower-enclosure-hospitality-install.jpg`
+- **保存路径**: `src/assets/images/blog/low-iron-frameless-shower-enclosure-hospitality-install.jpg`
+- **正文嵌入代码**: `![Frameless 10mm low-iron tempered glass walk-in shower panel installed in a stone hospitality suite](@assets/images/blog/low-iron-frameless-shower-enclosure-hospitality-install.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Wide architectural interior photograph in 16:9 aspect ratio of an upscale boutique hotel bathroom featuring a floor-to-ceiling frameless 10mm ultra-clear tempered glass walk-in shower screen anchored with slim matte black U-channels and a minimalist overhead stabilizing bar, warm limestone floor tiles, freestanding white solid-surface bathtub beside the enclosure, subtle matte black frosted plaque near the showroom threshold reading 'ChinaBathtub', soft balanced architectural lighting, realistic high-resolution editorial photography
+```
+
+---
