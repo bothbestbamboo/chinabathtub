@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T12:17:59.343Z",
+  "updatedAt": "2026-12-22T05:00:18.650Z",
   "stats": {
     "totalRecords": 62,
     "uniqueTitlesForDedup": 62,
-    "unpublishedInQueue": 25,
+    "unpublishedInQueue": 24,
     "lowWatermark": 15,
     "needReplenish": false
   },
@@ -159,6 +159,12 @@
       "published": true
     },
     {
+      "slug": "rainfall-shower-heads-water-pressure-flow-rate-selection",
+      "finalTitle": "Rainfall Shower Heads: Water Pressure and Flow Rate Selection Standards",
+      "plannedTitle": "",
+      "published": true
+    },
+    {
       "slug": "shower-enclosure-vs-shower-screen-comparison",
       "finalTitle": "Shower Enclosure vs. Shower Screen: Which One Do You Actually Need?",
       "plannedTitle": "",
@@ -229,12 +235,6 @@
       "finalTitle": "Wall-Mounted vs. Floor-Standing Bathroom Cabinet Installation: Which Is Easier?",
       "plannedTitle": "",
       "published": true
-    },
-    {
-      "slug": "",
-      "finalTitle": "Rainfall Shower Heads: Water Pressure and Flow Rate Selection",
-      "plannedTitle": "",
-      "published": false
     },
     {
       "slug": "",
@@ -407,6 +407,7 @@
     "One-Piece Bathtub vs. Built-In Tub: Which Should You Buy for Your Home?",
     "Outdoor Soaking Tub Guide: Materials, Plumbing, and Drainage Setup",
     "PVC vs. Plywood Bathroom Vanities: Engineering Comparison for High-Humidity Climates",
+    "Rainfall Shower Heads: Water Pressure and Flow Rate Selection Standards",
     "Shower Enclosure vs. Shower Screen: Which One Do You Actually Need?",
     "Shower Panel Buying Guide: Features Every Buyer Should Check Before Ordering",
     "Shower Room Designs for Accessibility and Aging in Place: Best Layouts and Safety Features",
@@ -419,7 +420,6 @@
     "Walk-In Bathtubs: Door Seals, Drain Speed, and Safety Specs",
     "Wall-Hung Toilets and Concealed Cisterns: Frame and Load Capacity Guide",
     "Wall-Mounted vs. Floor-Standing Bathroom Cabinet Installation: Which Is Easier?",
-    "Rainfall Shower Heads: Water Pressure and Flow Rate Selection",
     "6mm vs. 8mm vs. 10mm Tempered Glass for Shower Rooms Explained",
     "Recessed vs. Surface-Mount Medicine Cabinets: Wall Depth Guide",
     "Roca Bathroom Cabinets and Ceramics: Product Lines for Projects",
