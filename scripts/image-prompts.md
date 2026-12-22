@@ -2,45 +2,6 @@
 
 > 每次自动发布博文后，对应的 Slug、图片保存路径及 16:9 英文生图提示词会自动追加在下方。
 
-## Hansgrohe vs. Grohe Shower Systems: Valve Tech & Long-Term Durability
-- **发布时间**: 2026-12-16T16:08:05.469Z
-- **生成模型**: `gemini-web-account`
-- **文章 Slug**: `hansgrohe-vs-grohe-shower-systems-valve-tech-durability`
-- **图片总计**: 1 张封面图 + 3 张正文配图（16:9）
-
-### 封面图：`hansgrohe-vs-grohe-shower-systems-valve-tech-durability.jpg`
-- **保存路径**: `src/assets/images/blog/hansgrohe-vs-grohe-shower-systems-valve-tech-durability.jpg`
-- **英文生图提示词 (16:9)**:
-```text
-Architectural studio product photography in 16:9 widescreen aspect ratio comparing two precision German concealed shower mixer trims in brushed bronze and polished chrome mounted on honed dark slate stone wall panels, subtle laser-engraved XC Bath architectural specification plaque on the lower right stone plinth, crisp directional lighting, clean minimal luxury bathroom showroom aesthetic, photorealistic 8k detail
-```
-
-### 正文配图 1：`hansgrohe-ibox-universal-2-vs-grohe-rapido-smartbox-rough-in.jpg`
-- **保存路径**: `src/assets/images/blog/hansgrohe-ibox-universal-2-vs-grohe-rapido-smartbox-rough-in.jpg`
-- **正文嵌入代码**: `![Cutaway engineering comparison of Hansgrohe iBox Universal 2 and Grohe Rapido SmartBox concealed rough-in valves](@assets/images/blog/hansgrohe-ibox-universal-2-vs-grohe-rapido-smartbox-rough-in.jpg)`
-- **英文生图提示词 (16:9)**:
-```text
-Technical architectural cutaway photograph in 16:9 widescreen aspect ratio showing two concealed brass shower rough-in valve boxes side by side inside a cutaway tiled shower wall assembly, highlighting internal DZR brass waterways, elastomeric acoustic sealing gaskets, and depth markings, subtle watermark badge reading ChinaBathtub in the bottom corner, bright studio lighting, clean engineering documentation style
-```
-
-### 正文配图 2：`thermostatic-wax-cartridge-ceramic-disc-shower-valve-cutaway.jpg`
-- **保存路径**: `src/assets/images/blog/thermostatic-wax-cartridge-ceramic-disc-shower-valve-cutaway.jpg`
-- **正文嵌入代码**: `![Macro cross-section of a thermostatic wax element cartridge and lubricated ceramic disc assembly](@assets/images/blog/thermostatic-wax-cartridge-ceramic-disc-shower-valve-cutaway.jpg)`
-- **英文生图提示词 (16:9)**:
-```text
-Macro studio engineering photograph in 16:9 widescreen aspect ratio of precision-machined brass thermostatic shower cartridges and dual ceramic discs arranged on a matte graphite inspection mat, showing copper-wax thermal actuator, stainless steel return spring, and silicone seals, subtle engraved XC Bath technical tag beside the components, razor-sharp focus, commercial product photography
-```
-
-### 正文配图 3：`pvd-brushed-bronze-chrome-shower-trim-durability-test.jpg`
-- **保存路径**: `src/assets/images/blog/pvd-brushed-bronze-chrome-shower-trim-durability-test.jpg`
-- **正文嵌入代码**: `![PVD brushed bronze and chrome thermostatic shower trim plates showing scratch-resistant surface finishes](@assets/images/blog/pvd-brushed-bronze-chrome-shower-trim-durability-test.jpg)`
-- **英文生图提示词 (16:9)**:
-```text
-Close-up architectural interior photograph in 16:9 widescreen aspect ratio of luxury walk-in shower wall fittings featuring a brushed bronze push-button thermostatic trim and rain showerhead beside a polished chrome rotary thermostatic mixer on large-format porcelain slabs, subtle ChinaBathtub specification label on the architectural sample board, soft natural daylight, ultra-clean commercial photography
-```
-
----
-
 ## LED Anti-Fog Bathroom Mirrors: IP Ratings, Wiring, and Lumens Standards
 - **发布时间**: 2026-12-18T16:09:51.250Z
 - **生成模型**: `gemini-web-account`
@@ -165,6 +126,7 @@ Wide architectural inspection photograph in 16:9 widescreen aspect ratio of a br
 ```
 
 ---
+
 ## Rainfall Shower Heads: Water Pressure and Flow Rate Selection Standards
 - **发布时间**: 2026-12-21T16:08:41.285Z
 - **生成模型**: `gemini-web-account`
