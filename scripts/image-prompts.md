@@ -204,3 +204,41 @@ Wide architectural interior photograph in 16:9 aspect ratio of an upscale boutiq
 ```
 
 ---
+## Recessed vs. Surface-Mount Medicine Cabinets: Wall Depth & Framing Guide
+- **发布时间**: 2026-12-23T16:06:56.451Z
+- **生成模型**: `gemini-web-account`
+- **文章 Slug**: `recessed-vs-surface-mount-medicine-cabinets-wall-depth-guide`
+- **图片总计**: 1 张封面图 + 3 张正文配图（16:9）
+
+### 封面图：`recessed-vs-surface-mount-medicine-cabinets-wall-depth-guide.jpg`
+- **保存路径**: `src/assets/images/blog/recessed-vs-surface-mount-medicine-cabinets-wall-depth-guide.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 architectural photograph of a modern hospitality bathroom showcasing a flush recessed mirrored LED medicine cabinet integrated seamlessly into large-format warm limestone wall tile above a floating oak vanity and ceramic undermount basin. Crisp narrow perimeter frame showing minimal wall projection, warm indirect backlighting, matte brushed nickel wall-mounted faucet, soft natural daylight entering from the side. A subtle laser-etched "XC Bath" brand mark appears discreetly in the lower-right corner of the mirror glass. High-resolution architectural digest styling, clean composition, 16:9 aspect ratio.
+```
+
+### 正文配图 1：`recessed-vs-surface-mount-wall-depth-cross-section.jpg`
+- **保存路径**: `src/assets/images/blog/recessed-vs-surface-mount-wall-depth-cross-section.jpg`
+- **正文嵌入代码**: `![Architectural cutaway comparing recessed, semi-recessed, and surface-mount medicine cabinet wall depth profiles](@assets/images/blog/recessed-vs-surface-mount-wall-depth-cross-section.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Clean 16:9 technical architectural cross-section diagram illustrating three side-by-side bathroom wall cutaway profiles: left showing a recessed medicine cabinet seated inside a timber stud cavity behind cement board and tile, center showing a semi-recessed cabinet partially projecting forward, and right showing a surface-mount cabinet hung flush on the tiled wall face. Crisp slate blue and warm sandstone engineering linework on a matte off-white drafting background, subtle millimeter depth callouts for cavity and projection, and a small refined "XC Bath" specification stamp in the bottom-right corner. Clean flat technical illustration, 16:9 aspect ratio.
+```
+
+### 正文配图 2：`medicine-cabinet-wall-framing-rough-opening.jpg`
+- **保存路径**: `src/assets/images/blog/medicine-cabinet-wall-framing-rough-opening.jpg`
+- **正文嵌入代码**: `![Framed rough opening inside bathroom stud wall showing header, sill, and conduit for recessed medicine cabinet](@assets/images/blog/medicine-cabinet-wall-framing-rough-opening.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 interior construction detail photograph of a bathroom wall prepared for a recessed medicine cabinet. Shows a square plumb rough opening framed with galvanized cold-formed steel studs, horizontal header, bottom sill channel, moisture-resistant gray cement backer board cleanly cut out, and a recessed electrical conduit box inside the cavity. On the floor margin sits a partially visible corrugated delivery carton subtly printed with "ChinaBathtub" in muted charcoal ink. Bright even jobsite lighting, sharp architectural detail, 16:9 aspect ratio.
+```
+
+### 正文配图 3：`surface-mount-aluminum-medicine-cabinet-side-profile.jpg`
+- **保存路径**: `src/assets/images/blog/surface-mount-aluminum-medicine-cabinet-side-profile.jpg`
+- **正文嵌入代码**: `![Side-angle view of slim anodized aluminum surface-mount LED medicine cabinet with mirrored side kit above vanity](@assets/images/blog/surface-mount-aluminum-medicine-cabinet-side-profile.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Crisp 16:9 architectural side-angle photograph of a slim-profile anodized aluminum surface-mount LED medicine cabinet installed above a compact white ceramic vanity countertop. Highlights clean mirrored side panels framing the cabinet body projection relative to the wall tile and modern single-lever basin faucet. Subtle frosted "XC Bath" branding etched discreetly along the lower edge of the mirrored side panel. Balanced neutral bathroom lighting, subtle natural shadows, sharp focus, 16:9 aspect ratio.
+```
+
+---
