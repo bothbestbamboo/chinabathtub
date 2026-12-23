@@ -1,13 +1,19 @@
 {
-  "updatedAt": "2026-12-22T05:00:18.650Z",
+  "updatedAt": "2026-12-23T13:31:02.864Z",
   "stats": {
     "totalRecords": 62,
     "uniqueTitlesForDedup": 62,
-    "unpublishedInQueue": 24,
+    "unpublishedInQueue": 23,
     "lowWatermark": 15,
     "needReplenish": false
   },
   "entries": [
+    {
+      "slug": "6mm-vs-8mm-vs-10mm-tempered-glass-shower-rooms",
+      "finalTitle": "6mm vs. 8mm vs. 10mm Tempered Glass for Shower Rooms: Specs, Hardware, and Cost",
+      "plannedTitle": "",
+      "published": true
+    },
     {
       "slug": "acrylic-vs-solid-surface-freestanding-bathtubs",
       "finalTitle": "Acrylic vs. Solid Surface Freestanding Bathtubs: Material & Performance Guide",
@@ -238,12 +244,6 @@
     },
     {
       "slug": "",
-      "finalTitle": "6mm vs. 8mm vs. 10mm Tempered Glass for Shower Rooms Explained",
-      "plannedTitle": "",
-      "published": false
-    },
-    {
-      "slug": "",
       "finalTitle": "Recessed vs. Surface-Mount Medicine Cabinets: Wall Depth Guide",
       "plannedTitle": "",
       "published": false
@@ -382,6 +382,7 @@
     }
   ],
   "dedupTitles": [
+    "6mm vs. 8mm vs. 10mm Tempered Glass for Shower Rooms: Specs, Hardware, and Cost",
     "Acrylic vs. Solid Surface Freestanding Bathtubs: Material & Performance Guide",
     "Bathroom Vanity: Single vs. Double Sink Guide for Hotels and Homes",
     "Bathroom Vanity Size Guide: How to Pick the Right Width for Any Space",
@@ -420,7 +421,6 @@
     "Walk-In Bathtubs: Door Seals, Drain Speed, and Safety Specs",
     "Wall-Hung Toilets and Concealed Cisterns: Frame and Load Capacity Guide",
     "Wall-Mounted vs. Floor-Standing Bathroom Cabinet Installation: Which Is Easier?",
-    "6mm vs. 8mm vs. 10mm Tempered Glass for Shower Rooms Explained",
     "Recessed vs. Surface-Mount Medicine Cabinets: Wall Depth Guide",
     "Roca Bathroom Cabinets and Ceramics: Product Lines for Projects",
     "Wall-Hung vs. Freestanding Bathroom Cabinets: Load and Plumbing",
