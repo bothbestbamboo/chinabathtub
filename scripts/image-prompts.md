@@ -2,45 +2,6 @@
 
 > 每次自动发布博文后，对应的 Slug、图片保存路径及 16:9 英文生图提示词会自动追加在下方。
 
-## LED Anti-Fog Bathroom Mirrors: IP Ratings, Wiring, and Lumens Standards
-- **发布时间**: 2026-12-18T16:09:51.250Z
-- **生成模型**: `gemini-web-account`
-- **文章 Slug**: `led-anti-fog-bathroom-mirrors-ip-ratings-wiring-lumens`
-- **图片总计**: 1 张封面图 + 3 张正文配图（16:9）
-
-### 封面图：`led-anti-fog-bathroom-mirrors-ip-ratings-wiring-lumens.jpg`
-- **保存路径**: `src/assets/images/blog/led-anti-fog-bathroom-mirrors-ip-ratings-wiring-lumens.jpg`
-- **英文生图提示词 (16:9)**:
-```text
-Architectural interior photograph in 16:9 aspect ratio of a modern luxury hotel bathroom featuring dual frameless LED anti-fog bathroom mirrors mounted above a honed stone double vanity. Crisp 4000K front-and-backlit mirror illumination casts even, shadow-free light across matte black basin faucets, while subtle condensation along the adjacent shower partition contrasts with the completely clear, fog-free mirror surfaces. Clean architectural lighting, realistic reflections, subtle laser-etched XC Bath branding mark in the lower corner of the mirror glass.
-```
-
-### 正文配图 1：`led-bathroom-mirror-ip44-electrical-zones.jpg`
-- **保存路径**: `src/assets/images/blog/led-bathroom-mirror-ip44-electrical-zones.jpg`
-- **正文嵌入代码**: `![Architectural cross-section of bathroom electrical zones and IP44 LED anti-fog mirror placement](@assets/images/blog/led-bathroom-mirror-ip44-electrical-zones.jpg)`
-- **英文生图提示词 (16:9)**:
-```text
-Clean architectural technical cross-section illustration in 16:9 aspect ratio showing a contemporary tiled bathroom with clearly delineated electrical safety zones: Zone 0 inside the bathtub, Zone 1 directly above the tub to 2.25 meters, and Zone 2 extending 600 millimeters around the vanity basin and wet perimeter. A wall-mounted LED anti-fog mirror sits properly positioned in Zone 2 with minimalist dimension callouts, slate grey and warm neutral architectural drafting palette, and a subtle XC Bath brand mark in the lower title block.
-```
-
-### 正文配图 2：`anti-fog-mirror-rear-wiring-driver-assembly.jpg`
-- **保存路径**: `src/assets/images/blog/anti-fog-mirror-rear-wiring-driver-assembly.jpg`
-- **正文嵌入代码**: `![Rear assembly of an LED anti-fog bathroom mirror showing sealed IP65 driver and PET heating pad](@assets/images/blog/anti-fog-mirror-rear-wiring-driver-assembly.jpg)`
-- **英文生图提示词 (16:9)**:
-```text
-High-detail industrial studio photograph in 16:9 aspect ratio showing the rear side of a commercial-grade LED anti-fog bathroom mirror resting flat on a light architectural workbench. Visible internal engineering includes an anodized 6063 aluminum backframe, a sealed IP65 constant-voltage LED driver enclosure, a centralized white PET anti-fog heating pad bonded cleanly to the copper-free mirror backing, strain-relieved braided wiring leads, and a subtle brushed aluminum specification label reading XC Bath.
-```
-
-### 正文配图 3：`led-vanity-mirror-kelvin-cri-lighting-comparison.jpg`
-- **保存路径**: `src/assets/images/blog/led-vanity-mirror-kelvin-cri-lighting-comparison.jpg`
-- **正文嵌入代码**: `![Comparison of 3000K, 4000K, and 6000K color temperatures on a CRI 90+ LED bathroom mirror](@assets/images/blog/led-vanity-mirror-kelvin-cri-lighting-comparison.jpg)`
-- **英文生图提示词 (16:9)**:
-```text
-Architectural three-panel split lighting comparison photograph in 16:9 aspect ratio of a sleek frameless LED anti-fog bathroom mirror mounted over a light travertine vanity. Left panel shows 3000K warm spa white, center panel shows 4000K neutral daylight white, and right panel shows 6000K crisp cool white, all demonstrating high CRI 90+ true-to-life color rendering and smooth hotspot-free light diffusion across frosted glass borders, with subtle ChinaBathtub branding positioned cleanly in the lower right corner.
-```
-
----
-
 ## Walk-In Bathtubs: Door Seals, Drain Speed, and Safety Specs
 - **发布时间**: 2026-12-19T16:08:24.012Z
 - **生成模型**: `gemini-web-account`
@@ -204,6 +165,7 @@ Wide architectural interior photograph in 16:9 aspect ratio of an upscale boutiq
 ```
 
 ---
+
 ## Recessed vs. Surface-Mount Medicine Cabinets: Wall Depth & Framing Guide
 - **发布时间**: 2026-12-23T16:06:56.451Z
 - **生成模型**: `gemini-web-account`

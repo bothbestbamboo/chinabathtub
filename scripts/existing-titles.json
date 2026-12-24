@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T13:31:02.864Z",
+  "updatedAt": "2026-12-24T02:31:58.850Z",
   "stats": {
     "totalRecords": 62,
     "uniqueTitlesForDedup": 62,
-    "unpublishedInQueue": 23,
+    "unpublishedInQueue": 22,
     "lowWatermark": 15,
     "needReplenish": false
   },
@@ -171,6 +171,12 @@
       "published": true
     },
     {
+      "slug": "recessed-vs-surface-mount-medicine-cabinets-wall-depth-guide",
+      "finalTitle": "Recessed vs. Surface-Mount Medicine Cabinets: Wall Depth & Framing Guide",
+      "plannedTitle": "",
+      "published": true
+    },
+    {
       "slug": "shower-enclosure-vs-shower-screen-comparison",
       "finalTitle": "Shower Enclosure vs. Shower Screen: Which One Do You Actually Need?",
       "plannedTitle": "",
@@ -241,12 +247,6 @@
       "finalTitle": "Wall-Mounted vs. Floor-Standing Bathroom Cabinet Installation: Which Is Easier?",
       "plannedTitle": "",
       "published": true
-    },
-    {
-      "slug": "",
-      "finalTitle": "Recessed vs. Surface-Mount Medicine Cabinets: Wall Depth Guide",
-      "plannedTitle": "",
-      "published": false
     },
     {
       "slug": "",
@@ -409,6 +409,7 @@
     "Outdoor Soaking Tub Guide: Materials, Plumbing, and Drainage Setup",
     "PVC vs. Plywood Bathroom Vanities: Engineering Comparison for High-Humidity Climates",
     "Rainfall Shower Heads: Water Pressure and Flow Rate Selection Standards",
+    "Recessed vs. Surface-Mount Medicine Cabinets: Wall Depth & Framing Guide",
     "Shower Enclosure vs. Shower Screen: Which One Do You Actually Need?",
     "Shower Panel Buying Guide: Features Every Buyer Should Check Before Ordering",
     "Shower Room Designs for Accessibility and Aging in Place: Best Layouts and Safety Features",
@@ -421,7 +422,6 @@
     "Walk-In Bathtubs: Door Seals, Drain Speed, and Safety Specs",
     "Wall-Hung Toilets and Concealed Cisterns: Frame and Load Capacity Guide",
     "Wall-Mounted vs. Floor-Standing Bathroom Cabinet Installation: Which Is Easier?",
-    "Recessed vs. Surface-Mount Medicine Cabinets: Wall Depth Guide",
     "Roca Bathroom Cabinets and Ceramics: Product Lines for Projects",
     "Wall-Hung vs. Freestanding Bathroom Cabinets: Load and Plumbing",
     "Pop-Up vs. Toe-Tap Bathtub Drains: Overflow Sizing and Brass",
