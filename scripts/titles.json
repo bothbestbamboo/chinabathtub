@@ -144,10 +144,10 @@
     "model": "gemini-web-account"
   },
   {
-    "title": "Roca Bathroom Cabinets and Ceramics: Product Lines for Projects",
-    "slug": "",
-    "published": false,
-    "model": ""
+    "title": "Roca Bathroom Cabinets and Ceramics: Project Product Lines and Technical Specs",
+    "slug": "roca-bathroom-cabinets-ceramics-project-product-lines",
+    "published": true,
+    "model": "gemini-web-account"
   },
   {
     "title": "Wall-Hung vs. Freestanding Bathroom Cabinets: Load and Plumbing",

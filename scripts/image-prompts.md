@@ -204,3 +204,42 @@ Crisp 16:9 architectural side-angle photograph of a slim-profile anodized alumin
 ```
 
 ---
+
+## Roca Bathroom Cabinets and Ceramics: Project Product Lines and Technical Specs
+- **发布时间**: 2026-12-24T16:08:10.842Z
+- **生成模型**: `gemini-web-account`
+- **文章 Slug**: `roca-bathroom-cabinets-ceramics-project-product-lines`
+- **图片总计**: 1 张封面图 + 3 张正文配图（16:9）
+
+### 封面图：`roca-bathroom-cabinets-ceramics-project-product-lines.jpg`
+- **保存路径**: `src/assets/images/blog/roca-bathroom-cabinets-ceramics-project-product-lines.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Architectural interior photograph of a luxury commercial hotel bathroom showcasing a wall-hung matte white and light oak vanity cabinet paired with a crisp thin-rim white ceramic washbasin and a wall-hung rimless toilet, warm diffused architectural lighting, limestone wall tiles, clean minimalist European design aesthetic, subtle brushed metallic plaque on the counter corner reading 'XC Bath', shot on 35mm architectural tilt-shift lens, ultra-crisp realism, 16:9 aspect ratio
+```
+
+### 正文配图 1：`roca-bathroom-cabinets-ceramics-project-showroom.jpg`
+- **保存路径**: `src/assets/images/blog/roca-bathroom-cabinets-ceramics-project-showroom.jpg`
+- **正文嵌入代码**: `![Roca Ona and Inspira bathroom cabinets and Fineceramic basins arranged in a commercial architectural showroom](@assets/images/blog/roca-bathroom-cabinets-ceramics-project-showroom.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Wide-angle architectural photograph of a contemporary sanitary ware trade showroom displaying modular wall-hung bathroom vanity cabinets in highland green, matte white, and textured oak finishes paired with thin-edged square and soft-rounded ceramic washbasins, specification binders neatly stacked on a side ledge, clean glass partition wall in the background featuring a subtle frosted typography mark reading 'ChinaBathtub', balanced studio lighting, sharp focus, 16:9 aspect ratio
+```
+
+### 正文配图 2：`roca-fineceramic-supraglaze-basin-engineering.jpg`
+- **保存路径**: `src/assets/images/blog/roca-fineceramic-supraglaze-basin-engineering.jpg`
+- **正文嵌入代码**: `![Close-up architectural detail of thin-walled 5mm Fineceramic washbasin rim with Supraglaze coating](@assets/images/blog/roca-fineceramic-supraglaze-basin-engineering.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Macro architectural product photograph highlighting the ultra-thin 5mm edge profile of a gloss white Fineceramic washbasin with water sheeting smoothly across the hydrophilic glazed ceramic surface, brushed chrome single-lever basin mixer in soft background focus, technical material sample card resting beside the basin edge with subtle minimalist branding reading 'XC Bath', neutral stone countertop, crisp studio lighting, 16:9 aspect ratio
+```
+
+### 正文配图 3：`roca-wall-hung-vanity-hotel-suite-installation.jpg`
+- **保存路径**: `src/assets/images/blog/roca-wall-hung-vanity-hotel-suite-installation.jpg`
+- **正文嵌入代码**: `![Installed wall-hung bathroom vanity cabinet and Rimless toilet inside a contemporary hotel suite](@assets/images/blog/roca-wall-hung-vanity-hotel-suite-installation.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Interior architectural photography of a newly commissioned boutique hotel bathroom featuring a compact 800mm wall-hung double-drawer oak veneer bathroom cabinet with integrated ceramic basin, clear floor space beneath for commercial housekeeping access, adjacent wall-hung rimless toilet with dual-flush wall plate, recessed linear mirror lighting, subtle embossed logo on the folded white hand towel reading 'XC Bath', realistic natural daylight, 16:9 aspect ratio
+```
+
+---
