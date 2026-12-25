@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T05:00:17.470Z",
+  "updatedAt": "2026-12-25T05:00:33.123Z",
   "stats": {
     "totalRecords": 62,
     "uniqueTitlesForDedup": 62,
-    "unpublishedInQueue": 22,
+    "unpublishedInQueue": 21,
     "lowWatermark": 15,
     "needReplenish": false
   },
@@ -177,6 +177,12 @@
       "published": true
     },
     {
+      "slug": "roca-bathroom-cabinets-ceramics-project-product-lines",
+      "finalTitle": "Roca Bathroom Cabinets and Ceramics: Project Product Lines and Technical Specs",
+      "plannedTitle": "",
+      "published": true
+    },
+    {
       "slug": "shower-enclosure-vs-shower-screen-comparison",
       "finalTitle": "Shower Enclosure vs. Shower Screen: Which One Do You Actually Need?",
       "plannedTitle": "",
@@ -247,12 +253,6 @@
       "finalTitle": "Wall-Mounted vs. Floor-Standing Bathroom Cabinet Installation: Which Is Easier?",
       "plannedTitle": "",
       "published": true
-    },
-    {
-      "slug": "",
-      "finalTitle": "Roca Bathroom Cabinets and Ceramics: Product Lines for Projects",
-      "plannedTitle": "",
-      "published": false
     },
     {
       "slug": "",
@@ -410,6 +410,7 @@
     "PVC vs. Plywood Bathroom Vanities: Engineering Comparison for High-Humidity Climates",
     "Rainfall Shower Heads: Water Pressure and Flow Rate Selection Standards",
     "Recessed vs. Surface-Mount Medicine Cabinets: Wall Depth & Framing Guide",
+    "Roca Bathroom Cabinets and Ceramics: Project Product Lines and Technical Specs",
     "Shower Enclosure vs. Shower Screen: Which One Do You Actually Need?",
     "Shower Panel Buying Guide: Features Every Buyer Should Check Before Ordering",
     "Shower Room Designs for Accessibility and Aging in Place: Best Layouts and Safety Features",
@@ -422,7 +423,6 @@
     "Walk-In Bathtubs: Door Seals, Drain Speed, and Safety Specs",
     "Wall-Hung Toilets and Concealed Cisterns: Frame and Load Capacity Guide",
     "Wall-Mounted vs. Floor-Standing Bathroom Cabinet Installation: Which Is Easier?",
-    "Roca Bathroom Cabinets and Ceramics: Product Lines for Projects",
     "Wall-Hung vs. Freestanding Bathroom Cabinets: Load and Plumbing",
     "Pop-Up vs. Toe-Tap Bathtub Drains: Overflow Sizing and Brass",
     "How to Measure Rough-In Dimensions for Bathtubs and Vanities",

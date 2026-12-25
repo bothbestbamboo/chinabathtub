@@ -1,13 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { execSync, spawn } from 'node:child_process';
-import { chromium } from 'playwright';
+import { execSync } from 'node:child_process';
 
 const SITE_DOMAIN = 'www.chinabathtub.com';
 const BRAND_AUTHOR = 'XC Bath';
 const AUTO_GIT_PUSH = true;
-const GEMINI_PROFILE_DIR = 'D:\\gemini-auto-polish\\gemini-profile';
-const GEMINI_URL = 'https://gemini.google.com/app';
 
 const ROOT_DIR = process.cwd();
 const TITLES_PATH = path.join(ROOT_DIR, 'scripts', 'titles.json');
@@ -52,106 +49,158 @@ function syncImageCaseSensitivity() {
   }
 }
 
-async function ensureDedicatedChrome() {
-  const endpoint = 'http://127.0.0.1:9222';
-  try {
-    const res = await fetch(`${endpoint}/json/version`);
-    if (res.ok) return endpoint;
-  } catch (_) {}
-
-  const chromePath = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
-  fs.mkdirSync(GEMINI_PROFILE_DIR, { recursive: true });
-  const child = spawn(
-    chromePath,
-    [
-      '--remote-debugging-port=9222',
-      `--user-data-dir=${GEMINI_PROFILE_DIR}`,
-      '--no-first-run',
-      '--no-default-browser-check',
-      GEMINI_URL,
-    ],
-    { detached: true, stdio: 'ignore' }
-  );
-  child.unref();
-
-  for (let i = 0; i < 15; i++) {
-    await new Promise((r) => setTimeout(r, 1000));
-    try {
-      const res = await fetch(`${endpoint}/json/version`);
-      if (res.ok) return endpoint;
-    } catch (_) {}
-  }
-  throw new Error('启动独立 Chrome 调试端口 9222 失败，请检查 Chrome 安装路径。');
-}
-
-function readClipboardText() {
-  try {
-    return execSync(
-      'powershell -NoProfile -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; Get-Clipboard -Raw"',
-      { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }
-    ).trim();
-  } catch (_) {
-    return '';
-  }
-}
-
-async function requestGeminiWeb(prompt, requiredMarker = '"content"') {
+async function requestGeminiWeb(prompt, requiredMarker = '===BODY===') {
   const { requestGeminiWeb: sharedRequest } = await import('file:///D:/gemini-auto-polish/gemini-web-client.mjs');
   return await sharedRequest(prompt, requiredMarker, process.cwd());
+}
+
+function cleanSingleLine(val) {
+  return String(val || '')
+    .replace(/^```[a-z]*\s*/i, '')
+    .replace(/\s*```$/g, '')
+    .replace(/^["'“”`]+|["'“”`]+$/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function parseInlineImagesBlock(rawBlock) {
+  if (!rawBlock) return [];
+  const items = [];
+  const lines = String(rawBlock)
+    .replace(/^```[a-z]*\s*/i, '')
+    .replace(/\s*```$/g, '')
+    .split(/\r?\n/);
+
+  for (const rawLine of lines) {
+    const line = rawLine.replace(/^\s*(?:[-*•]|\d+[.)、])\s*/, '').trim();
+    if (!line || /^(?:none|n\/a|null|无|-)$/i.test(line)) continue;
+    if (!line.includes('|')) continue;
+
+    const parts = line.split('|').map((p) => cleanSingleLine(p));
+    if (parts.length >= 3) {
+      const filenameSlug = parts[0].replace(/^(?:slug|filename|file)\s*[:：]\s*/i, '').trim();
+      const alt = parts[1].replace(/^alt\s*[:：]\s*/i, '').trim();
+      const prompt = parts.slice(2).join(' | ').replace(/^prompt\s*[:：]\s*/i, '').trim();
+      if (prompt) items.push({ filenameSlug, alt, prompt });
+    } else if (parts.length === 2 && parts[1]) {
+      items.push({ filenameSlug: '', alt: parts[0], prompt: parts[1] });
+    }
+  }
+  return items.slice(0, 5);
+}
+
+function extractJsonObjectFallback(rawText) {
+  let cleaned = String(rawText || '')
+    .replace(/^```json\s*/i, '')
+    .replace(/^```\s*/i, '')
+    .replace(/\s*```$/i, '')
+    .trim();
+  const firstBrace = cleaned.indexOf('{');
+  const lastBrace = cleaned.lastIndexOf('}');
+  if (firstBrace !== -1 && lastBrace > firstBrace) cleaned = cleaned.slice(firstBrace, lastBrace + 1);
+  return JSON.parse(cleaned);
+}
+
+function parseArticleResponse(rawText) {
+  const cleaned = String(rawText || '')
+    .replace(/^\s*```(?:markdown|md|text|txt)?\s*\r?\n/i, '')
+    .replace(/\r?\n```\s*$/g, '')
+    .trim();
+
+  const headerRegex =
+    /^[ \t]*(?:#+\s*)?(?:\*\*|__)?={2,}\s*(TITLE|SLUG|DESCRIPTION|COVER_ALT|COVER_PROMPT|INLINE_IMAGES|BODY|CONTENT|END)\s*={2,}(?:\*\*|__)?[ \t]*(.*)$/gim;
+
+  const matches = [...cleaned.matchAll(headerRegex)];
+  if (matches.length > 0) {
+    const sections = {};
+    for (let i = 0; i < matches.length; i++) {
+      const key = matches[i][1].toUpperCase();
+      if (key === 'END') break;
+      const inlineVal = (matches[i][2] || '').trim();
+      const contentStart = matches[i].index + matches[i][0].length;
+      const contentEnd = i + 1 < matches.length ? matches[i + 1].index : cleaned.length;
+      const blockVal = cleaned.slice(contentStart, contentEnd).trim();
+      sections[key] = [inlineVal, blockVal].filter(Boolean).join('\n').trim();
+    }
+
+    const bodyText = (sections.BODY || sections.CONTENT || '')
+      .replace(/\r?\n```\s*$/g, '')
+      .trim();
+
+    if (sections.TITLE && bodyText) {
+      return {
+        title: cleanSingleLine(sections.TITLE),
+        slug: cleanSingleLine(sections.SLUG || ''),
+        description: cleanSingleLine(sections.DESCRIPTION || ''),
+        coverImage: {
+          alt: cleanSingleLine(sections.COVER_ALT || ''),
+          prompt: cleanSingleLine(sections.COVER_PROMPT || ''),
+        },
+        inlineImages: parseInlineImagesBlock(sections.INLINE_IMAGES),
+        content: bodyText,
+      };
+    }
+  }
+
+  // 兜底兼容：若模型偶发仍输出 JSON，自动解析
+  const obj = extractJsonObjectFallback(cleaned);
+  return {
+    title: cleanSingleLine(obj.title),
+    slug: cleanSingleLine(obj.slug || ''),
+    description: cleanSingleLine(obj.description || ''),
+    coverImage: {
+      alt: cleanSingleLine(obj.coverImage?.alt || obj.imageAlt || ''),
+      prompt: cleanSingleLine(obj.coverImage?.prompt || obj.imagePrompt || ''),
+    },
+    inlineImages: Array.isArray(obj.inlineImages) ? obj.inlineImages : [],
+    content: String(obj.content || obj.body || '').trim(),
+  };
 }
 
 function buildBlogPrompt(seedTitle, existingTitles) {
   const existingList = existingTitles.length > 0 ? existingTitles.slice(-30).join(' | ') : 'None yet';
   const topicInstruction =
     seedTitle && seedTitle.trim() !== ''
-      ? `Target Topic / Seed Title: "${seedTitle.trim()}". Optimize this title so that the core search keywords appear at the VERY BEGINNING of the title.`
-      : `No seed title was provided. Select a high-intent commercial-informational topic related to modern bathtubs, freestanding tubs, solid surface basins, LED bathroom vanities, or luxury sanitary ware for ${SITE_DOMAIN}. Avoid duplicating existing titles: [${existingList}]. Place core keywords at the VERY BEGINNING of the title.`;
+      ? `Target Topic / Seed Title: "${seedTitle.trim()}". Refine this title so the core search keywords appear at the very beginning.`
+      : `Select a high-intent commercial-informational topic related to modern bathtubs, freestanding tubs, solid surface basins, LED bathroom vanities, or luxury sanitary ware for ${SITE_DOMAIN}. Avoid duplicating existing titles: [${existingList}]. Place core keywords at the very beginning of the title.`;
 
   return `
-Write an authoritative, publication-ready English blog post of approximately 1,500 words for the sanitary ware website ${SITE_DOMAIN} (Author: ${BRAND_AUTHOR}).
+You are a seasoned bathroom architectural consultant writing an authoritative, publication-ready English blog post of approximately 1,500 words for ${SITE_DOMAIN} (Author: "${BRAND_AUTHOR}").
 
 ${topicInstruction}
 
-STRICT WRITING, GEO & FORMATTING RULES:
-1. GEO (Generative Engine Optimization): Structure the article with "conclusion-first" direct answers right beneath headings, clear verifiable engineering/material facts, and parameterized Markdown comparison tables.
-2. Outline & Internal Planning: Plan a thorough outline internally before writing, DO NOT include the outline in the final output.
-3. Zero Citations: Strictly NO citation markers anywhere in the text (no [1], [2], footnotes, "(Source: ...)", or reference section).
-4. Heading Hierarchy & Length:
-   - Do NOT include an H1 (#) title in the markdown body.
-   - Use ONLY H2 (##) and H3 (###) headings. NEVER use H4 (####) or deeper.
-   - Keep every H3 (###) heading concise (strictly under 45 characters) so it never wraps onto two lines.
-5. Tone, Style & Banned Phrases:
-   - Write naturally with high information density like a seasoned bathroom architectural consultant.
-   - STRICTLY FORBIDDEN words/phrases: "ultimate guide", "elevate", "transform", "today's", "in the world of", "in conclusion", "delve", "tapestry", "game-changer", "testament".
-   - Do NOT include mathematical formulas or raw code blocks in the article body.
-6. Multi-Image Generation Prompts & Sequential Inline Embedding:
-   - Decide on 2 to 4 inline body images PLUS 1 dedicated cover image.
-   - Every image prompt MUST specify a 16:9 aspect ratio and naturally incorporate subtle branding reading "${BRAND_AUTHOR}" or "ChinaBathtub".
-   - Give each inline image a descriptive, keyword-rich lowercase filename slug (NEVER use "new-01" or "image-1").
-   - Embed inline images sequentially inside "content" strictly as:
-     ![Descriptive Alt Text](@assets/images/blog/keyword-filename-slug.jpg)
-   - NEVER embed the cover image inside "content".
-7. Title & Slug Optimization: Core keywords at the VERY BEGINNING of the title; clean lowercase hyphen-separated URL slug.
+Editorial & Formatting Guidelines:
+1. GEO Structure: Open each section with a clear conclusion-first answer, verifiable engineering and material facts, and 1–2 parameterized Markdown comparison tables.
+2. No Visible Outline: Plan your structure internally and start directly with the article body.
+3. Clean References: Omit citation markers ([1], [2], footnotes, "(Source: ...)", or reference sections).
+4. Heading Hierarchy: Avoid H1 (#) and H4 (####) in the article body. Use only H2 (##) and concise H3 (###) headings (under 45 characters).
+5. Tone & Word Choice: Write naturally with high information density, without mathematical formulas, raw code blocks, or clichés ("ultimate guide", "elevate", "transform", "today's", "in the world of", "in conclusion", "delve", "tapestry", "game-changer", "testament").
+6. Multi-Image Prompts & Inline Embedding:
+   - Provide 1 dedicated cover image plus 2 to 4 inline body images, each with a detailed 16:9 English photography prompt featuring subtle "${BRAND_AUTHOR}" or "ChinaBathtub" branding where natural.
+   - Give each inline image a descriptive lowercase hyphenated filename slug (avoid generic names like "new-01" or "image-1").
+   - Embed the inline images sequentially inside the body as:
+     ![Descriptive Alt Text](@assets/images/blog/filename-slug.jpg)
+   - Keep the cover image out of the body text.
 
-CRITICAL OUTPUT RULE:
-Output ONLY a single valid JSON code block (\`\`\`json ... \`\`\`) with NO extra text before or after:
-{
-  "title": "Optimized title with core keywords at the very beginning",
-  "slug": "keyword-rich-article-slug",
-  "description": "Compelling 145-160 character SEO meta description",
-  "coverImage": {
-    "alt": "Clear descriptive alt text matching the optimized title",
-    "prompt": "Detailed English 16:9 cover image prompt including XC Bath or ChinaBathtub branding"
-  },
-  "inlineImages": [
-    {
-      "filenameSlug": "keyword-rich-inline-image-1-slug",
-      "alt": "Descriptive alt text for inline image 1",
-      "prompt": "Detailed English 16:9 image prompt for inline image 1 including XC Bath or ChinaBathtub branding"
-    }
-  ],
-  "content": "Full ~1500-word Markdown body with ## and short ### headings, Markdown tables, sequential inline images, and NO cover image"
-}
+Output Format:
+Reply in plain text using the exact section markers below (do not use JSON):
+
+===TITLE===
+Keyword-first article title here
+===SLUG===
+lowercase-hyphenated-article-slug
+===DESCRIPTION===
+145-160 character factual SEO meta description
+===COVER_ALT===
+Clear descriptive alt text matching the title
+===COVER_PROMPT===
+Detailed English 16:9 editorial cover image prompt featuring subtle XC Bath or ChinaBathtub branding
+===INLINE_IMAGES===
+inline-slug-one | Descriptive alt text for inline image 1 | Detailed English 16:9 image prompt for inline image 1 featuring subtle XC Bath or ChinaBathtub branding
+inline-slug-two | Descriptive alt text for inline image 2 | Detailed English 16:9 image prompt for inline image 2 featuring subtle XC Bath or ChinaBathtub branding
+===BODY===
+Full ~1,500-word Markdown body with ## and short ### headings, Markdown tables, sequential inline images, and no cover image
+===END===
 `.trim();
 }
 
@@ -213,28 +262,19 @@ function createUniqueImageFromPlaceholder(desiredSlug) {
   return targetFilename;
 }
 
-function extractJsonObject(rawText) {
-  let cleaned = rawText
-    .replace(/^```json\s*/i, '')
-    .replace(/^```\s*/i, '')
-    .replace(/\s*```$/i, '')
-    .trim();
-  const firstBrace = cleaned.indexOf('{');
-  const lastBrace = cleaned.lastIndexOf('}');
-  if (firstBrace !== -1 && lastBrace > firstBrace) cleaned = cleaned.slice(firstBrace, lastBrace + 1);
-  return JSON.parse(cleaned);
-}
-
 function validateGeneratedPayload(parsed) {
-  if (!parsed || !parsed.title || !parsed.slug || !parsed.content) {
-    throw new Error('JSON 缺少必要字段 (title / slug / content)');
+  if (!parsed || !parsed.title || !parsed.content) {
+    throw new Error('返回内容缺少必要字段 (title / content)');
   }
-  const combinedCheck = `${parsed.title}\n${parsed.slug}\n${parsed.content}\n${parsed.coverImage?.prompt || ''}`.toLowerCase();
+  const combinedCheck = `${parsed.title}\n${parsed.slug || ''}\n${parsed.content}\n${parsed.coverImage?.prompt || ''}`.toLowerCase();
   const forbidden = [
     'keyword-rich-article-slug',
     'keyword-rich-inline-image-1-slug',
+    'lowercase-hyphenated-article-slug',
+    'keyword-first article title here',
     'optimized title with core keywords at the very beginning',
     '@assets/images/blog/filenameslug.jpg',
+    'inline-slug-one',
   ];
   if (forbidden.some((m) => combinedCheck.includes(m))) {
     throw new Error('检测到提示词模板占位词，拒绝保存坏数据');
@@ -270,20 +310,25 @@ function sanitizeMarkdownBody(md) {
     .trim();
 }
 
-function processAndSanitizePost(rawJsonText) {
-  const parsed = extractJsonObject(rawJsonText);
+function processAndSanitizePost(parsed) {
   validateGeneratedPayload(parsed);
 
-  let finalSlug = toSafeSlug(parsed.slug);
+  const baseSlug = toSafeSlug(parsed.slug || parsed.title, 'bathroom-guide');
+  let finalSlug = baseSlug;
   let slugCounter = 2;
   while (fs.existsSync(path.join(NEWS_DIR, `${finalSlug}.md`))) {
-    finalSlug = `${toSafeSlug(parsed.slug)}-${slugCounter}`;
+    finalSlug = `${baseSlug}-${slugCounter}`;
     slugCounter++;
   }
 
   const coverFilename = createUniqueImageFromPlaceholder(finalSlug);
-  const coverAlt = repairCorruptedSymbols((parsed.coverImage?.alt || parsed.imageAlt || parsed.title).trim());
-  const coverPrompt = repairCorruptedSymbols((parsed.coverImage?.prompt || parsed.imagePrompt || '').trim());
+  const coverAlt = repairCorruptedSymbols((parsed.coverImage?.alt || parsed.title).trim());
+  const coverPrompt = repairCorruptedSymbols(
+    (
+      parsed.coverImage?.prompt ||
+      `Photorealistic 16:9 luxury bathroom interior photograph illustrating ${parsed.title}, subtle ${BRAND_AUTHOR} branding, architectural lighting`
+    ).trim()
+  );
 
   let safeContent = sanitizeMarkdownBody(parsed.content);
   const coverEscape = coverFilename.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -297,7 +342,12 @@ function processAndSanitizePost(rawJsonText) {
     const safeItemSlug = toSafeSlug(item.filenameSlug || `${finalSlug}-detail-${i + 1}`, `${finalSlug}-detail-${i + 1}`);
     const actualFilename = createUniqueImageFromPlaceholder(safeItemSlug);
     const altText = repairCorruptedSymbols((item.alt || `${parsed.title} - Detail ${i + 1}`).trim());
-    const promptText = repairCorruptedSymbols((item.prompt || '').trim());
+    const promptText = repairCorruptedSymbols(
+      (
+        item.prompt ||
+        `Photorealistic 16:9 close-up architectural photograph showing ${altText}, subtle ${BRAND_AUTHOR} sanitary ware craftsmanship`
+      ).trim()
+    );
     const markdownTag = `![${altText}](@assets/images/blog/${actualFilename})`;
 
     const rawSlugEscape = safeItemSlug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -365,22 +415,24 @@ async function main() {
   const existingTitles = titlesList.filter((i) => !isTaskPending(i) && i.title).map((i) => i.title.trim());
   const prompt = buildBlogPrompt(seedTitle, existingTitles);
 
-  let rawResponse = null;
+  let parsed = null;
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {
       console.log(`[网页版 Gemini] 第 ${attempt}/2 次尝试...`);
-      rawResponse = await requestGeminiWeb(prompt, '"content"');
-      validateGeneratedPayload(extractJsonObject(rawResponse));
+      const rawResponse = await requestGeminiWeb(prompt, '===BODY===');
+      const obj = parseArticleResponse(rawResponse);
+      validateGeneratedPayload(obj);
+      parsed = obj;
       break;
     } catch (err) {
       console.warn(`[网页版 Gemini] 第 ${attempt} 次失败: ${err.message}`);
-      rawResponse = null;
+      parsed = null;
     }
   }
-  if (!rawResponse) throw new Error('网页版 Gemini 生成或解析 JSON 失败，终止发布。');
+  if (!parsed) throw new Error('网页版 Gemini 生成或解析失败，终止发布。');
 
   const actualUsedModel = 'gemini-web-account';
-  const post = processAndSanitizePost(rawResponse);
+  const post = processAndSanitizePost(parsed);
   const isoNow = new Date().toISOString();
 
   const frontmatter = [
