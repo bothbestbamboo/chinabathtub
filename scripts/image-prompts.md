@@ -157,3 +157,34 @@ Interior architectural photography of a newly commissioned boutique hotel bathro
 ```
 
 ---
+
+## Wall-Hung vs. Freestanding Bathroom Cabinets: Load and Plumbing Specs
+- **发布时间**: 2026-12-26T10:13:40.236Z
+- **生成模型**: `Pro`
+- **文章 Slug**: `wall-hung-vs-freestanding-bathroom-cabinets-load-plumbing`
+- **图片总计**: 1 张封面图 + 2 张正文配图（16:9）
+
+### 封面图：`wall-hung-vs-freestanding-bathroom-cabinets-load-plumbing.jpg`
+- **保存路径**: `src/assets/images/blog/wall-hung-vs-freestanding-bathroom-cabinets-load-plumbing.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Architectural interior photograph of a luxury commercial bathroom showroom displaying a side-by-side comparison of a sleek wall-hung floating matte oak vanity cabinet with exposed chrome bottle trap clearance beneath and a grounded freestanding matte white bathroom cabinet on brushed stainless steel legs, both paired with thin-rim white solid surface integrated basins, neutral travertine porcelain wall tiles, warm diffused architectural lighting, subtle brushed brass plaque on the dividing ledge reading 'XC Bath', shot on 35mm architectural tilt-shift lens, ultra-crisp realism, no competitor logos, 16:9 aspect ratio
+```
+
+### 正文配图 1：`wall-hung-vanity-steel-carrier-blocking-rough-in.jpg`
+- **保存路径**: `src/assets/images/blog/wall-hung-vanity-steel-carrier-blocking-rough-in.jpg`
+- **正文嵌入代码**: `![Galvanized steel wall framing with structural plywood blocking, wall waste stub-out, and twin copper supply lines for a wall-hung vanity](@assets/images/blog/wall-hung-vanity-steel-carrier-blocking-rough-in.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic architectural construction progress photograph inside a commercial bathroom renovation showing exposed heavy-duty galvanized steel wall framing fitted with 18mm structural plywood blocking and a steel carrier mounting plate, centered PVC waste drain stub-out pipe at 540mm height and twin capped copper hot and cold supply lines at 580mm height with G1/2 fittings, clean concrete subfloor below, waterproof membrane coating applied along lower wall junction, subtle printed stencil tag on the steel frame edge reading 'ChinaBathtub', crisp natural jobsite lighting, 16:9 aspect ratio
+```
+
+### 正文配图 2：`floating-vanity-bottle-trap-angle-valve-plumbing.jpg`
+- **保存路径**: `src/assets/images/blog/floating-vanity-bottle-trap-angle-valve-plumbing.jpg`
+- **正文嵌入代码**: `![Under-cabinet view of a wall-hung walnut vanity showing a polished chrome cylindrical brass bottle trap and twin quarter-turn angle valves](@assets/images/blog/floating-vanity-bottle-trap-angle-valve-plumbing.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Sharp architectural detail photograph looking neatly underneath a modern wall-hung walnut bathroom cabinet suspended 300mm above large-format matte grey porcelain floor tiles, showcasing a symmetrical polished chrome cylindrical brass bottle trap connecting cleanly to a wall-mounted waste escutcheon, paired with twin chrome quarter-turn angle shutoff valves and braided stainless steel supply hoses, uncluttered waterproofed floor clearance beneath for housekeeping access, subtle minimalist laser-etched emblem on the lower valve escutcheon plate reading 'XC Bath', balanced diffused studio lighting, 16:9 aspect ratio
+```
+
+---
