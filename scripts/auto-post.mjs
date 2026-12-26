@@ -49,7 +49,7 @@ function syncImageCaseSensitivity() {
   }
 }
 
-async function requestGeminiWeb(prompt, requiredMarker = '===BODY===') {
+async function requestGeminiWeb(prompt, requiredMarker = '[[BODY]]') {
   const { requestGeminiWeb: sharedRequest } = await import('file:///D:/gemini-auto-polish/gemini-web-client.mjs');
   return await sharedRequest(prompt, requiredMarker, process.cwd());
 }
@@ -107,8 +107,9 @@ function parseArticleResponse(rawText) {
     .replace(/\r?\n```\s*$/g, '')
     .trim();
 
+  // 主格式 [[KEY]]，同时兼容被 Markdown 吞字后的 =KEY= / ===KEY=== / @@KEY@@
   const headerRegex =
-    /^[ \t]*(?:#+\s*)?(?:\*\*|__)?={2,}\s*(TITLE|SLUG|DESCRIPTION|COVER_ALT|COVER_PROMPT|INLINE_IMAGES|BODY|CONTENT|END)\s*={2,}(?:\*\*|__)?[ \t]*(.*)$/gim;
+    /^[ \t]*(?:#+\s*)?(?:\*\*|__)?(?:\[\[|={1,3}|@@)\s*(TITLE|SLUG|DESCRIPTION|COVER_ALT|COVER_PROMPT|INLINE_IMAGES|BODY|CONTENT|END)\s*(?:\]\]|={1,3}|@@)(?:\*\*|__)?[ \t]*(.*)$/gim;
 
   const matches = [...cleaned.matchAll(headerRegex)];
   if (matches.length > 0) {
@@ -185,22 +186,22 @@ Editorial & Formatting Guidelines:
 Output Format:
 Reply in plain text using the exact section markers below (do not use JSON):
 
-===TITLE===
+[[TITLE]]
 Keyword-first article title here
-===SLUG===
+[[SLUG]]
 lowercase-hyphenated-article-slug
-===DESCRIPTION===
+[[DESCRIPTION]]
 145-160 character factual SEO meta description
-===COVER_ALT===
+[[COVER_ALT]]
 Clear descriptive alt text matching the title
-===COVER_PROMPT===
+[[COVER_PROMPT]]
 Detailed English 16:9 editorial cover image prompt featuring subtle XC Bath or ChinaBathtub branding
-===INLINE_IMAGES===
+[[INLINE_IMAGES]]
 inline-slug-one | Descriptive alt text for inline image 1 | Detailed English 16:9 image prompt for inline image 1 featuring subtle XC Bath or ChinaBathtub branding
 inline-slug-two | Descriptive alt text for inline image 2 | Detailed English 16:9 image prompt for inline image 2 featuring subtle XC Bath or ChinaBathtub branding
-===BODY===
+[[BODY]]
 Full ~1,500-word Markdown body with ## and short ### headings, Markdown tables, sequential inline images, and no cover image
-===END===
+[[END]]
 `.trim();
 }
 
@@ -419,7 +420,7 @@ async function main() {
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {
       console.log(`[网页版 Gemini] 第 ${attempt}/2 次尝试...`);
-      const rawResponse = await requestGeminiWeb(prompt, '===BODY===');
+      const rawResponse = await requestGeminiWeb(prompt, '[[BODY]]');
       const obj = parseArticleResponse(rawResponse);
       validateGeneratedPayload(obj);
       parsed = obj;
@@ -427,6 +428,9 @@ async function main() {
     } catch (err) {
       console.warn(`[网页版 Gemini] 第 ${attempt} 次失败: ${err.message}`);
       parsed = null;
+      if (err.code === 'PREFLIGHT_FAILED' || err.code === 'QUOTA_LIMIT') {
+        throw err;
+      }
     }
   }
   if (!parsed) throw new Error('网页版 Gemini 生成或解析失败，终止发布。');
