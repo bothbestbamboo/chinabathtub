@@ -149,3 +149,34 @@ Sharp architectural detail photograph looking neatly underneath a modern wall-hu
 ```
 
 ---
+
+## Pop-Up vs. Toe-Tap Bathtub Drains: Overflow Sizing and Brass Specs
+- **发布时间**: 2026-12-27T10:09:30.482Z
+- **生成模型**: `Pro`
+- **文章 Slug**: `pop-up-vs-toe-tap-bathtub-drains-overflow-brass-specs`
+- **图片总计**: 1 张封面图 + 2 张正文配图（16:9）
+
+### 封面图：`pop-up-vs-toe-tap-bathtub-drains-overflow-brass-specs.jpg`
+- **保存路径**: `src/assets/images/blog/pop-up-vs-toe-tap-bathtub-drains-overflow-brass-specs.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Architectural macro showroom photograph comparing two machined solid brass bathtub waste drains resting side by side on a honed light limestone display tray inside a modern bathroom studio: on the left a brushed chrome spring pop-up click-clack drain stopper partially elevated to reveal its precision internal brass bounce core and black EPDM gasket, on the right a matte brushed brass toe-tap tip-toe drain flange with knurled vertical cartridge stem, behind them in soft bokeh sits the gleaming interior curve of a white acrylic freestanding bathtub showing a slim horizontal slotted overflow cutout, subtle laser-etched minimalist text on the brass edge tray reading 'XC Bath', crisp diffused studio lighting, shallow depth of field, 35mm architectural lens, zero competitor logos, no watermarks, 16:9 aspect ratio
+```
+
+### 正文配图 1：`bathtub-overflow-sizing-slotted-freestanding-cross-section.jpg`
+- **保存路径**: `src/assets/images/blog/bathtub-overflow-sizing-slotted-freestanding-cross-section.jpg`
+- **正文嵌入代码**: `![Freestanding bathtub slotted overflow opening paired with DN40 waste pipe and 50 mm water seal trap cutaway](@assets/images/blog/bathtub-overflow-sizing-slotted-freestanding-cross-section.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic architectural engineering photograph of a freestanding matte white solid surface bathtub edge and rear service inspection panel showing an integrated overflow assembly, a precision horizontal slotted overflow opening cut cleanly into the inner tub wall with calm clear water filling just below the rim, paired with a neat cutaway brass and dark grey DN40 waste-and-overflow tee pipe and low-profile 50mm water seal P-trap underneath on light concrete tiles, stainless steel vernier caliper resting on the tub deck beside a subtle printed spec card reading 'ChinaBathtub', balanced natural studio lighting, ultra-sharp technical realism, no competitor logos, 16:9 aspect ratio
+```
+
+### 正文配图 2：`brass-bathtub-drain-threads-cw602n-dzr-cutaway.jpg`
+- **保存路径**: `src/assets/images/blog/brass-bathtub-drain-threads-cw602n-dzr-cutaway.jpg`
+- **正文嵌入代码**: `![Forged CW602N brass bathtub drain shoe threads, 17-gauge tubular brass elbow, and stainless bounce spring cartridge](@assets/images/blog/brass-bathtub-drain-threads-cw602n-dzr-cutaway.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Clean overhead studio macro photograph arranged on a neutral slate architectural workbench displaying precision-machined bathtub drain hardware components: a heavy-duty forged CW602N brass drain shoe flange with sharp cut external threads, a separate 17-gauge polished brass tubular overflow elbow, a stainless steel coiled bounce spring cartridge assembly with silicone O-ring seals, and two machined thread gauge rings labeled subtly for technical inspection, beside a minimal matte brushed steel plate laser-engraved with 'XC Bath', soft directional diffused lighting highlighting brushed metallic brass textures and machined thread geometry, crisp commercial product photography, no competitor trademarks, no watermarks, 16:9 aspect ratio
+```
+
+---
