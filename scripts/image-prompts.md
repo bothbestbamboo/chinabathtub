@@ -141,3 +141,34 @@ Clean overhead studio macro photograph arranged on a neutral slate architectural
 ```
 
 ---
+
+## Bathtub and Vanity Rough-In Dimensions: Field Measurement Guide
+- **发布时间**: 2026-12-28T10:09:55.344Z
+- **生成模型**: `Pro`
+- **文章 Slug**: `measure-rough-in-dimensions-bathtubs-vanities`
+- **图片总计**: 1 张封面图 + 2 张正文配图（16:9）
+
+### 封面图：`measure-rough-in-dimensions-bathtubs-vanities.jpg`
+- **保存路径**: `src/assets/images/blog/measure-rough-in-dimensions-bathtubs-vanities.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 architectural construction photograph of a spacious modern bathroom during the pre-tile rough-in phase. A green cross-line laser level projects crisp horizontal datum lines across gray cement backer board walls and a leveled concrete floor, aligning a recessed freestanding bathtub floor drain box on the left and twin wall-mounted copper hot and cold vanity stub-outs with a centered horizontal waste pipe on the right. A folded matte white technical CAD blueprint rests on a clean timber sawhorse in the lower foreground, bearing a subtle printed corner mark reading 'XC Bath'. Soft natural daylight entering from a frosted window, steel measuring tape resting beside the floor drain sleeve, sharp editorial photography, no competitor logos, 16:9 aspect ratio.
+```
+
+### 正文配图 1：`bathtub-rough-in-alcove-freestanding-dimensions-diagram.jpg`
+- **保存路径**: `src/assets/images/blog/bathtub-rough-in-alcove-freestanding-dimensions-diagram.jpg`
+- **正文嵌入代码**: `![Architectural engineering diagram comparing alcove and freestanding bathtub rough-in dimensions, drain offsets, and valve heights](@assets/images/blog/bathtub-rough-in-alcove-freestanding-dimensions-diagram.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Clean 16:9 architectural engineering diagram showing side-by-side plan and elevation rough-in views for an alcove bathtub on the left and a freestanding soaking bathtub on the right. Crisp slate blue, charcoal, and terracotta drafting linework on a matte warm off-white sheet, illustrating finished floor level datum line, floor drain box-out offset, wall-mount mixing valve height, tub filler spout clearance, and required perimeter clearances in clean minimalist schematic form without dense paragraph text. Subtle stamped 'ChinaBathtub' specification mark in the lower-right title block corner. Flat technical illustration, ultra-crisp vector aesthetic, no competitor trademarks, 16:9 aspect ratio.
+```
+
+### 正文配图 2：`double-vanity-plumbing-rough-in-blocking-wall-elevation.jpg`
+- **保存路径**: `src/assets/images/blog/double-vanity-plumbing-rough-in-blocking-wall-elevation.jpg`
+- **正文嵌入代码**: `![Exposed steel-stud bathroom wall showing structural plywood blocking, dual vanity drain stub-outs, and balanced copper supply valves](@assets/images/blog/double-vanity-plumbing-rough-in-blocking-wall-elevation.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 interior construction photograph of a framed commercial hotel bathroom wall ready for a double-sink wall-hung vanity installation. Shows galvanized steel studs reinforced with continuous 18 mm structural plywood blocking at mounting rail height, two symmetrically spaced horizontal PVC waste drain stub-outs aligned between twin left-hot and right-cold capped copper supply lines at matching elevations, and recessed conduit boxes positioned cleanly outside the splash zone for twin LED anti-fog mirrors. In the bottom-right foreground rests a cardboard plumbing kit box subtly printed with 'XC Bath' in muted dark gray ink. Bright even jobsite lighting, crisp plumb framing, sharp architectural detail, no competitor logos, 16:9 aspect ratio.
+```
+
+---
