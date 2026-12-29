@@ -14,6 +14,7 @@ import xcBathAvatar from "@assets/images/authors/xcbath.png";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import FeaturedPost from "@components/FeaturedPost/FeaturedPost.astro";
 import TableOfContents from "@components/TableOfContents/TableOfContents.astro";
+import RelatedProducts from "@components/RelatedProducts/RelatedProducts.astro";
 import CTA from "@components/CTA/CTASimple.astro";
 import ImageLightbox from "@components/Lightbox/ImageLightbox.astro";
 
@@ -113,6 +114,15 @@ const blogPostingSchema = getBlogPostingSchema(
                     <div id="blog-content">
                         <Content />
                     </div>
+
+                    {!isProductPage && (
+                        <RelatedProducts
+                            title={title}
+                            description={description}
+                            slug={post.id}
+                            body={post.body || ""}
+                        />
+                    )}
                 </article>
             </section>
 

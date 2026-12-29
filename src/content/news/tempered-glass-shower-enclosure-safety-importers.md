@@ -26,7 +26,7 @@ For shipments bound for Canada, importers must meet the Glass Doors and Enclosur
 
 ### European and UK Compliance
 
-Projects entering the European Union require two complementary benchmarks. First, EN 12150 governs thermally toughened soda lime silicate safety glass itself. During destructive fragmentation testing under EN 12150, a panel struck near its longest edge must shatter into small, blunt pebbles, producing at least 40 particles within a 50 mm by 50 mm square across standard shower glass thicknesses of 4 mm to 12 mm.
+Projects entering the European Union require two complementary benchmarks. First, EN 12150 governs thermally toughened soda lime silicate safety glass itself. During destructive fragmentation testing under EN 12150, a panel struck near its longest edge must shatter into small, blunt pebbles, producing at least 40 particles within a 50 mm by 50 mm square across standard [shower glass](/news/descale-shower-glass-faucets-hard-water-regions/) thicknesses of 4 mm to 12 mm.
 
 Second, complete shower units must comply with EN 14428, which evaluates the assembled enclosure rather than the glass pane alone. EN 14428 tests water retention, cleanability, corrosion resistance of metal profiles, impact stability, and mechanical durability through 20,000 door opening and closing cycles. Valid Declarations of Performance and CE markings (or UKCA equivalents for Great Britain) must accompany commercial shipments.
 
@@ -38,7 +38,7 @@ Importers supplying residential developers or retail chains in Australia and New
 
 ## How Tempering Works and Why Panels Still Fail
 
-Thermal tempering heats cut and polished float glass above 600°C in a horizontal roller furnace before blasting both faces with high-pressure cooling air. Because the exterior surfaces cool and harden faster than the molten core, the finished sheet locks in high outer compressive stress balanced by internal tension. Under ASTM C1048, fully tempered glass must achieve a minimum surface compression of 69 MPa (10,000 psi) and a minimum edge compression of 67 MPa (9,700 psi). This stress profile makes tempered glass four to five times stronger against face impact and thermal shock than annealed float glass of identical thickness.
+Thermal tempering heats cut and polished float glass above 600°C in a horizontal roller furnace before blasting both faces with high-pressure cooling air. Because the exterior surfaces cool and harden faster than the molten core, the finished sheet locks in high outer compressive stress balanced by internal tension. Under ASTM C1048, fully [tempered glass](/news/6mm-vs-8mm-vs-10mm-tempered-glass-shower-rooms/) must achieve a minimum surface compression of 69 MPa (10,000 psi) and a minimum edge compression of 67 MPa (9,700 psi). This stress profile makes tempered glass four to five times stronger against face impact and thermal shock than annealed float glass of identical thickness.
 
 Despite that strength, tempered panels can still fracture abruptly, sometimes months after installation with nobody touching the door. Understanding the root causes helps buyers separate manufacturing defects from handling errors.
 

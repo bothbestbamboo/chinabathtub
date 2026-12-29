@@ -12,7 +12,7 @@ Upgrading to an LED mirror bathroom vanity is worth the extra hardware cost for 
 
 ## Upfront Cost vs. 10-Year Total Ownership
 
-Many homeowners compare the sticker price of an LED mirror directly against a basic glass mirror, overlooking the secondary lighting fixtures required to make a standard mirror functional. A plain mirror provides zero task illumination on its own; without flanking sconces, overhead recessed ceiling lights cast harsh downward shadows under the eyes, nose, and chin.
+Many homeowners compare the sticker price of an [LED mirror](/news/led-anti-fog-bathroom-mirrors-ip-ratings-wiring-lumens/) directly against a basic glass mirror, overlooking the secondary lighting fixtures required to make a standard mirror functional. A plain mirror provides zero task illumination on its own; without flanking sconces, overhead recessed ceiling lights cast harsh downward shadows under the eyes, nose, and chin.
 
 A mid-range 36-inch by 32-inch LED vanity mirror with CRI 90+ diodes, a built-in defogger pad, and capacitive touch dimming retails between $220 and $580. Requiring only a single junction box centered behind the mounting bracket, licensed electrician installation typically runs $100 to $200. By contrast, purchasing a comparable 36-inch framed mirror ($90 to $220) plus two damp-rated vanity sconces ($140 to $380) and paying for dual-box electrical rough-in and drywall patching ($180 to $350) pushes total project costs higher before a single switch is flipped.
 
@@ -28,7 +28,7 @@ Operating expenses remain negligible over a decade. Running a 35-watt LED mirror
 
 ## Optical Performance and Task Lighting Quality
 
-Superior facial illumination is the primary functional advantage of an LED mirror bathroom vanity. Standard ceiling downlights sit behind the user standing at the sink, creating uneven contrast across the face. Integrated LED mirrors position light emitters directly at eye level, wrapping light evenly across both cheeks and eliminating blind spots during shaving, skincare routines, or makeup application.
+Superior facial illumination is the primary functional advantage of an [LED mirror bathroom vanity](/product/bathroom-vanity-2705-multiple-colors/). Standard ceiling downlights sit behind the user standing at the sink, creating uneven contrast across the face. Integrated LED mirrors position light emitters directly at eye level, wrapping light evenly across both cheeks and eliminating blind spots during shaving, skincare routines, or makeup application.
 
 ### Front-Lit vs. Backlit Diffusion
 
@@ -75,7 +75,7 @@ Full-brightness task lighting feels jarring at 2:00 AM. Capacitive touch buttons
 
 ### Copper-Free Glass Longevity
 
-Traditional mirrors coat silver reflective layers with a copper backing that oxidizes when exposed to humid bathroom air, eventually forming unsightly black corrosion spots along the bottom edge. Reputable LED vanity mirrors use **5mm copper-free silver glass** sealed with moisture-resistant epoxy edges. Combined with an anodized aluminum chassis, copper-free glass resists delamination for well over a decade even in high-humidity master baths.
+Traditional mirrors coat silver reflective layers with a copper backing that oxidizes when exposed to humid bathroom air, eventually forming unsightly black corrosion spots along the bottom edge. Reputable LED vanity mirrors use **5mm copper-free silver glass** sealed with moisture-resistant epoxy edges. Combined with an anodized aluminum chassis, copper-free glass resists delamination for well over a decade even in [high-humidity](/news/pvc-vs-plywood-bathroom-vanities-high-humidity/) master baths.
 
 ## Electrical Requirements and Installation Realities
 

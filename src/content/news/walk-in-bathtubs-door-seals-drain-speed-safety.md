@@ -68,7 +68,7 @@ Dependable walk-in tub safety layers fall prevention, thermal protection, and el
 
 Low-threshold entries typically measure 3 to 7 inches (76 to 178 mm) above finished floor height, dropping closer to 2.5 to 3.5 inches when drain plumbing sits recessed beneath the subfloor. Flanking grab bars keep bathers from pulling on the hinged door during wet entries.
 
-Anchor grab bars into fiberglass-backed steel plates or hardwood blocking rather than thin plastic skin. General ADA-aligned benchmarks specify 1.25 to 1.5 inch (32 to 38 mm) grip diameters, 1.5 inches (38 mm) wall clearance, and 250 lbf (1,112 N) load capacity. Brushed or knurled 304 stainless steel improves wet grip compared with slick chrome.
+Anchor grab bars into fiberglass-backed steel plates or hardwood blocking rather than thin plastic skin. General ADA-aligned benchmarks specify 1.25 to 1.5 inch (32 to 38 mm) grip diameters, 1.5 inches (38 mm) wall clearance, and 250 lbf (1,112 N) [load capacity](/news/wall-hung-vs-freestanding-bathroom-cabinets-load-plumbing/). Brushed or knurled 304 stainless steel improves wet grip compared with slick chrome.
 
 ### Slip Resistance and Seat Height
 

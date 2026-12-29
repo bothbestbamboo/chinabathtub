@@ -77,7 +77,7 @@ Fix the frame with M8 or M10 mechanical anchors into concrete or masonry, or str
 
 ### Wall board and tiling loads
 
-Use cement board, fibre-cement board, or impact-resistant moisture-resistant board around the frame. Tile weight is carried by the board and substrate, not by the cistern. Provide a continuous substrate and reinforce joints; leave the service opening unobstructed. Large-format tiles need back-buttering and suitable adhesive. Keep tile edges at the flush plate clean and sealed so water cannot track into the cavity.
+Use cement board, fibre-cement board, or impact-resistant [moisture-resistant](/news/durable-bathroom-cabinet-materials-humid-climates/) board around the frame. Tile weight is carried by the board and substrate, not by the cistern. Provide a continuous substrate and reinforce joints; leave the service opening unobstructed. Large-format tiles need back-buttering and suitable adhesive. Keep tile edges at the flush plate clean and sealed so water cannot track into the cavity.
 
 ## Testing, commissioning and maintenance
 

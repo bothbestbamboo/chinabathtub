@@ -14,7 +14,7 @@ The central material decision for any drop-in tub installation comes down to ena
 
 ## Core Material Differences: Porcelain Enamel vs. Sanitary Acrylic
 
-Enameled cast iron is an alloy of molten iron, carbon, and silicon poured into custom sand molds, annealed, and fused with an impervious layer of vitreous glass enamel at temperatures exceeding 1,200°C (2,200°F). Sanitary acrylic is a thermoformed sheet of high-density polymethyl methacrylate (PMMA) heated, drawn into an aluminum vacuum mold, and reinforced externally with a dense matrix of chopped fiberglass strands and cured polyester resin.
+Enameled cast iron is an alloy of molten iron, carbon, and silicon poured into custom sand molds, annealed, and fused with an impervious layer of vitreous glass enamel at temperatures exceeding 1,200°C (2,200°F). [Sanitary acrylic](/news/acrylic-vs-solid-surface-freestanding-bathtubs/) is a thermoformed sheet of high-density polymethyl methacrylate (PMMA) heated, drawn into an aluminum vacuum mold, and reinforced externally with a dense matrix of chopped fiberglass strands and cured polyester resin.
 
 ### Cast Iron Structural Makeup
 

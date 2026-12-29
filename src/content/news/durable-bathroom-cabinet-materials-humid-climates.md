@@ -47,7 +47,7 @@ Standard interior plywood uses urea-formaldehyde glue, which softens and degrade
 
 ### Why Standard MDF and Particleboard Fail
 
-Standard particleboard and basic MDF act like compressed sponges once surface laminates suffer a hairline crack or plumbing leak. Particleboard consists of loose wood chips bound with low-moisture-resistance resin; water penetration causes irreversible springback that ruins hinge screw holes permanently. While green-core High Moisture Resistant (HMR) MDF incorporates wax additives and denser melamine resins to reduce 24-hour swelling below 8%, any chipped corner near a vanity apron still allows moisture wicking. Marine plywood retains over 80% of its screw-holding strength even after cyclic humidity testing, making it far superior for heavy daily-use drawers.
+Standard particleboard and basic MDF act like compressed sponges once surface laminates suffer a hairline crack or plumbing leak. Particleboard consists of loose wood chips bound with low-moisture-resistance resin; water penetration causes irreversible springback that ruins hinge screw holes permanently. While green-core High Moisture Resistant (HMR) MDF incorporates wax additives and denser melamine resins to reduce 24-hour swelling below 8%, any chipped corner near a vanity apron still allows moisture wicking. [Marine plywood](/news/pvc-vs-plywood-bathroom-vanities-high-humidity/) retains over 80% of its screw-holding strength even after cyclic humidity testing, making it far superior for heavy daily-use drawers.
 
 ![Close-up of PUR edge-banded marine-grade plywood bathroom cabinet frame with 304 stainless steel soft-close hinge](@assets/images/blog/marine-grade-plywood-vanity-joinery-detail.jpg)
 
@@ -61,7 +61,7 @@ Co-extruded or high-density closed-cell PVC foam board (often called WPC or PVC 
 
 ### 304 Stainless Steel and Aluminum
 
-Fabricated 304 stainless steel and anodized aluminum honeycomb panels provide unmatched longevity in commercial spas and severe coastal environments. Aluminum honeycomb cores feature hexagonal aerospace-grade foil cells bonded between two powder-coated aluminum sheets, yielding a rigid, featherweight panel that never rusts or sags under thick sintered stone or quartz basins. In high-salinity coastal air, 316 marine-grade stainless steel or powder-coated 6063-T5 architectural aluminum prevents surface pitting far better than mild carbon steel or 201-grade stainless steel.
+Fabricated 304 stainless steel and anodized aluminum honeycomb panels provide unmatched longevity in commercial spas and severe coastal environments. Aluminum honeycomb cores feature hexagonal aerospace-grade foil cells bonded between two powder-coated aluminum sheets, yielding a rigid, featherweight panel that never rusts or sags under thick [sintered stone](/news/sintered-stone-vs-quartz-vanity-tops-stain-heat-testing/) or quartz basins. In high-salinity coastal air, 316 marine-grade stainless steel or powder-coated 6063-T5 architectural aluminum prevents surface pitting far better than mild carbon steel or 201-grade stainless steel.
 
 | Inorganic Substrate | Thickness Standard | Corrosion / UV Stability | Thermal Expansion Risk | Acoustic Profile | Ideal Finish Pairing |
 | :--- | :--- | :--- | :--- | :--- | :--- |

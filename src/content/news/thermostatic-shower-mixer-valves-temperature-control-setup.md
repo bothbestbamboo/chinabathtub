@@ -18,7 +18,7 @@ Thermostatic shower mixers maintain constant outlet temperatures through an auto
 
 Two primary thermal sensing technologies dominate commercial and residential sanitary ware: paraffin wax elements and nickel-titanium shape memory alloy (SMA) springs. Wax-element cartridge—ost notably precision copper-cased capsules engineered to French Vernet thermal standard—ontain a refined blend of solid wax and thermally conductive copper powder. When mixed water temperature rises even slightly, the wax undergoes a predictable phase expansion, pushing a stainless steel actuator pin outward to slide the shuttle piston over the hot inlet port and widen the cold port. When incoming hot water cools, a calibrated counter-spring forces the piston back toward the hot side.
 
-SMA cartridges replace the wax capsule with a coiled metallic spring that alters its structural tension directly with temperature. Both mechanisms achieve reliable thermal regulation, though wax elements remain the global hospitality benchmark for their strong actuation force, tight ° holding tolerance, and resistance to micro-seizure in moderately hard water. High-grade cartridges also coat their internal pistons in low-friction polymer or PTFE compounds to prevent mineral deposits from binding the sliding travel.
+SMA cartridges replace the wax capsule with a coiled metallic spring that alters its structural tension directly with temperature. Both mechanisms achieve reliable thermal regulation, though wax elements remain the global hospitality benchmark for their strong actuation force, tight ° holding tolerance, and resistance to micro-seizure in moderately [hard water](/news/descale-shower-glass-faucets-hard-water-regions/). High-grade cartridges also coat their internal pistons in low-friction polymer or PTFE compounds to prevent mineral deposits from binding the sliding travel.
 
 ### Anti-Scald ° Safety Lockout
 
@@ -82,7 +82,7 @@ Before connecting the valve or inserting the cartridge, flush both hot and cold 
 
 ## Step-by-Step Setup and Thermal Calibration
 
-Proper installation and commissioning follow two distinct phases: structural rough-in with static hydraulic testing before wall closure, followed by live thermal calibration once the hot water source reaches steady operating temperature. Skipping field calibration leaves the user relying on factory test-bench conditions that rarely match local water pressure and inlet temperatures.
+Proper installation and commissioning follow two distinct phases: structural rough-in with static hydraulic testing before wall closure, followed by live thermal calibration once the hot water source reaches steady operating temperature. Skipping field calibration leaves the user relying on factory test-bench conditions that rarely match local [water pressure](/news/rainfall-shower-heads-water-pressure-flow-rate-selection/) and inlet temperatures.
 
 ### Rough-In Mounting and Pressure Test
 

@@ -10,13 +10,13 @@ isFeatured: false
 
 Choose a **shower enclosure** if complete water containment, warm air retention, and a dry adjacent bathroom floor are top priorities—especially in compact bathrooms under 5 square meters or setups with high-pressure body jets. Choose a **shower screen** if your bathroom has a properly sloped wet-room floor (at least a 1.5% to 2% gradient toward a linear drain), requires barrier-free access without a raised curb, and calls for minimal hardware upkeep.
 
-Although homeowners and remodelers often use these terms interchangeably, a shower enclosure and a shower screen solve two distinct architectural problems. One creates a sealed micro-climate inside the bathroom; the other acts as a splash baffle that preserves open floor sightlines. Comparing their structural specs, drainage rules, hardware wear, and installation tolerances makes the right choice clear before tile work even begins.
+Although homeowners and remodelers often use these terms interchangeably, a [shower enclosure](/news/frameless-vs-semi-frameless-shower-enclosures-glass-hardware/) and a shower screen solve two distinct architectural problems. One creates a sealed micro-climate inside the bathroom; the other acts as a splash baffle that preserves open floor sightlines. Comparing their structural specs, drainage rules, hardware wear, and installation tolerances makes the right choice clear before tile work even begins.
 
 ## Core Structural Differences and Technical Specifications
 
 A shower enclosure is a multi-panel glass structure with an operable hinged, pivot, or sliding door that seals the wet area on all sides, whereas a shower screen is a single fixed or hinged glass panel that leaves at least one entry side open.
 
-Because an enclosure supports moving doors and latches, its engineering centers on perimeter seals, hinges, and roller tracks. A walk-in shower screen eliminates door hardware altogether, shifting structural responsibility to heavy tempered glass thickness, deep wall channels, and overhead stabilization bars.
+Because an enclosure supports moving doors and latches, its engineering centers on perimeter seals, hinges, and roller tracks. A walk-in shower screen eliminates door hardware altogether, shifting structural responsibility to heavy [tempered glass thickness](/news/6mm-vs-8mm-vs-10mm-tempered-glass-shower-rooms/), deep wall channels, and overhead stabilization bars.
 
 ### Shower Enclosure Specs
 

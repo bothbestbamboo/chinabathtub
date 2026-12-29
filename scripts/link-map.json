@@ -1,0 +1,502 @@
+{
+  "site": "https://www.chinabathtub.com",
+  "categories": {
+    "bathtub": [
+      {
+        "url": "/product/acrylic-freestanding-bathtub-6019/",
+        "label": "Acrylic Freestanding Bathtub 6019 (1700mm Glossy White)",
+        "tier": 1,
+        "priority": 100,
+        "keywords": [
+          "acrylic freestanding bathtub",
+          "1700mm acrylic bathtub",
+          "glossy white acrylic bathtub",
+          "acrylic soaking tub"
+        ]
+      },
+      {
+        "url": "/product/freestanding-bathtub-814/",
+        "label": "Freestanding Bathtub 814 (Seamless Solid Surface Soaking Tub)",
+        "tier": 1,
+        "priority": 99,
+        "keywords": [
+          "solid surface freestanding bathtub",
+          "solid surface soaking tub",
+          "matte white freestanding tub",
+          "seamless solid surface tub"
+        ]
+      },
+      {
+        "url": "/product/freestanding-bathtub-835/",
+        "label": "Freestanding Bathtub 835 (1200–1700mm Solid Surface Soaking Tub)",
+        "tier": 1,
+        "priority": 98,
+        "keywords": [
+          "compact freestanding bathtub",
+          "small freestanding bathtub",
+          "1200mm bathtub",
+          "freestanding soaking tub"
+        ]
+      },
+      {
+        "url": "/product/integrated-acrylic-bathtub-822/",
+        "label": "Integrated Acrylic Bathtub 822 (One-Piece Freestanding Tub)",
+        "tier": 1,
+        "priority": 98,
+        "keywords": [
+          "integrated acrylic bathtub",
+          "integrated bathtub",
+          "one-piece freestanding bathtub",
+          "one-piece bathtub"
+        ]
+      },
+      {
+        "url": "/product/one-piece-alcove-bathtub-867/",
+        "label": "Solid Surface Bathtub 867 (One-Piece Seamless Alcove Tub)",
+        "tier": 1,
+        "priority": 99,
+        "keywords": [
+          "alcove bathtub",
+          "alcove soaking tub",
+          "one-piece alcove bathtub",
+          "alcove tub"
+        ]
+      },
+      {
+        "url": "/product/two-tone-freestanding-bathtub-6009/",
+        "label": "Freestanding Bathtub 6009 (1800mm Two-Tone Solid Surface Tub)",
+        "tier": 1,
+        "priority": 96,
+        "keywords": [
+          "two-tone freestanding bathtub",
+          "1800mm freestanding bathtub",
+          "cast resin bathtub",
+          "sculpted freestanding tub"
+        ]
+      },
+      {
+        "url": "/product/bathtubs/",
+        "label": "XC Bath Freestanding & One-Piece Bathtubs Collection",
+        "tier": 2,
+        "priority": 82,
+        "keywords": [
+          "freestanding bathtubs",
+          "freestanding bathtub",
+          "freestanding tub",
+          "soaking bathtub"
+        ]
+      }
+    ],
+    "vanity": [
+      {
+        "url": "/product/bathroom-cabinet-2415/",
+        "label": "Bathroom Cabinet 2415 (500–800mm Wall-Mounted Fluted Vanity)",
+        "tier": 1,
+        "priority": 99,
+        "keywords": [
+          "wall-mounted bathroom vanity",
+          "wall-hung bathroom vanity",
+          "wall-hung vanity",
+          "wall-mounted bathroom cabinet",
+          "fluted vanity"
+        ]
+      },
+      {
+        "url": "/product/bathroom-cabinet-2701-double-sink-vanity/",
+        "label": "Bathroom Cabinet 2701 (1200mm Wall-Mounted Double Sink Vanity)",
+        "tier": 1,
+        "priority": 100,
+        "keywords": [
+          "double sink bathroom vanity",
+          "double-sink vanity",
+          "double sink vanity",
+          "1200mm double vanity",
+          "double vanity"
+        ]
+      },
+      {
+        "url": "/product/bathroom-vanity-2705-multiple-colors/",
+        "label": "Bathroom Cabinet 2705 (1200–1800mm Fluted Vanity with LED Mirror)",
+        "tier": 1,
+        "priority": 98,
+        "keywords": [
+          "double-basin vanity",
+          "LED mirror bathroom vanity",
+          "waterproof PVC vanity",
+          "1800mm bathroom vanity",
+          "integrated ceramic basin"
+        ]
+      },
+      {
+        "url": "/product/freestanding-bathroom-cabinet-2201/",
+        "label": "Bathroom Cabinet 2201 (Freestanding Fluted Three-Drawer Vanity)",
+        "tier": 1,
+        "priority": 99,
+        "keywords": [
+          "freestanding bathroom vanity",
+          "freestanding bathroom cabinet",
+          "freestanding vanity",
+          "floor-standing bathroom cabinet",
+          "three-drawer vanity"
+        ]
+      },
+      {
+        "url": "/product/cabinets/",
+        "label": "XC Bath Bathroom Cabinets & Vanities Collection",
+        "tier": 2,
+        "priority": 82,
+        "keywords": [
+          "bathroom cabinets",
+          "bathroom vanities",
+          "bathroom vanity",
+          "bathroom cabinet"
+        ]
+      }
+    ],
+    "shower_room": [],
+    "massage_tub": [],
+    "faucet_hardware": []
+  },
+  "guides": [
+    {
+      "url": "/news/whirlpool-vs-air-jet-massage-bathtubs-pump-piping-guide/",
+      "label": "Whirlpool vs. Air Jet Massage Bathtubs: Pump and Piping Guide",
+      "group": "massage_tub",
+      "priority": 70,
+      "keywords": [
+        "whirlpool bathtub",
+        "air jet bathtub",
+        "massage bathtub",
+        "Hartford loop"
+      ]
+    },
+    {
+      "url": "/news/measure-rough-in-dimensions-bathtubs-vanities/",
+      "label": "Bathtub and Vanity Rough-In Dimensions: Field Measurement Guide",
+      "group": "bathtub",
+      "priority": 72,
+      "keywords": [
+        "rough-in dimensions",
+        "finished floor level",
+        "drain rough-in",
+        "drain box-out",
+        "drain stub-out"
+      ]
+    },
+    {
+      "url": "/news/pop-up-vs-toe-tap-bathtub-drains-overflow-brass-specs/",
+      "label": "Pop-Up vs. Toe-Tap Bathtub Drains: Overflow Sizing and Brass Specs",
+      "group": "faucet_hardware",
+      "priority": 68,
+      "keywords": [
+        "bathtub drain",
+        "toe-tap drain",
+        "pop-up drain",
+        "overflow assembly",
+        "slotted overflow"
+      ]
+    },
+    {
+      "url": "/news/wall-hung-vs-freestanding-bathroom-cabinets-load-plumbing/",
+      "label": "Wall-Hung vs. Freestanding Bathroom Cabinets: Load and Plumbing Specs",
+      "group": "vanity",
+      "priority": 71,
+      "keywords": [
+        "wall-hung cabinets",
+        "structural blocking",
+        "floating vanities",
+        "floating vanity",
+        "load capacity"
+      ]
+    },
+    {
+      "url": "/news/recessed-vs-surface-mount-medicine-cabinets-wall-depth-guide/",
+      "label": "Recessed vs. Surface-Mount Medicine Cabinets: Wall Depth & Framing Guide",
+      "group": "vanity",
+      "priority": 65,
+      "keywords": [
+        "medicine cabinets",
+        "medicine cabinet",
+        "recessed cabinet",
+        "wall cavity depth"
+      ]
+    },
+    {
+      "url": "/news/6mm-vs-8mm-vs-10mm-tempered-glass-shower-rooms/",
+      "label": "6mm vs. 8mm vs. 10mm Tempered Glass for Shower Rooms",
+      "group": "shower_room",
+      "priority": 72,
+      "keywords": [
+        "tempered glass thickness",
+        "10mm tempered glass",
+        "8mm tempered glass",
+        "tempered safety glass",
+        "tempered glass"
+      ]
+    },
+    {
+      "url": "/news/rainfall-shower-heads-water-pressure-flow-rate-selection/",
+      "label": "Rainfall Shower Heads: Water Pressure and Flow Rate Selection Standards",
+      "group": "faucet_hardware",
+      "priority": 68,
+      "keywords": [
+        "rainfall shower head",
+        "rainfall heads",
+        "flow rate",
+        "water pressure"
+      ]
+    },
+    {
+      "url": "/news/bathroom-waterproofing-membrane-wet-room-shower-spec-guide/",
+      "label": "Bathroom Waterproofing Membrane: Wet Room and Shower Spec Guide",
+      "group": "shower_room",
+      "priority": 71,
+      "keywords": [
+        "waterproofing membrane",
+        "waterproof membrane",
+        "wet room",
+        "waterproof collars"
+      ]
+    },
+    {
+      "url": "/news/walk-in-bathtubs-door-seals-drain-speed-safety/",
+      "label": "Walk-In Bathtubs: Door Seals, Drain Speed, and Safety Specs",
+      "group": "massage_tub",
+      "priority": 68,
+      "keywords": [
+        "walk-in bathtub",
+        "walk-in tub",
+        "aging-in-place",
+        "grab bars"
+      ]
+    },
+    {
+      "url": "/news/led-anti-fog-bathroom-mirrors-ip-ratings-wiring-lumens/",
+      "label": "LED Anti-Fog Bathroom Mirrors: IP Ratings, Wiring, and Lumens Standards",
+      "group": "vanity",
+      "priority": 68,
+      "keywords": [
+        "LED mirrors",
+        "LED mirror",
+        "anti-fog mirror",
+        "IP44"
+      ]
+    },
+    {
+      "url": "/news/sintered-stone-vs-quartz-vanity-tops-stain-heat-testing/",
+      "label": "Sintered Stone vs. Quartz Vanity Tops: Lab Stain and Heat Test Results",
+      "group": "vanity",
+      "priority": 68,
+      "keywords": [
+        "sintered stone",
+        "quartz vanity top",
+        "vanity top",
+        "countertop"
+      ]
+    },
+    {
+      "url": "/news/pvc-vs-plywood-bathroom-vanities-high-humidity/",
+      "label": "PVC vs. Plywood Bathroom Vanities for High-Humidity Climates",
+      "group": "vanity",
+      "priority": 70,
+      "keywords": [
+        "PVC vs. plywood",
+        "PVC vanity",
+        "marine plywood",
+        "high-humidity"
+      ]
+    },
+    {
+      "url": "/news/subfloor-reinforcement-heavy-stone-cast-iron-bathtubs/",
+      "label": "Subfloor Reinforcement for Heavy Stone and Cast Iron Bathtubs",
+      "group": "bathtub",
+      "priority": 69,
+      "keywords": [
+        "subfloor reinforcement",
+        "floor load",
+        "cast iron bathtub",
+        "stone resin tub"
+      ]
+    },
+    {
+      "url": "/news/thermostatic-shower-mixer-valves-temperature-control-setup/",
+      "label": "Thermostatic Shower Mixer Valves: Temperature Control, Specs, and Setup",
+      "group": "faucet_hardware",
+      "priority": 69,
+      "keywords": [
+        "thermostatic shower mixer",
+        "thermostatic valve",
+        "mixing valve",
+        "concealed mixing valves"
+      ]
+    },
+    {
+      "url": "/news/frameless-vs-semi-frameless-shower-enclosures-glass-hardware/",
+      "label": "Frameless vs. Semi-Frameless Shower Enclosures: Glass & Hardware Comparison",
+      "group": "shower_room",
+      "priority": 72,
+      "keywords": [
+        "frameless shower enclosure",
+        "semi-frameless shower",
+        "shower enclosures",
+        "shower enclosure"
+      ]
+    },
+    {
+      "url": "/news/descale-shower-glass-faucets-hard-water-regions/",
+      "label": "Descale Shower Glass and Faucets in Hard Water Regions",
+      "group": "shower_room",
+      "priority": 67,
+      "keywords": [
+        "hard water",
+        "calcium scale",
+        "limescale",
+        "shower glass"
+      ]
+    },
+    {
+      "url": "/news/floor-mounted-freestanding-bathtub-faucets-valve-rough-in/",
+      "label": "Floor-Mounted Freestanding Bathtub Faucets: Valve and Rough-In Specs",
+      "group": "faucet_hardware",
+      "priority": 69,
+      "keywords": [
+        "floor-mounted filler",
+        "floor-mounted faucet",
+        "freestanding tub filler",
+        "tub filler"
+      ]
+    },
+    {
+      "url": "/news/cast-iron-vs-acrylic-drop-in-bathtubs-comparison/",
+      "label": "Cast Iron vs. Acrylic Drop-In Bathtubs: Durability, Weight, and Lifespan",
+      "group": "bathtub",
+      "priority": 68,
+      "keywords": [
+        "drop-in bathtub",
+        "drop-in tub",
+        "cast iron",
+        "enamel cast iron"
+      ]
+    },
+    {
+      "url": "/news/acrylic-vs-solid-surface-freestanding-bathtubs/",
+      "label": "Acrylic vs. Solid Surface Freestanding Bathtubs: Material & Performance Guide",
+      "group": "bathtub",
+      "priority": 71,
+      "keywords": [
+        "solid surface bathtub",
+        "solid surface",
+        "acrylic vs. solid surface",
+        "sanitary acrylic"
+      ]
+    },
+    {
+      "url": "/news/freestanding-bathtub-sizes-dimensions-fit/",
+      "label": "Freestanding Bathtub Sizes Explained: Dimensions, Clearances, and Fit",
+      "group": "bathtub",
+      "priority": 70,
+      "keywords": [
+        "bathtub sizes",
+        "bathtub dimensions",
+        "entry clearance",
+        "rear clearance"
+      ]
+    },
+    {
+      "url": "/news/measure-bathroom-perfect-fit-shower-room/",
+      "label": "Measure Your Bathroom for a Perfect-Fit Shower Room",
+      "group": "shower_room",
+      "priority": 69,
+      "keywords": [
+        "shower room dimensions",
+        "shower room",
+        "plumb wall",
+        "out-of-plumb"
+      ]
+    },
+    {
+      "url": "/news/bathroom-vanity-size-guide/",
+      "label": "Bathroom Vanity Size Guide: How to Pick the Right Width",
+      "group": "vanity",
+      "priority": 68,
+      "keywords": [
+        "vanity width",
+        "vanity size",
+        "basin rim height",
+        "ergonomic height"
+      ]
+    },
+    {
+      "url": "/news/bathroom-vanity-single-vs-double-sink-guide/",
+      "label": "Bathroom Vanity: Single vs. Double Sink Guide for Hotels and Homes",
+      "group": "vanity",
+      "priority": 69,
+      "keywords": [
+        "single vs. double sink",
+        "double-sink spacing",
+        "twin bowls",
+        "dual drains"
+      ]
+    },
+    {
+      "url": "/news/sliding-shower-door-leak-prevention/",
+      "label": "Sliding Shower Door Installation: How to Prevent Water Leaks",
+      "group": "shower_room",
+      "priority": 68,
+      "keywords": [
+        "sliding shower door",
+        "shower door seal",
+        "water leaks",
+        "silicone seal"
+      ]
+    },
+    {
+      "url": "/news/one-piece-bathtub-vs-built-in-tub-buying-guide/",
+      "label": "One-Piece Bathtub vs. Built-In Tub: Buying Guide",
+      "group": "bathtub",
+      "priority": 68,
+      "keywords": [
+        "built-in tub",
+        "built-in bathtub",
+        "seamless apron",
+        "one-piece molding"
+      ]
+    },
+    {
+      "url": "/news/tempered-glass-shower-enclosure-safety-importers/",
+      "label": "Tempered Glass Shower Enclosure Safety: Standards for Importers",
+      "group": "shower_room",
+      "priority": 68,
+      "keywords": [
+        "EN 12150",
+        "ANSI Z97.1",
+        "SGCC",
+        "safety glazing"
+      ]
+    },
+    {
+      "url": "/news/custom-shower-room-dimensions-non-standard-bathroom-layouts/",
+      "label": "Custom Shower Room Dimensions for Non-Standard Layouts",
+      "group": "shower_room",
+      "priority": 66,
+      "keywords": [
+        "non-standard bathroom",
+        "custom shower",
+        "neo-angle shower",
+        "walk-in shower"
+      ]
+    },
+    {
+      "url": "/news/durable-bathroom-cabinet-materials-humid-climates/",
+      "label": "Most Durable Bathroom Cabinet Materials for Humid Climates",
+      "group": "vanity",
+      "priority": 68,
+      "keywords": [
+        "cabinet materials",
+        "humid bathroom",
+        "moisture-resistant",
+        "vanity carcase"
+      ]
+    }
+  ]
+}

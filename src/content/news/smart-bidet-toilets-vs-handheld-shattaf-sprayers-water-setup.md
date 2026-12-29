@@ -10,7 +10,7 @@ isFeatured: false
 
 Smart bidet toilets and handheld shattaf sprayers require fundamentally different water supply architectures despite serving the same hygiene function. A smart bidet toilet connects to a single cold-water supply line and manages temperature, flow rate, pressure regulation, and backflow protection internally using solenoid valves, instantaneous ceramic heaters, and integrated air gaps. A handheld shattaf sprayer relies entirely on external wall plumbing—requiring a dedicated shut-off valve or brass T-adapter, a pressure-rated flexible hose, external backflow hardware, and a separate hot-and-cold thermostatic mixing valve whenever warm water is desired.
 
-For architects, plumbing engineers, hospitality developers, and homeowners planning bathroom renovations or new builds, overlooking these hydraulic differences leads to failed plumbing inspections, burst hoses, weak flush performance, or costly tile demolition. Understanding water pressure thresholds, heating mechanics, backflow regulations, and rough-in geometry allows project teams to specify the right sanitary ware system before wall cavities are sealed.
+For architects, plumbing engineers, hospitality developers, and homeowners planning bathroom renovations or new builds, overlooking these hydraulic differences leads to failed plumbing inspections, burst hoses, weak flush performance, or costly tile demolition. Understanding [water pressure](/news/rainfall-shower-heads-water-pressure-flow-rate-selection/) thresholds, heating mechanics, backflow regulations, and rough-in geometry allows project teams to specify the right sanitary ware system before wall cavities are sealed.
 
 ## Core Water Supply Architecture: Smart Bidet vs. Handheld Shattaf
 
@@ -37,7 +37,7 @@ Because the appliance handles both heating and pressure modulation internally, p
 
 A handheld shattaf sprayer operates like a compact trigger-actuated shower wand positioned beside the toilet bowl. In retrofit residential installations, plumbers typically insert a three-way brass T-adapter onto the existing toilet tank fill valve or angle stop, splitting the cold water between the cistern and the sprayer hose.
 
-In new commercial builds, luxury villas, and hospitality suites, engineers avoid exposed T-adapters. They install a dedicated concealed wall valve—either a single-lever cold shut-off or a concealed thermostatic mixing valve fed by both hot and cold risers—terminating in a wall-mounted holster outlet. This layout keeps plumbing clean and ensures users can easily isolate line pressure after every use.
+In new commercial builds, luxury villas, and hospitality suites, engineers avoid exposed T-adapters. They install a dedicated concealed wall valve—either a single-lever cold shut-off or a concealed thermostatic [mixing valve](/news/thermostatic-shower-mixer-valves-temperature-control-setup/) fed by both hot and cold risers—terminating in a wall-mounted holster outlet. This layout keeps plumbing clean and ensures users can easily isolate line pressure after every use.
 
 ![Concealed cold-water angle valve and GFCI electrical rough-in behind a smart bidet toilet](@assets/images/blog/smart-bidet-toilet-concealed-water-supply-setup.jpg)
 

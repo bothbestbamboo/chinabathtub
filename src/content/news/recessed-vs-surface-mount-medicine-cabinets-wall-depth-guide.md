@@ -37,7 +37,7 @@ In North American timber construction, a nominal 2x4 stud actually measures 89 m
 
 Finished wet-zone layers add substantial depth to the raw framing face:
 
-* **Moisture-resistant gypsum or cement board:** typically 12.5 mm (0.5 in) or 15.9 mm (5/8 in) thick.
+* **[Moisture-resistant](/news/durable-bathroom-cabinet-materials-humid-climates/) gypsum or cement board:** typically 12.5 mm (0.5 in) or 15.9 mm (5/8 in) thick.
 * **Liquid waterproofing and thinset mortar bed:** commonly 3 to 6 mm (1/8 to 1/4 in), rising slightly when leveling bowed studs.
 * **Porcelain or natural stone wall tile:** typically 8 to 12 mm (5/16 to 1/2 in) for standard wall tile, or thicker for relief ceramics.
 
@@ -63,11 +63,11 @@ Wall depth alone cannot confirm recessed viability until behind-the-wall obstruc
 
 ### Vent Stacks, Supply Lines, and Wires
 
-Bathroom vanity walls concentrate more mechanical lines per square meter than almost any other interior partition. Before releasing recessed framing drawings, trades should scan or open the cavity to verify four frequent conflicts:
+[Bathroom vanity](/product/cabinets/) walls concentrate more mechanical lines per square meter than almost any other interior partition. Before releasing recessed framing drawings, trades should scan or open the cavity to verify four frequent conflicts:
 
 * **DWV vent stacks:** A 50 mm (2 in) PVC pipe measures roughly 60 mm (2.375 in) in outer diameter, and flanged joints consume nearly the entire depth of a 2x4 stud bay.
 * **Hot and cold water risers:** Vertical copper or PEX lines feeding wall-mounted faucets or upper-floor bathrooms frequently bisect the center zone where wide double- or triple-door cabinets sit.
-* **Light switch legs and GFCI/RCD feeds:** Horizontal cable runs tied straight across stud midpoints sit right at standard cabinet mounting height—typically 1,200 to 1,500 mm (47 to 59 in) above finished floor level.
+* **Light switch legs and GFCI/RCD feeds:** Horizontal cable runs tied straight across stud midpoints sit right at standard cabinet mounting height—typically 1,200 to 1,500 mm (47 to 59 in) above [finished floor level](/news/measure-rough-in-dimensions-bathtubs-vanities/).
 * **Embedded structural bracing or blocking:** Diagonal wind bracing or horizontal plywood backers positioned for future grab bars can obstruct the rear plane.
 
 Rerouting a single low-voltage wire or light switch loop is generally modest in cost. Rerouting a multi-story drain vent stack, however, usually costs more than upgrading to a shallower semi-recessed unit or specifying a clean surface-mount installation.

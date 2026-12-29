@@ -23,7 +23,7 @@ Choosing a bathroom waterproofing membrane means balancing application speed, va
 
 ### Bonded Sheet Membranes
 
-Factory-extruded polyethylene or polypropylene sheets lined with nonwoven anchoring fleece deliver consistent thickness across large multi-contractor sites, avoiding thin spots common with hand-rolled coatings. Installers embed sheets in thin-set mortar using roughly 50 mm overlaps or bonded seam tapes. Low vapor permeance and short cure windows make bonded sheets a practical option for high-humidity hotel wet rooms and steam enclosures.
+Factory-extruded polyethylene or polypropylene sheets lined with nonwoven anchoring fleece deliver consistent thickness across large multi-contractor sites, avoiding thin spots common with hand-rolled coatings. Installers embed sheets in thin-set mortar using roughly 50 mm overlaps or bonded seam tapes. Low vapor permeance and short cure windows make bonded sheets a practical option for [high-humidity](/news/pvc-vs-plywood-bathroom-vanities-high-humidity/) hotel wet rooms and steam enclosures.
 
 ### Liquid Elastomeric Coatings
 
@@ -83,7 +83,7 @@ In alcove or drop-in tub-shower combinations, splash water migrates laterally al
 
 ## Matching Membranes to Sanitary Ware Layouts
 
-Coordinating membrane geometry with sanitary fixtures early reduces conflicts between plumbers and tile crews. Open wet rooms pairing freestanding tubs with frameless shower glass expose the full floor to splashing and overflow runoff, requiring continuous floor waterproofing beyond the immediate shower screen.
+Coordinating membrane geometry with sanitary fixtures early reduces conflicts between plumbers and tile crews. Open wet rooms pairing freestanding tubs with frameless [shower glass](/news/descale-shower-glass-faucets-hard-water-regions/) expose the full floor to splashing and overflow runoff, requiring continuous floor waterproofing beyond the immediate shower screen.
 
 ### Freestanding Tub Wet Zones
 

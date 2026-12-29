@@ -12,9 +12,9 @@ Installing a heavy stone or enameled cast iron bathtub on an unreinforced wood-f
 
 ## Calculating Total Static Load for Heavy Bathtubs
 
-A filled cast iron or natural stone bathtub exerts between 75 and 190 psf across its resting footprint, exceeding standard residential floor ratings by 50 percent to nearly 300 percent. Accurately sizing floor framing requires summing three distinct static weights rather than relying on the dry shipping weight printed on a product box.
+A filled [cast iron](/news/cast-iron-vs-acrylic-drop-in-bathtubs-comparison/) or natural stone bathtub exerts between 75 and 190 psf across its resting footprint, exceeding standard residential floor ratings by 50 percent to nearly 300 percent. Accurately sizing floor framing requires summing three distinct static weights rather than relying on the dry shipping weight printed on a product box.
 
-First, establish the dry vessel weight. Engineered stone resin and solid surface tubs generally weigh 250 to 450 pounds, enameled cast iron models weigh 300 to 550 pounds, and monolithic carved granite or marble tubs weigh 800 to 1,800 pounds empty. Second, account for filled water mass at 8.34 pounds per US gallon (1 kilogram per liter). A deep soaking tub holding 60 to 85 gallons adds 500 to 710 pounds of hydrostatic load. Third, factor in occupancy—allow 180 to 220 pounds for a single-bather model and 350 to 400 pounds for a double-ended soaking tub. Although bathers displace a fraction of water volume, structural engineers calculate full overflow capacity plus occupant mass as the conservative design baseline.
+First, establish the dry vessel weight. Engineered stone resin and [solid surface](/news/acrylic-vs-solid-surface-freestanding-bathtubs/) tubs generally weigh 250 to 450 pounds, enameled cast iron models weigh 300 to 550 pounds, and monolithic carved granite or marble tubs weigh 800 to 1,800 pounds empty. Second, account for filled water mass at 8.34 pounds per US gallon (1 kilogram per liter). A deep soaking tub holding 60 to 85 gallons adds 500 to 710 pounds of hydrostatic load. Third, factor in occupancy—allow 180 to 220 pounds for a single-bather model and 350 to 400 pounds for a double-ended soaking tub. Although bathers displace a fraction of water volume, structural engineers calculate full overflow capacity plus occupant mass as the conservative design baseline.
 
 | Bathtub Material | Typical Dry Weight | Water Capacity | Total Loaded Weight | Footprint Load Density | Typical Structural Requirement |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -33,7 +33,7 @@ Deflection ratios measure how far a floor bends across its unsupported span. Acr
 
 ### Why Joist Orientation Matters
 
-Positioning a heavy freestanding tub perpendicular to the floor joists spreads total load across four to six structural members instead of concentrating weight onto one or two parallel joists. When a 67-inch soaking tub sits parallel to joists spaced 16 inches on center, almost its entire 1,400-pound loaded mass bears down on just two members, multiplying localized bounce. Rotating the tub 90 degrees—or framing a perpendicular header assembly—immediately cuts per-joist bending stress in half.
+Positioning a heavy [freestanding tub](/product/bathtubs/) perpendicular to the floor joists spreads total load across four to six structural members instead of concentrating weight onto one or two parallel joists. When a 67-inch soaking tub sits parallel to joists spaced 16 inches on center, almost its entire 1,400-pound loaded mass bears down on just two members, multiplying localized bounce. Rotating the tub 90 degrees—or framing a perpendicular header assembly—immediately cuts per-joist bending stress in half.
 
 ### Load-Bearing Wall Proximity
 

@@ -12,7 +12,7 @@ Specifying an illuminated vanity mirror for residential construction or commerci
 
 ## Understanding IP Ratings and Bathroom Electrical Zones
 
-Bathroom vanity mirrors installed near washbasins or shower partitions must carry a minimum IP44 rating under IEC 60529 to resist solid particles larger than one millimeter and multidirectional water splashes. While IP44 satisfies residential Zone 2 requirements in Europe and aligns with Damp Location listings in North America, high-humidity hotel suites, spa wet rooms, and compact bathrooms with open walk-in showers benefit substantially from IP54 or IP65 sealed internal components.
+Bathroom vanity mirrors installed near washbasins or shower partitions must carry a minimum IP44 rating under IEC 60529 to resist solid particles larger than one millimeter and multidirectional water splashes. While IP44 satisfies residential Zone 2 requirements in Europe and aligns with Damp Location listings in North America, [high-humidity](/news/pvc-vs-plywood-bathroom-vanities-high-humidity/) hotel suites, spa wet rooms, and compact bathrooms with open walk-in showers benefit substantially from IP54 or IP65 sealed internal components.
 
 ### IP44, IP54, and IP65 Compared
 
@@ -83,7 +83,7 @@ Sustained reliability in high-condensation bathrooms depends on 5 mm copper-free
 
 ### Copper-Free Glass and Edge Sealing
 
-Conventional silver mirrors utilize a thin copper protective layer between the reflective silver film and backing paint. Under repeated steam exposure—accelerated by thermal cycling from rear anti-fog pads and ammonia-based glass cleaners—copper oxidizes from the perimeter inward, causing irreversible black edge desilvering within two to three years. Architectural specifications should strictly mandate 5 mm copper-free, lead-free environmental silver mirror glass coated with dual-pass epoxy backing paint and an explosion-proof PVC shatterproof backing film compliant with ANSI Z97.1 or EN 12150 safety glazing benchmarks.
+Conventional silver mirrors utilize a thin copper protective layer between the reflective silver film and backing paint. Under repeated steam exposure—accelerated by thermal cycling from rear anti-fog pads and ammonia-based glass cleaners—copper oxidizes from the perimeter inward, causing irreversible black edge desilvering within two to three years. Architectural specifications should strictly mandate 5 mm copper-free, lead-free environmental silver mirror glass coated with dual-pass epoxy backing paint and an explosion-proof PVC shatterproof backing film compliant with ANSI Z97.1 or EN 12150 [safety glazing](/news/tempered-glass-shower-enclosure-safety-importers/) benchmarks.
 
 ### Structural Frames and Mounting
 

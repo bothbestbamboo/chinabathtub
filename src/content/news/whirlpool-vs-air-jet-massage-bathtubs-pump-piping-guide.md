@@ -118,7 +118,7 @@ Lifecycle cost hinges on water hardness, soap chemistry, and whether technicians
 
 ### Biofilm and Hard Water Scaling
 
-Body oils, hair, and soap scum settle inside damp whirlpool volutes and branch pipes, feeding **biofilm** if rinsed with water alone. Hard water above **150 to 200 mg/L CaCO₃** deposits scale inside **ceramic heater sleeves**, venturi throats, and check-valve seats. Air jet lines avoid oil recirculation, yet calcium scale still collects on submerged floor diffusers and valve springs.
+Body oils, hair, and soap scum settle inside damp whirlpool volutes and branch pipes, feeding **biofilm** if rinsed with water alone. Hard water above **150 to 200 mg/L CaCO₃** deposits scale inside **ceramic heater sleeves**, venturi throats, and check-valve seats. Air jet lines avoid oil recirculation, yet [calcium scale](/news/descale-shower-glass-faucets-hard-water-regions/) still collects on submerged floor diffusers and valve springs.
 
 ### Auto-Purge vs. Wet-Line Flushing
 

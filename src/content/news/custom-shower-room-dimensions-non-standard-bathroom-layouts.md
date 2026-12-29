@@ -10,7 +10,7 @@ isFeatured: false
 
 Standard prefabricated shower kits assume your bathroom has flat walls, square corners, an eight-foot ceiling, and plenty of room for a swinging door. Most older homes, attic conversions, and compact urban apartments break at least two of those rules. When an off-the-shelf 36-by-36-inch pan or a standard 60-inch alcove door refuses to fit, customizing your shower room dimensions becomes the only practical way to build a watertight, comfortable space without tearing down structural framing.
 
-Getting custom sizing right comes down to balancing three variables: local plumbing code minimums, finished wall clearances, and the mechanical limits of glass and tile hardware. Whether you are working around a steep roof pitch, a narrow galley footprint, or an immovable plumbing chase, a methodical sizing plan prevents costly glass remakes and chronic water leaks.
+Getting custom sizing right comes down to balancing three variables: local plumbing code minimums, finished wall clearances, and the mechanical limits of glass and tile hardware. Whether you are working around a steep roof pitch, a narrow galley footprint, or an immovable plumbing chase, a methodical sizing plan prevents costly glass remakes and chronic [water leaks](/news/sliding-shower-door-leak-prevention/).
 
 ## Code Minimums and Real-World Ergonomics
 
@@ -24,7 +24,7 @@ When working inside an irregular room, aim for a finished interior width of at l
 
 ## Measuring Non-Standard Spaces Accurately
 
-The single most expensive mistake in custom shower planning is ordering glass or a solid-surface base from rough-framed stud measurements. Drywall, cement backer board, waterproofing membrane, thin-set mortar, and porcelain tile easily eat up an inch or more on every wall. Wait until the tile is set, grouted, and cured before taking final fabrication measurements.
+The single most expensive mistake in custom shower planning is ordering glass or a solid-surface base from rough-framed stud measurements. Drywall, cement backer board, [waterproofing membrane](/news/bathroom-waterproofing-membrane-wet-room-shower-spec-guide/), thin-set mortar, and porcelain tile easily eat up an inch or more on every wall. Wait until the tile is set, grouted, and cured before taking final fabrication measurements.
 
 ### Checking Out-of-Plumb Walls
 

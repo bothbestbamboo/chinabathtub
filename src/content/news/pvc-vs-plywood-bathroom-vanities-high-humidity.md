@@ -30,7 +30,7 @@ Cross-lamination cancels out natural timber movement, giving the panel exception
 
 ## Performance Benchmarks in High-Humidity Environments
 
-PVC wins decisively on water immunity and zero-VOC hygiene, while WBP plywood delivers roughly double the bending stiffness and significantly higher screw withdrawal strength. The engineering data below compares standard 18 mm vanity-grade panels tested under humid bathroom conditions.
+PVC wins decisively on water immunity and zero-VOC hygiene, while WBP plywood delivers roughly double the bending stiffness and significantly higher screw withdrawal strength. The engineering data below compares standard 18 mm vanity-grade panels tested under [humid bathroom](/news/durable-bathroom-cabinet-materials-humid-climates/) conditions.
 
 | Performance Parameter | High-Density PVC (0.60–0.65 g/cm³) | WBP Multilayer Plywood (11-Ply Hardwood) | Engineering Advantage |
 | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ In cellular PVC, standard pointed wood screws can strip out if over-torqued duri
 
 ### Wall-Hung Load Capacity and Sag
 
-Modern architectural bathrooms heavily favor wall-hung floating vanities because keeping the floor clear simplifies mopping and eliminates kickplate water wicking. However, a 1,500 mm floating cabinet topped with a 20 mm quartz or sintered stone countertop and two water-filled basins easily exceeds 95 kilograms in total static load.
+Modern architectural bathrooms heavily favor wall-hung [floating vanities](/news/wall-hung-vs-freestanding-bathroom-cabinets-load-plumbing/) because keeping the floor clear simplifies mopping and eliminates kickplate water wicking. However, a 1,500 mm floating cabinet topped with a 20 mm quartz or sintered stone countertop and two water-filled basins easily exceeds 95 kilograms in total static load.
 
 WBP hardwood plywood handles this load effortlessly when paired with heavy-duty steel hanging brackets anchored into masonry or structural wall studs. PVC has a lower modulus of elasticity and gradually softens when exposed to sustained heat above 55 degrees Celsius—a real risk if hot-water supply lines or radiant wall heating loops sit directly behind the carcass. For floating PVC units wider than 1,000 mm, manufacturers should integrate concealed anodized aluminum support bars beneath the top stretcher and reinforce the back panel with 18 mm structural rails rather than thin 5 mm backing sheets.
 
@@ -93,7 +93,7 @@ Architectural specification works best when substrate selection follows actual b
 | **High-Traffic Boutique Hotel** | Frequent steam cycles, heavy daily guest use | WBP Multilayer Plywood | Heavy-duty drawer slides, solid stone top, sealed underside cutouts |
 | **Windowless Rental Apartment** | High condensation, inconsistent ventilation | High-Density PVC | 18 mm carcass panels, Euro-screw hinge plates, ceramic integrated basin |
 
-In mixed-exposure projects, savvy specifiers often combine both strengths inside a single bathroom. Installing a PVC vanity inside a compact, steam-heavy secondary shower room while specifying a WBP plywood double vanity in a well-ventilated primary suite balances budget, structural load capacity, and long-term maintenance risk.
+In mixed-exposure projects, savvy specifiers often combine both strengths inside a single bathroom. Installing a PVC vanity inside a compact, steam-heavy secondary shower room while specifying a WBP plywood [double vanity](/product/bathroom-cabinet-2701-double-sink-vanity/) in a well-ventilated primary suite balances budget, structural load capacity, and long-term maintenance risk.
 
 ![Floating double-basin bathroom vanity installed in a bright humid coastal bathroom](@assets/images/blog/coastal-luxury-bathroom-floating-vanity-design.jpg)
 

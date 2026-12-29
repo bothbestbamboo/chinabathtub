@@ -10,17 +10,17 @@ isFeatured: true
 
 Freestanding bathtub reviews help homeowners cut through marketing noise and focus on what actually matters when investing in a centerpiece bathing fixture. A freestanding tub sits independently on the bathroom floor, unattached to surrounding walls, and commands visual attention the moment you enter the room. Unlike built-in or alcove tubs, a freestanding model makes a deliberate design statement while delivering a deep, immersive soaking experience.
 
-This review breaks down the most popular freestanding bathtub materials, examines real-world performance, and offers practical guidance on dimensions, comfort, and upkeep.
+This review breaks down the most popular [freestanding bathtub](/product/bathtubs/) materials, examines real-world performance, and offers practical guidance on dimensions, comfort, and upkeep.
 
 ## Solid Surface Freestanding Bathtubs: The Premium Standard
 
 ![Close-up of a matte white solid surface composite freestanding bathtub with warm silky non-porous surface, professional sanding tools nearby hinting at repairability](@assets/images/blog/solid-surface-freestanding-tub.jpg "Solid surface freestanding bathtub close-up")
 
-Solid surface composites have become the go-to choice for homeowners seeking a luxury bathing vessel without the weight and maintenance burden of natural stone. These tubs are manufactured from a blend of natural mineral powders bound with high-grade acrylic or polyester resins, producing a dense, non-porous material that runs homogeneous throughout its entire thickness.
+[Solid surface](/news/acrylic-vs-solid-surface-freestanding-bathtubs/) composites have become the go-to choice for homeowners seeking a luxury bathing vessel without the weight and maintenance burden of natural stone. These tubs are manufactured from a blend of natural mineral powders bound with high-grade acrylic or polyester resins, producing a dense, non-porous material that runs homogeneous throughout its entire thickness.
 
 What makes solid surface stand out is its repairability. If you accidentally chip the rim, a professional fabricator can sand, fill, and buff the damaged area on site, restoring the original factory finish. Acrylic gel-coat tubs cannot be repaired this seamlessly once the gel layer is compromised.
 
-Solid surface tubs also retain heat reasonably well. While they do not match cast iron's thermal mass, the thick composite walls—usually 12 to 18 millimeters—hold bathwater temperature for a comfortable 20 to 30 minute soak. The matte finish feels warm and silky against bare skin, avoiding the cold-shock sensation of enamel or metal surfaces when you first step in.
+Solid surface tubs also retain heat reasonably well. While they do not match [cast iron](/news/cast-iron-vs-acrylic-drop-in-bathtubs-comparison/)'s thermal mass, the thick composite walls—usually 12 to 18 millimeters—hold bathwater temperature for a comfortable 20 to 30 minute soak. The matte finish feels warm and silky against bare skin, avoiding the cold-shock sensation of enamel or metal surfaces when you first step in.
 
 On the downside, solid surface tubs are heavy. A typical model weighs between 90 and 140 pounds empty, meaning your floor framing must be evaluated before installation. Standard residential floor joists at 16-inch spacing usually handle this load, but older homes or second-floor installations may require sistered joists.
 

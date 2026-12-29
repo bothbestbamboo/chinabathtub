@@ -12,7 +12,7 @@ In 2026, the bathtub market has two commercial winners rather than one style win
 
 ## Freestanding Bathtub vs Built-In: 2026 Sales Answer
 
-**Direct answer:** Built-in bathtubs sell better by total unit volume in 2026. Freestanding bathtubs sell better by revenue per sale, premium showroom conversion, and design-led online engagement. A dealer that stocks only one format leaves either volume or margin on the table.
+**Direct answer:** Built-in bathtubs sell better by total unit volume in 2026. [Freestanding bathtubs](/product/bathtubs/) sell better by revenue per sale, premium showroom conversion, and design-led online engagement. A dealer that stocks only one format leaves either volume or margin on the table.
 
 | Sales metric | Freestanding bathtub | Built-in bathtub |
 |---|---|---|
@@ -26,11 +26,11 @@ In 2026, the bathtub market has two commercial winners rather than one style win
 
 ### Unit Volume vs Ticket Size
 
-Built-in formats win the volume count because they match standard alcove dimensions and familiar trade labor. A 1,500 mm to 1,700 mm built-in tub can be ordered in repeatable sizes for multifamily and hotel projects. Freestanding tubs win the ticket because they act as the visual anchor of a bathroom remodel. In showroom quotes, a freestanding model often lifts the whole room package, including faucets, drains, and tile.
+Built-in formats win the volume count because they match standard alcove dimensions and familiar trade labor. A 1,500 mm to 1,700 mm [built-in tub](/news/one-piece-bathtub-vs-built-in-tub-buying-guide/) can be ordered in repeatable sizes for multifamily and hotel projects. Freestanding tubs win the ticket because they act as the visual anchor of a bathroom remodel. In showroom quotes, a freestanding model often lifts the whole room package, including faucets, drains, and tile.
 
 ### Where Freestanding Wins in 2026
 
-Freestanding bathtubs sell better in design-led residential renovation, premium e-commerce, and boutique hospitality suites. The strongest formats are acrylic freestanding tubs with reinforced bases, oval and back-to-wall shapes, and solid surface models with matte or stone-effect finishes. These products photograph well, support higher margins, and give renovators a clear reason to replace a built-in tub rather than refresh it.
+Freestanding bathtubs sell better in design-led residential renovation, premium e-commerce, and boutique hospitality suites. The strongest formats are acrylic freestanding tubs with reinforced bases, oval and back-to-wall shapes, and [solid surface](/news/acrylic-vs-solid-surface-freestanding-bathtubs/) models with matte or stone-effect finishes. These products photograph well, support higher margins, and give renovators a clear reason to replace a built-in tub rather than refresh it.
 
 ### Where Built-In Wins in 2026
 

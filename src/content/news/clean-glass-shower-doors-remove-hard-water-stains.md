@@ -19,7 +19,7 @@ Understanding what causes cloudy glass helps in selecting the right cleaning str
 ![Hard Water Stains](@assets/images/blog/hard-water-stain-vs-etched-glass.jpg)
 
 ## Mineral Scale and Limescale
-Hard water contains high concentrations of dissolved minerals, primarily calcium, magnesium, silica, and iron. When water droplets sit on glass shower doors and evaporate, these dissolved minerals remain behind. Over time, recurring evaporation builds up thick, chalky mineral layers known as limescale. If left untreated, alkaline minerals react chemically with the silica in the glass, leading to etching—a permanent physical pitting of the glass matrix that cannot be wiped away with standard cleaners.
+[Hard water](/news/descale-shower-glass-faucets-hard-water-regions/) contains high concentrations of dissolved minerals, primarily calcium, magnesium, silica, and iron. When water droplets sit on glass shower doors and evaporate, these dissolved minerals remain behind. Over time, recurring evaporation builds up thick, chalky mineral layers known as limescale. If left untreated, alkaline minerals react chemically with the silica in the glass, leading to etching—a permanent physical pitting of the glass matrix that cannot be wiped away with standard cleaners.
 
 ## Soap Scum Bonding
 Soap scum forms when animal fats or vegetable oils present in traditional bar soaps react with calcium and magnesium ions in hard water. This reaction creates an insoluble, sticky white or grey film that adheres tightly to smooth glass surfaces. Soap scum acts like a binder, trapping dust, skin oils, and mineral dust in a dense layer that resists ordinary water rinsing.
@@ -59,7 +59,7 @@ Commercial hard water stain removers often utilize phosphoric acid, sulfamic aci
 
 ## Using Plastic Scrapes and Steel Wool Safely
 Removing hardened mineral crusts sometimes requires physical lifting:
-* Grade 0000 Ultra-Fine Steel Wool: Only use grade 0000 steel wool on dry shower glass. Ultra-fine steel wool polishes off stubborn mineral scale without scratching tempered glass. Never use coarse steel wool or scouring pads containing silicon carbide, as they cause micro-scratches.
+* Grade 0000 Ultra-Fine Steel Wool: Only use grade 0000 steel wool on dry shower glass. Ultra-fine steel wool polishes off stubborn mineral scale without scratching [tempered glass](/news/6mm-vs-8mm-vs-10mm-tempered-glass-shower-rooms/). Never use coarse steel wool or scouring pads containing silicon carbide, as they cause micro-scratches.
 * Plastic Razor Blades: Holding a plastic razor blade at a thirty-degree angle allows you to shave thick mineral deposits off the glass surface safely without gouging glass or damaging surrounding aluminum frame finishes.
 
 ![Plastic Scrapes and Steel Wool](@assets/images/blog/steel-wool-plastic-razor-glass.jpg)

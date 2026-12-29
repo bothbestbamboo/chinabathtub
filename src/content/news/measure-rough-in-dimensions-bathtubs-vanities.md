@@ -45,7 +45,7 @@ Verify factory CAD sheets for **overflow height**, **drain drop**, and **valve p
 
 ### Alcove Opening and Drain Box-Out Rules
 
-Frame North American alcoves to **1,524 mm (60 in.)** stud-to-stud (**0 to +3 mm**; never undersized, or acrylic bows and cast iron binds). Confirm left-hand or right-hand drain by facing the apron. Locate end-drain cutouts roughly **360 to 380 mm** off the drain wall and **380 to 405 mm** off the back stud inside a **150 × 300 mm** box-out so final waste-and-overflow tee alignment needs no concrete chipping.
+Frame North American alcoves to **1,524 mm (60 in.)** stud-to-stud (**0 to +3 mm**; never undersized, or acrylic bows and [cast iron](/news/cast-iron-vs-acrylic-drop-in-bathtubs-comparison/) binds). Confirm left-hand or right-hand drain by facing the apron. Locate end-drain cutouts roughly **360 to 380 mm** off the drain wall and **380 to 405 mm** off the back stud inside a **150 × 300 mm** box-out so final waste-and-overflow tee alignment needs no concrete chipping.
 
 ### Drop-In Framing and Service Access
 
@@ -53,7 +53,7 @@ Build drop-in cradles to exact CAD flange heights with **15 to 25 mm** mortar-be
 
 ### Freestanding Drain and Filler Offsets
 
-Pull floor drain coordinates from **two finished wall planes**, holding **75 to 150 mm** rear clearance for cleaning and caulking. Use recessed **island drain kits** (**50 to 110 mm** slab depth) sealed with rigid test caps until setting. Locate floor-mounted filler blocks **100 to 150 mm** outside the rim so spouts project **at least 50 mm** past the inner wall at **3 bar** without splashing the deck. Maintain **760 mm (30 in.)** recommended entry space (**533 mm / 21 in.** IPC minimum).
+Pull floor drain coordinates from **two finished wall planes**, holding **75 to 150 mm** [rear clearance](/news/freestanding-bathtub-sizes-dimensions-fit/) for cleaning and caulking. Use recessed **island drain kits** (**50 to 110 mm** slab depth) sealed with rigid test caps until setting. Locate floor-mounted filler blocks **100 to 150 mm** outside the rim so spouts project **at least 50 mm** past the inner wall at **3 bar** without splashing the deck. Maintain **760 mm (30 in.)** recommended entry space (**533 mm / 21 in.** IPC minimum).
 
 ### Valve, Spout, and Air-Gap Elevations
 

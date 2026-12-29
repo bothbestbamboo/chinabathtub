@@ -48,7 +48,7 @@ Air-injection rainfall heads draw room air into an internal mixing chamber throu
 
 ## Plumbing Supply, Pipe Sizing, and Valve Bore
 
-Even a well-engineered overhead canopy underperforms when starved behind narrow feed pipes or restrictive concealed mixer ports. For installations specifying rainfall heads above 12.0 L/min—or pairing an overhead plate with a hand shower and side jets—run 22 mm nominal (3/4-inch) hot and cold supply lines up to a high-flow concealed thermostatic valve rather than stretching standard 15 mm (1/2-inch) residential branch runs.
+Even a well-engineered overhead canopy underperforms when starved behind narrow feed pipes or restrictive concealed mixer ports. For installations specifying rainfall heads above 12.0 L/min—or pairing an overhead plate with a hand shower and side jets—run 22 mm nominal (3/4-inch) hot and cold supply lines up to a high-flow concealed [thermostatic valve](/news/thermostatic-shower-mixer-valves-temperature-control-setup/) rather than stretching standard 15 mm (1/2-inch) residential branch runs.
 
 Two hidden bottlenecks trigger most post-handover pressure complaints: actual internal bore and accumulated fitting friction. Nominal pipe labels differ meaningfully between piping families; thick-wall PPR and multilayer PEX pipes carry smaller internal diameters than thin-wall copper of similar exterior scale, and insert crimp fittings narrow flow further at each bend. Long ceiling drops incorporating four or five sharp 90-degree elbows add substantial drag before water even reaches the overhead swivel ball. Specify swept bends, wider manifolds, or dedicated risers whenever the mechanical shaft sits more than 8 to 10 meters away from the shower zone.
 
@@ -73,7 +73,7 @@ For hotels, multi-family developments, and coastal homes, 304 stainless steel pl
 
 ### Hard Water and Scale Control
 
-Where local water hardness rises past roughly 120 mg/L as calcium carbonate, specify flexible liquid silicone rubber (LSR) nozzles rather than rigid ABS tips. Pressing flexible silicone jets with a thumb fractures brittle limescale rings quickly without unthreading the shower arm. Inside the wall cavity, serviceable 150-to-300-micron stainless steel sediment mesh screens mounted ahead of thermostatic check valves capture construction grit, solder beads, and pipe rust before debris jams temperature-balancing cartridges.
+Where local water hardness rises past roughly 120 mg/L as calcium carbonate, specify flexible liquid silicone rubber (LSR) nozzles rather than rigid ABS tips. Pressing flexible silicone jets with a thumb fractures brittle [limescale](/news/descale-shower-glass-faucets-hard-water-regions/) rings quickly without unthreading the shower arm. Inside the wall cavity, serviceable 150-to-300-micron stainless steel sediment mesh screens mounted ahead of thermostatic check valves capture construction grit, solder beads, and pipe rust before debris jams temperature-balancing cartridges.
 
 ### Cold Drips After Shutoff
 

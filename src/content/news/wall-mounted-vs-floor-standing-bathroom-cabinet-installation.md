@@ -16,7 +16,7 @@ Choosing between these two styles affects far more than visual openness or mop c
 
 ## How Floor-Standing Bathroom Cabinet Installation Works
 
-A floor-standing vanity uses four legs, a perimeter toe-kick base, or solid side panels to transfer vertical load straight into the finished floor. Standard residential bathroom cabinets stand between 32 and 36 inches tall including the countertop, giving them a low center of gravity and natural stability before a single screw enters the wall.
+A floor-standing vanity uses four legs, a perimeter toe-kick base, or solid side panels to transfer vertical load straight into the finished floor. Standard residential bathroom cabinets stand between 32 and 36 inches tall including the [countertop](/news/sintered-stone-vs-quartz-vanity-tops-stain-heat-testing/), giving them a low center of gravity and natural stability before a single screw enters the wall.
 
 ### Minimal Wall Framing Prep
 
@@ -24,7 +24,7 @@ You do not need to open drywall or reinforce wall framing to support a freestand
 
 ### Direct Plumbing Alignment
 
-Most floor-standing vanities feature a wide open back or generous pre-cut rear panels. In a straightforward vanity swap, your existing hot and cold angle stops and 1.5-inch wall drain stub-out land right inside that open interior bay. You slide the cabinet against the wall, connect the braided supply lines to the faucet, and assemble a standard P-trap underneath the sink without cutting pipes or modifying the wall structure.
+Most floor-standing vanities feature a wide open back or generous pre-cut rear panels. In a straightforward vanity swap, your existing hot and cold angle stops and 1.5-inch wall [drain stub-out](/news/measure-rough-in-dimensions-bathtubs-vanities/) land right inside that open interior bay. You slide the cabinet against the wall, connect the braided supply lines to the faucet, and assemble a standard P-trap underneath the sink without cutting pipes or modifying the wall structure.
 
 ### Quick Floor Leveling
 
@@ -91,7 +91,7 @@ Forcing a freestanding cabinet flush against an out-of-plumb wall without shimmi
 
 ## How to Pick the Right Vanity for Your Remodel
 
-Deciding between a wall-mounted and floor-standing bathroom cabinet comes down to balancing your installation budget, existing plumbing layout, and daily maintenance habits.
+Deciding between a wall-mounted and [floor-standing bathroom cabinet](/product/freestanding-bathroom-cabinet-2201/) comes down to balancing your installation budget, existing plumbing layout, and daily maintenance habits.
 
 ### Choosing by DIY Skill
 

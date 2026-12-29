@@ -12,7 +12,7 @@ Selecting a freestanding bathtub requires balancing three distinct measurements:
 
 ## Standard Freestanding Bathtub Dimensions at a Glance
 
-Standard residential freestanding bathtubs measure 55 to 72 inches (1397 to 1829 mm) in length, 28 to 36 inches (711 to 914 mm) in width, and 20 to 25 inches (508 to 635 mm) in exterior height, with a 60-by-30-inch oval or rectangular model serving as the universal industry baseline.
+Standard residential [freestanding bathtubs](/product/bathtubs/) measure 55 to 72 inches (1397 to 1829 mm) in length, 28 to 36 inches (711 to 914 mm) in width, and 20 to 25 inches (508 to 635 mm) in exterior height, with a 60-by-30-inch oval or rectangular model serving as the universal industry baseline.
 
 | Size Category | Exterior Length | Exterior Width | Exterior Height | Water Depth to Overflow | Water Capacity | Empty Weight Range |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -66,7 +66,7 @@ Verify every doorway, hallway turn, staircase landing, and elevator cab along th
 
 ## Material Wall Thickness and Interior Volume Impact
 
-Exterior measurements alone misrepresent usable soaking space because rim and sidewall thickness ranges from 0.4 inches on enameled steel and cast iron to over 2.5 inches on double-walled acrylic air-gap shells.
+Exterior measurements alone misrepresent usable soaking space because rim and sidewall thickness ranges from 0.4 inches on enameled steel and [cast iron](/news/cast-iron-vs-acrylic-drop-in-bathtubs-comparison/) to over 2.5 inches on double-walled acrylic air-gap shells.
 
 | Bathtub Material | Typical Rim Thickness | Empty Weight (60" Tub) | Interior Width Loss | Thermal Retention | Floor Support Requirement |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -83,7 +83,7 @@ Stone resin and solid-surface composites deliver the strongest interior-to-exter
 
 Confirm that upper-floor joists can safely carry 40 to 50 pounds per square foot of localized live and dead load, and size your domestic hot water supply to deliver at least 75 percent of the tub's rated overflow volume in a single draw.
 
-Water weighs 8.34 pounds per gallon (1 kg per liter). Adding 65 gallons of water plus a 280-pound stone resin tub and a 180-pound bather concentrates slightly more than 1,000 pounds across a footprint of roughly 12 to 15 square feet.
+Water weighs 8.34 pounds per gallon (1 kg per liter). Adding 65 gallons of water plus a 280-pound [stone resin tub](/news/subfloor-reinforcement-heavy-stone-cast-iron-bathtubs/) and a 180-pound bather concentrates slightly more than 1,000 pounds across a footprint of roughly 12 to 15 square feet.
 
 ### Joist Support and Static Floor Load
 

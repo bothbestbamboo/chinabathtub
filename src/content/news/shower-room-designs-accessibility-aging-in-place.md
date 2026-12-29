@@ -12,11 +12,11 @@ An accessible shower room is more than a bathroom upgrade—it is a foundation f
 
 ## Why Accessible Shower Design Matters
 
-Accessible shower design directly reduces the risk of falls, the leading cause of injury among older adults, while preserving personal dignity and reducing caregiver burden. A well-planned shower room also increases home resale value and allows people to remain in their homes longer.
+Accessible shower design directly reduces the risk of falls, the leading cause of injury among older adults, while preserving personal dignity and reducing caregiver burden. A well-planned [shower room](/news/measure-bathroom-perfect-fit-shower-room/) also increases home resale value and allows people to remain in their homes longer.
 
 ### Fall Prevention and Independence
 
-Slips and falls in wet bathrooms account for a significant share of home injuries. A well-designed accessible shower room addresses this with non-slip floors, grab bars, and zero-threshold entries. These features allow users to maintain independence and avoid costly hospitalizations. According to injury data, bathrooms are among the most hazardous rooms in the home, but simple design changes can cut risk dramatically.
+Slips and falls in wet bathrooms account for a significant share of home injuries. A well-designed accessible shower room addresses this with non-slip floors, [grab bars](/news/walk-in-bathtubs-door-seals-drain-speed-safety/), and zero-threshold entries. These features allow users to maintain independence and avoid costly hospitalizations. According to injury data, bathrooms are among the most hazardous rooms in the home, but simple design changes can cut risk dramatically.
 
 ### Key Design Goals for Aging in Place
 

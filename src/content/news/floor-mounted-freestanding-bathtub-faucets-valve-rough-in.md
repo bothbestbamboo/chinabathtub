@@ -54,7 +54,7 @@ Standard 1/2-inch supply lines cap freestanding tub fillers at roughly 4.5 to 5.
 
 ### Thermostatic vs. Pressure-Balance
 
-Pressure-balance cartridges protect against sudden scalding when another fixture flushes nearby by shifting an internal spool to equalize hot and cold pressure, though many restrict peak flow to 5.0–6.0 GPM and require rotating a single handle through cold water before reaching hot. Thermostatic cartridges use a wax-element actuator to maintain exact preset water temperature within 2 degrees Fahrenheit regardless of incoming supply temperature shifts, while allowing a separate high-flow volume control or diverter valve to run wide open. Dual-handle ceramic disc rough-in designs offer maximum unrestricted orifice flow and straightforward mechanical maintenance, provided residential water heaters incorporate an ASSE 1017 master mixing valve if local code restricts maximum tub spout delivery temperature to 120 degrees Fahrenheit.
+Pressure-balance cartridges protect against sudden scalding when another fixture flushes nearby by shifting an internal spool to equalize hot and cold pressure, though many restrict peak flow to 5.0–6.0 GPM and require rotating a single handle through cold water before reaching hot. Thermostatic cartridges use a wax-element actuator to maintain exact preset water temperature within 2 degrees Fahrenheit regardless of incoming supply temperature shifts, while allowing a separate high-flow volume control or diverter valve to run wide open. Dual-handle ceramic disc rough-in designs offer maximum unrestricted orifice flow and straightforward mechanical maintenance, provided residential water heaters incorporate an ASSE 1017 master [mixing valve](/news/thermostatic-shower-mixer-valves-temperature-control-setup/) if local code restricts maximum tub spout delivery temperature to 120 degrees Fahrenheit.
 
 ### Pipe Sizing and Flow Dynamics
 
@@ -70,7 +70,7 @@ A 1/2-inch PEX-B crimp fitting narrows the internal bore to roughly 0.375 inches
 
 ## Spatial Ergonomics and Tub Rim Clearances
 
-Position the center of the floor-mounted rough-in valve 6 to 8 inches outward from the outer silhouette of the freestanding bathtub so the spout clears the rim by 3 to 5 inches without splashing the deck or trapping debris behind the column. Placing the riser too close causes the wide base escutcheon—typically 4.5 to 5.5 inches across—to collide with flared acrylic or stone resin tub bases; placing it too far prevents the spout stream from clearing the inner rim wall cleanly.
+Position the center of the floor-mounted rough-in valve 6 to 8 inches outward from the outer silhouette of the [freestanding bathtub](/product/bathtubs/) so the spout clears the rim by 3 to 5 inches without splashing the deck or trapping debris behind the column. Placing the riser too close causes the wide base escutcheon—typically 4.5 to 5.5 inches across—to collide with flared acrylic or stone resin tub bases; placing it too far prevents the spout stream from clearing the inner rim wall cleanly.
 
 ### Spout Reach and Basin Clearance
 
@@ -90,7 +90,7 @@ Every quality floor rough-in ships with a heavy-duty pressure cap or internal by
 
 ### Leveling Trim and Anchoring Risers
 
-Once tile and grout cure completely, trim the plastic mud guard flush with the finished floor surface using an oscillating multi-tool, taking care not to nick the waterproof membrane along the collar edge. Inspect the brass coupling face for mortar residue, install the O-ring seals lubricated solely with food-grade silicone grease, and thread the vertical riser bolts evenly in a star pattern. Use a magnetic torpedo level on two perpendicular faces of the vertical standpipe while snugging the leveling set screws beneath the escutcheon so the finished column stands dead plumb before sliding the decorative floor cover plate down.
+Once tile and grout cure completely, trim the plastic mud guard flush with the finished floor surface using an oscillating multi-tool, taking care not to nick the [waterproof membrane](/news/bathroom-waterproofing-membrane-wet-room-shower-spec-guide/) along the collar edge. Inspect the brass coupling face for mortar residue, install the O-ring seals lubricated solely with food-grade silicone grease, and thread the vertical riser bolts evenly in a star pattern. Use a magnetic torpedo level on two perpendicular faces of the vertical standpipe while snugging the leveling set screws beneath the escutcheon so the finished column stands dead plumb before sliding the decorative floor cover plate down.
 
 | Installation Phase | Critical Parameter | Target Engineering Spec | Failure Risk if Ignored |
 | :--- | :--- | :--- | :--- | 

@@ -24,7 +24,7 @@ Under the International Residential Code, the minimum distance between the cente
 
 ### Front Clearance and Depth
 
-Standard vanity cabinet boxes measure 21 inches deep, reaching 22 to 23 inches once the countertop overhang is accounted for. Modern comfort-height cabinets sit at 34.5 inches tall and finish around 36 inches with a stone or solid-surface top, matching kitchen counter height so standing adults avoid hunching over the basin.
+Standard vanity cabinet boxes measure 21 inches deep, reaching 22 to 23 inches once the [countertop](/news/sintered-stone-vs-quartz-vanity-tops-stain-heat-testing/) overhang is accounted for. Modern comfort-height cabinets sit at 34.5 inches tall and finish around 36 inches with a stone or solid-surface top, matching kitchen counter height so standing adults avoid hunching over the basin.
 
 In front of the vanity, residential code calls for at least 21 inches of clear floor space measured from the front edge of the countertop to the opposite wall, tub, or fixture. NKBA guidelines recommend 30 inches of clear standing space instead. Always check that measurement against door swings and fully extended drawers, because a 21-inch walkway disappears quickly once someone pulls open a deep bottom drawer to grab a hair dryer.
 
@@ -56,7 +56,7 @@ Hospitality specification operates on completely different math than residential
 
 ### Select-Service vs. Luxury Tiers
 
-Walk into most modern select-service, lifestyle, and upper-midscale hotels—whether king rooms or double-queen layouts—and you will see a wide single-sink vanity rather than twin basins. A 42-inch to 54-inch floating vanity with an integrated solid-surface or quartz top and a single offset sink solves the number-one complaint travelers actually mention in guest reviews: nowhere to set down dopp kits, cosmetics bags, glasses, and hot curling irons. Even when two guests share a standard room, they rarely brush their teeth at the exact same minute, yet both need flat, dry landing space the moment they unpack.
+Walk into most modern select-service, lifestyle, and upper-midscale hotels—whether king rooms or double-queen layouts—and you will see a wide single-sink vanity rather than twin basins. A 42-inch to 54-inch [floating vanity](/news/wall-hung-vs-freestanding-bathroom-cabinets-load-plumbing/) with an integrated solid-surface or quartz top and a single offset sink solves the number-one complaint travelers actually mention in guest reviews: nowhere to set down dopp kits, cosmetics bags, glasses, and hot curling irons. Even when two guests share a standard room, they rarely brush their teeth at the exact same minute, yet both need flat, dry landing space the moment they unpack.
 
 Double-sink vanities earn their footprint in upscale resorts, four- and five-star king suites, extended-stay apartments, and multi-bedroom villas. In those categories, average length of stay runs longer, room rates carry higher expectations, and floor plans offer the 72-inch to 84-inch vanity wall required to pair two basins with generous counter margins.
 
@@ -95,7 +95,7 @@ Before placing any order, pull a tape measure across the finished room and check
 
 ### Is 60 Inches Wide Enough?
 
-A 60-inch double-sink vanity works reliably when both users keep daily countertop clutter minimal, since each person receives roughly 30 inches of horizontal space. If your wall permits a 72-inch cabinet without crowding the toilet or blocking the doorway, stepping up 12 inches adds noticeable elbow room and a dedicated middle stack of drawers.
+A 60-inch [double-sink vanity](/product/bathroom-cabinet-2701-double-sink-vanity/) works reliably when both users keep daily countertop clutter minimal, since each person receives roughly 30 inches of horizontal space. If your wall permits a 72-inch cabinet without crowding the toilet or blocking the doorway, stepping up 12 inches adds noticeable elbow room and a dedicated middle stack of drawers.
 
 ### Do Double Sinks Add Value?
 

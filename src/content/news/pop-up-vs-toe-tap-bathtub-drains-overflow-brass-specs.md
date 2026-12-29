@@ -43,7 +43,7 @@ Where water hardness exceeds **180 mg/L CaCO3**, specify **AISI 316 stainless st
 
 ## Overflow Sizing, Flow Rates, and Seal Depth
 
-An undersized overflow turns an unattended faucet into an indoor flood. The **effective overflow discharge rate must exceed peak tub filler output** at local supply pressure.
+An undersized overflow turns an unattended faucet into an indoor flood. The **effective overflow discharge rate must exceed peak [tub filler](/news/floor-mounted-freestanding-bathtub-faucets-valve-rough-in/) output** at local supply pressure.
 
 ### Waste vs. Overflow Flow Balance
 
@@ -57,7 +57,7 @@ Standard wall-mounted tub spouts deliver **20 to 28 L/min (0.33 to 0.47 L/s)** a
 
 ### Slotted vs. Round Overflow Geometry
 
-Freestanding acrylic and stone resin tubs commonly use milled **slotted overflows** (**10 to 12 mm × 60 to 80 mm**, or **600 to 960 mm²** gross cutout). A round **Ø52 mm** overflow opening provides roughly **2,120 mm²** gross area, yielding **800 to 1,100 mm²** net free area after louvers. Beyond flow rate, check vertical lip height: standard slots sit **50 to 70 mm** below the rim, whereas high-waterline slim slots sit **35 to 45 mm** below the rim for deeper soaking.
+Freestanding acrylic and stone resin tubs commonly use milled **slotted overflows** (**10 to 12 mm × 60 to 80 mm**, or **600 to 960 mm²** gross cutout). A round **Ø52 mm** overflow opening provides roughly **2,120 mm²** gross area, yielding **800 to 1,100 mm²** net free area after louvers. Beyond [flow rate](/news/rainfall-shower-heads-water-pressure-flow-rate-selection/), check vertical lip height: standard slots sit **50 to 70 mm** below the rim, whereas high-waterline slim slots sit **35 to 45 mm** below the rim for deeper soaking.
 
 ### Water Seal Depth and Trap Clearances
 

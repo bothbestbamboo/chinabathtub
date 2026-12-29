@@ -16,7 +16,7 @@ The defining mechanical difference between frameless and semi-frameless shower e
 
 ### Frameless Load-Bearing Architecture
 
-Frameless enclosures eliminate perimeter metal framing around the active door leaf and minimize metal contact on fixed panels. Heavy-duty wall-to-glass hinges, U-clamps, or headerless pivot blocks anchor directly through precision-drilled holes or notches in the tempered glass into solid wood blocking or masonry behind the tile. Because no continuous frame surrounds the door, every millimeter of glass edge remains exposed and polished. This places strict demands on both glass rigidity and fastener shear strength, as two or three hinges must carry a glass door weighing 35 to 55 kilograms without sagging over years of swing cycles.
+Frameless enclosures eliminate perimeter metal framing around the active door leaf and minimize metal contact on fixed panels. Heavy-duty wall-to-glass hinges, U-clamps, or headerless pivot blocks anchor directly through precision-drilled holes or notches in the [tempered glass](/news/6mm-vs-8mm-vs-10mm-tempered-glass-shower-rooms/) into solid wood blocking or masonry behind the tile. Because no continuous frame surrounds the door, every millimeter of glass edge remains exposed and polished. This places strict demands on both glass rigidity and fastener shear strength, as two or three hinges must carry a glass door weighing 35 to 55 kilograms without sagging over years of swing cycles.
 
 ### Semi-Frameless Perimeter Support
 
@@ -26,7 +26,7 @@ Semi-frameless enclosures leave the swinging door edges free of heavy metal stil
 
 ## Tempered Glass Specifications and Thickness
 
-Safety glass in both enclosure categories must comply with strict impact and fragmentation standards such as ASTM C1048 and EN 12150, ensuring that any breakage produces small, dull pebble-like fragments rather than sharp shards. However, the required nominal thickness and optical clarity options differ markedly between frameless and semi-frameless builds.
+Safety glass in both enclosure categories must comply with strict impact and fragmentation standards such as ASTM C1048 and [EN 12150](/news/tempered-glass-shower-enclosure-safety-importers/), ensuring that any breakage produces small, dull pebble-like fragments rather than sharp shards. However, the required nominal thickness and optical clarity options differ markedly between frameless and semi-frameless builds.
 
 | Specification Parameter | Frameless Enclosure | Semi-Frameless Enclosure |
 | :--- | :--- | :--- |

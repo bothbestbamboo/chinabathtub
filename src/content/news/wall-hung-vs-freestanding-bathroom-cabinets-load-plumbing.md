@@ -25,7 +25,7 @@ A freestanding cabinet acts in vertical compression through four legs or a plint
 
 ### Dead Load vs. Dynamic Live Forces
 
-Dry carcass weights underestimate operating loads by nearly half. A **1000 mm** moisture-resistant plywood or PVC double-drawer vanity weighs **28 to 40 kg**. Add a **20 mm** sintered stone or quartz top with basin (**25 to 38 kg**), filled water (**8 to 12 kg**), and stored toiletries (**15 to 20 kg**): total dead load hits **76 to 110 kg** before a user leans on the edge. Hotel housekeeping staff routinely brace on front rims, and children pull downward on open drawers carrying **30 to 40 kg** on full-extension slides. Design every floating vanity for a **100 kg** static front-lip live load.
+Dry carcass weights underestimate operating loads by nearly half. A **1000 mm** [moisture-resistant](/news/durable-bathroom-cabinet-materials-humid-climates/) plywood or PVC double-drawer vanity weighs **28 to 40 kg**. Add a **20 mm** sintered stone or quartz top with basin (**25 to 38 kg**), filled water (**8 to 12 kg**), and stored toiletries (**15 to 20 kg**): total dead load hits **76 to 110 kg** before a user leans on the edge. Hotel housekeeping staff routinely brace on front rims, and children pull downward on open drawers carrying **30 to 40 kg** on full-extension slides. Design every floating vanity for a **100 kg** static front-lip live load.
 
 ### Cantilever Lever-Arm Pull-Out Math
 
@@ -60,7 +60,7 @@ Never hang a vanity on gypsum drywall butterfly toggles. In timber framing, add 
 
 ## Plumbing Rough-In Elevations and Drainage
 
-Freestanding cabinets conceal uneven risers behind a full-height back cavity. Wall-hung units expose everything below **250 to 350 mm** off finished floor level (FFL), making drain elevation and valve symmetry architectural finishes.
+Freestanding cabinets conceal uneven risers behind a full-height back cavity. Wall-hung units expose everything below **250 to 350 mm** off [finished floor level](/news/measure-rough-in-dimensions-bathtubs-vanities/) (FFL), making drain elevation and valve symmetry architectural finishes.
 
 | Plumbing Parameter | Wall-Hung Standard | Freestanding Standard | Verification Note |
 | :--- | :--- | :--- | :--- |

@@ -20,7 +20,7 @@ The concept of integrating a bathtub into the surrounding architecture traces ba
 
 ![A matte white solid surface integrated bathtub where the basin, deck, and wall cladding are fabricated from the same continuous material with zero visible caulk joints](@assets/images/blog/monolithic-solid-surface-enclosure.jpg "Monolithic solid surface integrated bathtub enclosure")
 
-Solid surface materials, particularly composite blends of refined natural minerals and high-performance acrylic resins, allow fabricators to create continuous transitions between the bathtub basin, deck, and wall cladding. Rather than treating the tub as a separate fixture placed against a finished wall, monolithic installations make the tub an extension of the room's primary structural skin. 
+[Solid surface](/news/acrylic-vs-solid-surface-freestanding-bathtubs/) materials, particularly composite blends of refined natural minerals and high-performance acrylic resins, allow fabricators to create continuous transitions between the bathtub basin, deck, and wall cladding. Rather than treating the tub as a separate fixture placed against a finished wall, monolithic installations make the tub an extension of the room's primary structural skin. 
 
 This approach offers two major benefits:
 1. Complete elimination of perimeter caulk joints along visible top planes.
@@ -42,7 +42,7 @@ For ground-floor master suites, luxury apartments with deep floor plates, or cus
 
 ![Comparison of three core integrated bathtub materials: matte white solid surface composite, reinforced cast acrylic, and engineered quartz slab](@assets/images/blog/integrated-tub-material-comparison.jpg "Integrated bathtub material comparison: solid surface, acrylic, and quartz")
 
-Material selection defines both the tactile experience and structural longevity of an integrated bathtub. Because integrated units are built into the surrounding architecture, retrofitting or replacing a failed unit requires significant labor. Choosing robust, proven materials from the outset remains paramount.
+Material selection defines both the tactile experience and structural longevity of an [integrated bathtub](/product/integrated-acrylic-bathtub-822/). Because integrated units are built into the surrounding architecture, retrofitting or replacing a failed unit requires significant labor. Choosing robust, proven materials from the outset remains paramount.
 
 ### Matte Solid Surface Composites
 Matte solid surface composites lead the industry for premium integrated bathtub applications. These materials offer a warm, silky feel underhand while providing non-porous resistance against stains, UV discoloration, and chemical etching. Minor scratches or surface scuffs on solid surface materials can be sanded and buffed out directly on site, making them ideal for long-term installations where replacement is non-trivial.
@@ -67,7 +67,7 @@ Corner spaces often present design challenges due to awkward dead zones behind f
 
 ![An open-concept wet room with an integrated bathtub positioned inside a glass shower enclosure sharing a single waterproofed drainage zone](@assets/images/blog/wet-room-shower-tub-combination.jpg "Wet room integrated shower-tub combination")
 
-The open-concept wet room layout continues to grow in popularity for 2026 master bath floor plans. In these configurations, the integrated bathtub resides inside the glass shower enclosure. This layout concentrates water drainage within a single waterproofed zone, simplifies cleaning, and allows users to transition effortlessly between soaking and showering without walking across dry floor space.
+The open-concept wet room layout continues to grow in popularity for 2026 master bath floor plans. In these configurations, the integrated bathtub resides inside the glass [shower enclosure](/news/frameless-vs-semi-frameless-shower-enclosures-glass-hardware/). This layout concentrates water drainage within a single waterproofed zone, simplifies cleaning, and allows users to transition effortlessly between soaking and showering without walking across dry floor space.
 
 ## Essential Ergonomic and Functional Features
 

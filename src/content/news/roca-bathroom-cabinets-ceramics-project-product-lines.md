@@ -66,17 +66,17 @@ Standard vitreous china remains the workhorse material for toilets, bidets, and 
 
 ### Supraglaze and Rimless Vortex Hygiene
 
-Combining Supraglaze surface coatings with Rimless Vortex flushing directly reduces labor minutes per bathroom turn in commercial hotel operations. Standard ceramic glazes contain microscopic peaks and valleys that trap limescale, soap lipids, and uric salts over time. Supraglaze adds an ultra-low-roughness hydrophilic layer over the primary glaze; instead of beading up and leaving mineral rings behind, water spreads flat across the surface and carries particulate matter cleanly into the trap.
+Combining Supraglaze surface coatings with Rimless Vortex flushing directly reduces labor minutes per bathroom turn in commercial hotel operations. Standard ceramic glazes contain microscopic peaks and valleys that trap [limescale](/news/descale-shower-glass-faucets-hard-water-regions/), soap lipids, and uric salts over time. Supraglaze adds an ultra-low-roughness hydrophilic layer over the primary glaze; instead of beading up and leaving mineral rings behind, water spreads flat across the surface and carries particulate matter cleanly into the trap.
 
 On toilets, Roca's Rimless and Rimless Vortex designs remove the hollow perimeter overhang where bacteria and hard-water stains accumulate out of sight. Water enters through a calibrated rear distributor and sweeps the entire inner bowl in a 360-degree path without splashback. Paired with dual-flush cisterns calibrated to 4.5 liters full flush and 3 liters half flush—and registered under the European Unified Water Label—these bowls help commercial developments hit green building water credits without sacrificing solids clearance.
 
 ## Bathroom Cabinet Construction and Hardware
 
-Roca bathroom cabinets use moisture-resistant engineered panels, sealed edge treatments, and pre-calibrated plumbing geometry to prevent delamination in poorly ventilated wet environments. In project procurement, vanity failures almost always trace back to swollen particleboard edges around basin joints or sagging drawer tracks—two failure modes Roca addresses through standardized Unik assemblies.
+Roca [bathroom cabinets](/product/cabinets/) use moisture-resistant engineered panels, sealed edge treatments, and pre-calibrated plumbing geometry to prevent delamination in poorly ventilated wet environments. In project procurement, vanity failures almost always trace back to swollen particleboard edges around basin joints or sagging drawer tracks—two failure modes Roca addresses through standardized Unik assemblies.
 
 ### Moisture-Resistant Boards and Finishes
 
-Roca constructs its base units and auxiliary columns from high-density moisture-resistant MDF and engineered chipboard certified to TSCA Title VI and CARB2 emission limits for North American compliance and E1 standards in European markets. Rather than leaving raw substrate exposed near wet basin perimeters, factory finishing wraps panels in multi-coat polyurethane matte or gloss lacquers, or high-pressure textured melamine foils with tightly sealed edge banding.
+Roca constructs its base units and auxiliary columns from high-density [moisture-resistant](/news/durable-bathroom-cabinet-materials-humid-climates/) MDF and engineered chipboard certified to TSCA Title VI and CARB2 emission limits for North American compliance and E1 standards in European markets. Rather than leaving raw substrate exposed near wet basin perimeters, factory finishing wraps panels in multi-coat polyurethane matte or gloss lacquers, or high-pressure textured melamine foils with tightly sealed edge banding.
 
 Finish selection should align with the building's user profile. Textured wood-grain melamines in Light Oak, Nordic Ash, or Dark Elm hide fingerprints and minor scuffing from luggage or cleaning carts better than high-gloss white lacquer in high-turnover hotels. Conversely, sealed matte lacquers in White, Sand Grey, or Highland Green deliver clean monolithic planes suited to private residential units where individual owners maintain the space.
 

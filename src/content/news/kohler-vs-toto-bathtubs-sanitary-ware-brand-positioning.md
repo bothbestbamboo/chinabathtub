@@ -12,7 +12,7 @@ Kohler and Toto do not compete for the same default specification. Kohler's bran
 
 ## Brand Positioning at a Glance
 
-Conclusion first: choose Kohler when the bathtub is a visible design object and the suite needs color, cast iron, or hospitality-grade presence. Choose Toto when hygiene, smart bidet integration, water performance, and commercial reliability drive the brief. Both are premium brands; their difference is strategic emphasis, not a simple quality ranking.
+Conclusion first: choose Kohler when the bathtub is a visible design object and the suite needs color, [cast iron](/news/cast-iron-vs-acrylic-drop-in-bathtubs-comparison/), or hospitality-grade presence. Choose Toto when hygiene, smart bidet integration, water performance, and commercial reliability drive the brief. Both are premium brands; their difference is strategic emphasis, not a simple quality ranking.
 
 ### The short answer
 
@@ -89,7 +89,7 @@ Kohler's price architecture supports showroom display, color choice, and hospita
 | Hospitality and commercial | Design-led guest bathrooms | High-use toilets and Washlet service | Parts and service response time |
 | Renovation | Broad replacement sizes | Market-dependent tub sizes | Rough-in dimensions and floor loading |
 
-Three checks prevent expensive mistakes. First, verify rough-in dimensions and floor loading for cast iron. Second, confirm whether smart bidet seats need power, water, and service access at the toilet. Third, ask for local parts availability and response times in writing. These checks matter more than the brand logo on the packaging.
+Three checks prevent expensive mistakes. First, verify [rough-in dimensions](/news/measure-rough-in-dimensions-bathtubs-vanities/) and floor loading for cast iron. Second, confirm whether smart bidet seats need power, water, and service access at the toilet. Third, ask for local parts availability and response times in writing. These checks matter more than the brand logo on the packaging.
 
 ## Design Language and Bathroom Fit
 

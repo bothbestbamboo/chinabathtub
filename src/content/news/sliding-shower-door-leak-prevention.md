@@ -36,7 +36,7 @@ If your walls are unfinished backer board or greenboard, install the shower door
 
 Not all sliding shower doors offer the same level of water containment. When shopping, look for models that include a continuous bottom sweep rather than a short brush-style fin. A sweep that extends the full width of the moving panel and flexes against the threshold creates a far better seal than a rigid strip with gaps at the ends.
 
-Magnetic or vinyl vertical seals between the fixed and sliding panels are another feature worth prioritizing. These seals snap together when the door closes, eliminating the narrow gap that otherwise acts as a direct path for spray. Frameless designs with heavy tempered glass tend to seal more consistently than lightweight framed options, since the mass of the glass helps the sweep maintain contact with the threshold even as the panel moves.
+Magnetic or vinyl vertical seals between the fixed and sliding panels are another feature worth prioritizing. These seals snap together when the door closes, eliminating the narrow gap that otherwise acts as a direct path for spray. Frameless designs with heavy [tempered glass](/news/6mm-vs-8mm-vs-10mm-tempered-glass-shower-rooms/) tend to seal more consistently than lightweight framed options, since the mass of the glass helps the sweep maintain contact with the threshold even as the panel moves.
 
 Pay attention to the track profile as well. A low-profile threshold looks sleek but offers less room for error. If your shower floor is not perfectly level, a slightly raised track with a built-in drainage channel gives water a place to run back into the shower rather than spilling outward.
 

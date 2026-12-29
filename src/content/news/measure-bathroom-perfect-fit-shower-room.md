@@ -10,7 +10,7 @@ isFeatured: false
 
 Ordering a shower enclosure based on rough drywall measurements is the primary cause of job-site glass rejections, leaking bottom seals, and binding door hinges. Even a 12mm layer of cement backer board, waterproofing membrane, thin-set adhesive, and porcelain tile reduces an alcove opening by nearly 25mm on each side. Accurate shower sizing requires finished-surface measurements, strict wall plumb verification, and clear mapping of adjacent bathroom fixtures before fabrication begins.
 
-At XC Bath, our engineering specifications account for real-world construction tolerances across framed, semi-frameless, and heavy frameless tempered glass systems. Following a disciplined measurement workflow protects your waterproofing envelope and ensures every hinge, wall channel, and magnetic gasket aligns on the first installation attempt.
+At XC Bath, our engineering specifications account for real-world construction tolerances across framed, semi-frameless, and heavy frameless [tempered glass](/news/6mm-vs-8mm-vs-10mm-tempered-glass-shower-rooms/) systems. Following a disciplined measurement workflow protects your waterproofing envelope and ensures every hinge, wall channel, and magnetic gasket aligns on the first installation attempt.
 
 ## Essential Tools and Post-Tile Timing Rules
 
@@ -22,7 +22,7 @@ Standard pocket tape measures sag over spans wider than 1000mm and introduce rea
 
 ### Why Pre-Tile Measurements Fail
 
-Tempered safety glass meeting EN 12150 or ANSI Z97.1 standards cannot be cut, notched, or ground down once heat-treated. If a tiler builds out an uneven stud wall with extra mortar—a common practice when setting large-format 600mm x 1200mm porcelain slabs—the finished alcove width shrinks unpredictably. Measuring over finished tile captures the exact rigid boundary that aluminum wall channels or stainless clamps will contact.
+Tempered safety glass meeting EN 12150 or [ANSI Z97.1](/news/tempered-glass-shower-enclosure-safety-importers/) standards cannot be cut, notched, or ground down once heat-treated. If a tiler builds out an uneven stud wall with extra mortar—a common practice when setting large-format 600mm x 1200mm porcelain slabs—the finished alcove width shrinks unpredictably. Measuring over finished tile captures the exact rigid boundary that aluminum wall channels or stainless clamps will contact.
 
 ![Laser distance meter and spirit level checking wall plumb inside a tiled shower alcove](@assets/images/blog/laser-measuring-shower-alcove-plumb-check.jpg)
 

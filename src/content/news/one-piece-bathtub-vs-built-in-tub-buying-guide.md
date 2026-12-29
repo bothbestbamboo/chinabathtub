@@ -24,15 +24,15 @@ The defining physical characteristic of a one-piece bathtub is its complete lack
 ### Common Material Formulations
 One-piece tubs rely heavily on composite materials capable of being molded into continuous forms without cracking under high stress:
 * Acrylic: Vacuum-formed acrylic sheets reinforced with structural fiberglass offer high thermal retention, a warm surface texture, and excellent resistance to yellowing.
-* Solid Surface Composites: Premium one-piece tubs utilize a blend of natural mineral powders and acrylic or polyester resins. This creates a dense, stone-like feel with a uniform matte or satin finish throughout the entire material thickness.
-* Cast Iron and Enameling: Traditional one-piece cast iron units feature a heavy iron core coated in molten porcelain enamel, offering extreme durability and scratch resistance, albeit at a significantly higher total weight.
+* [Solid Surface](/news/acrylic-vs-solid-surface-freestanding-bathtubs/) Composites: Premium one-piece tubs utilize a blend of natural mineral powders and acrylic or polyester resins. This creates a dense, stone-like feel with a uniform matte or satin finish throughout the entire material thickness.
+* [Cast Iron](/news/cast-iron-vs-acrylic-drop-in-bathtubs-comparison/) and Enameling: Traditional one-piece cast iron units feature a heavy iron core coated in molten porcelain enamel, offering extreme durability and scratch resistance, albeit at a significantly higher total weight.
 
 ### Core Benefits of One-Piece Tubs
 The primary appeal of a one-piece bathtub centers around maintenance simplicity and structural consistency. Cleaning requires minimal effort because there are no grout lines or silicone seams where soap scum and mildew accumulate. Additionally, the lack of separate wall panels or multi-piece apron attachments means the tub maintains a sleek, uniform visual presence that fits effortlessly into minimal, modern interiors.
 
 ## Exploring Built-In Bathtub Designs and Configurations
 
-A built-in bathtub, often referred to as a drop-in or alcove tub, consists of a standalone basin installed into a pre-framed enclosure, deck, or structural surround. The surrounding platform is finished separately using materials like ceramic tile, natural stone, porcelain slabs, or waterproof wood paneling.
+A built-in bathtub, often referred to as a drop-in or [alcove tub](/product/one-piece-alcove-bathtub-867/), consists of a standalone basin installed into a pre-framed enclosure, deck, or structural surround. The surrounding platform is finished separately using materials like ceramic tile, natural stone, porcelain slabs, or waterproof wood paneling.
 
 ![Built-In Bathtub Designs and Configurations](@assets/images/blog/built-in-tub-alcove-drop-in-undermount.jpg)
 

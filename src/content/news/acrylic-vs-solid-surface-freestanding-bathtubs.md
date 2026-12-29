@@ -32,7 +32,7 @@ Understanding how each tub is fabricated prevents costly mistakes when comparing
 
 ### Cast Acrylic Sheet Construction
 
-A quality acrylic freestanding bathtub starts as a continuous sheet of sanitary-grade cast polymethyl methacrylate (PMMA), typically 3.5 mm to 5 mm thick before thermoforming. Heating and vacuum-forming the sheet over a mold shapes the bathing well, which thins slightly at deep draw corners. Because raw acrylic lacks standalone structural stiffness when filled with 250 liters of water, manufacturers spray multiple layers of chopped fiberglass mixed with unsaturated polyester resin onto the underside, embedding a galvanized steel frame and waterproof plywood or resin board into the base for leveling feet. Double-walled freestanding acrylic tubs bond an inner bathing shell to an outer decorative apron, creating a hollow insulated cavity. Lower-tier budget tubs sometimes substitute extruded ABS co-extruded with a thin acrylic cap; these feel noticeably more flexible underfoot and are prone to hairline stress cracking if poorly supported.
+A quality [acrylic freestanding bathtub](/product/acrylic-freestanding-bathtub-6019/) starts as a continuous sheet of sanitary-grade cast polymethyl methacrylate (PMMA), typically 3.5 mm to 5 mm thick before thermoforming. Heating and vacuum-forming the sheet over a mold shapes the bathing well, which thins slightly at deep draw corners. Because raw acrylic lacks standalone structural stiffness when filled with 250 liters of water, manufacturers spray multiple layers of chopped fiberglass mixed with unsaturated polyester resin onto the underside, embedding a galvanized steel frame and waterproof plywood or resin board into the base for leveling feet. Double-walled freestanding acrylic tubs bond an inner bathing shell to an outer decorative apron, creating a hollow insulated cavity. Lower-tier budget tubs sometimes substitute extruded ABS co-extruded with a thin acrylic cap; these feel noticeably more flexible underfoot and are prone to hairline stress cracking if poorly supported.
 
 ### Solid Surface Resin Matrix
 
@@ -42,7 +42,7 @@ Solid surface freestanding bathtubs contain no fiberglass backing and no layered
 
 ## Heat Retention and Bathing Ergonomics
 
-Both cast acrylic and solid surface outperform enameled steel and cast iron in thermal comfort, though they keep bathwater warm through two distinct physical mechanisms. For bathers who take 45-minute soaks, the distinction affects both initial skin contact and water temperature stability.
+Both cast acrylic and solid surface outperform enameled steel and [cast iron](/news/cast-iron-vs-acrylic-drop-in-bathtubs-comparison/) in thermal comfort, though they keep bathwater warm through two distinct physical mechanisms. For bathers who take 45-minute soaks, the distinction affects both initial skin contact and water temperature stability.
 
 ### Thermal Conductivity vs Thermal Mass
 
@@ -76,7 +76,7 @@ Freestanding tubs require precise floor drain alignment prior to setting the bas
 
 ## Durability, Surface Repair, and Long-Term Maintenance
 
-Longevity in a bathroom depends less on impact strength and more on how a surface responds to micro-abrasions, hard water minerals, hair dyes, and daily cleaning agents over a decade of use.
+Longevity in a bathroom depends less on impact strength and more on how a surface responds to micro-abrasions, [hard water](/news/descale-shower-glass-faucets-hard-water-regions/) minerals, hair dyes, and daily cleaning agents over a decade of use.
 
 ### Scratch Resistance and Buffing
 

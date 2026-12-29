@@ -19,7 +19,7 @@ Width is the horizontal measurement across the front of the vanity, from one sid
 
 A wider vanity gives you more counter space for daily items, more cabinet depth options, and room for double sinks. A narrower vanity opens floor space and makes tight bathrooms easier to move through. The right width balances those needs against the size of the room and the way people use it.
 
-Unlike height or depth, width is often constrained by walls, doors, toilets, and adjacent fixtures. You can sometimes adjust height with legs or a thicker countertop. You can choose a shallower depth to save space. Width, however, is usually fixed once the cabinet is built. That is why measuring carefully and understanding standard sizes saves time and money.
+Unlike height or depth, width is often constrained by walls, doors, toilets, and adjacent fixtures. You can sometimes adjust height with legs or a thicker [countertop](/news/sintered-stone-vs-quartz-vanity-tops-stain-heat-testing/). You can choose a shallower depth to save space. Width, however, is usually fixed once the cabinet is built. That is why measuring carefully and understanding standard sizes saves time and money.
 
 ![Bathroom vanity width measurement diagram](@assets/images/blog/bathroom-vanity-width-measurement.jpg)
 
@@ -33,7 +33,7 @@ Manufacturers organize vanities into clear width categories. Knowing these categ
 
 **42 to 48 inches:** These wider single-sink vanities suit larger guest bathrooms or compact master bathrooms. They provide extra counter space and storage while keeping plumbing simple with one sink.
 
-**60 to 72 inches:** This range is designed for double sinks. A 60-inch double vanity is the standard choice for shared bathrooms, while 72-inch models offer luxury spacing and abundant storage.
+**60 to 72 inches:** This range is designed for double sinks. A 60-inch [double vanity](/product/bathroom-cabinet-2701-double-sink-vanity/) is the standard choice for shared bathrooms, while 72-inch models offer luxury spacing and abundant storage.
 
 Custom widths are available, but they cost more and take longer to deliver. If you can find a stock size that fits your layout, you will usually save money and avoid installation complications.
 
@@ -43,7 +43,7 @@ In a small bathroom or powder room, every inch counts. These spaces are often le
 
 A vanity between 18 and 24 inches wide is usually the right choice. It leaves enough room for the door to open fully and for someone to stand at the toilet without bumping into the cabinet. Wall-mounted vanities work particularly well in these spaces because the visible floor beneath them makes the room feel larger.
 
-Storage will be limited, so plan accordingly. A narrow vanity with one drawer and a small open shelf often works better than a deep cabinet that is hard to reach into. Consider adding a mirrored medicine cabinet above the sink to compensate for lost storage.
+Storage will be limited, so plan accordingly. A narrow vanity with one drawer and a small open shelf often works better than a deep cabinet that is hard to reach into. Consider adding a mirrored [medicine cabinet](/news/recessed-vs-surface-mount-medicine-cabinets-wall-depth-guide/) above the sink to compensate for lost storage.
 
 ![Compact vanity in a small powder room](@assets/images/blog/bathroom-vanity-small-space.jpg)
 

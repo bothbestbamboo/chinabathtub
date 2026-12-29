@@ -22,7 +22,7 @@ The exterior environment puts severe stress on bathtub surfaces. Temperature flu
 
 ![Close-up of a matte white solid surface composite outdoor soaking tub showing its seamless non-porous surface texture](@assets/images/blog/solid-surface-composite-tub-closeup.jpg "Solid surface composite outdoor tub close-up")
 
-Matte solid surface composites—made from natural mineral powders bound with high-grade acrylic resins—are exceptional for outdoor soaking tubs. The material is non-porous throughout its entire thickness, meaning water, frost, and ambient moisture cannot penetrate the surface to cause internal cracking during freeze-thaw cycles. Solid surface tubs resist UV fading, remain smooth against bare skin, and can be easily sanded and buffed to remove minor surface scuffs or environmental residue.
+Matte [solid surface](/news/acrylic-vs-solid-surface-freestanding-bathtubs/) composites—made from natural mineral powders bound with high-grade acrylic resins—are exceptional for outdoor soaking tubs. The material is non-porous throughout its entire thickness, meaning water, frost, and ambient moisture cannot penetrate the surface to cause internal cracking during freeze-thaw cycles. Solid surface tubs resist UV fading, remain smooth against bare skin, and can be easily sanded and buffed to remove minor surface scuffs or environmental residue.
 
 ## Stainless Steel and Copper
 
@@ -38,7 +38,7 @@ Traditional cedar, teak, and hinoki wood tubs deliver a classic rustic soaking e
 
 ## Cast Iron and Enameling
 
-Porcelain-enameled cast iron tubs are extremely heavy and offer unmatched heat retention. While the interior glass enamel holds up well against water, any chip on the outer rim exposes raw iron to moisture, leading to rapid rust formation. For outdoor installations, cast iron tubs should be installed within a sheltered patio structure or finished with a protective exterior coating.
+Porcelain-enameled [cast iron](/news/cast-iron-vs-acrylic-drop-in-bathtubs-comparison/) tubs are extremely heavy and offer unmatched heat retention. While the interior glass enamel holds up well against water, any chip on the outer rim exposes raw iron to moisture, leading to rapid rust formation. For outdoor installations, cast iron tubs should be installed within a sheltered patio structure or finished with a protective exterior coating.
 
 ## Engineering Outdoor Plumbing and Water Supply Lines
 
@@ -85,7 +85,7 @@ For homeowners who prefer keeping their outdoor soaking tub filled and heated co
 
 ## Structural Foundation and Site Preparation
 
-Water is heavy—weighing approximately 8.34 pounds per gallon. A 100-gallon solid surface soaking tub filled with water and an adult bather can easily exceed 1,200 pounds total weight concentrated within a small four-by-six-foot footprint.
+Water is heavy—weighing approximately 8.34 pounds per gallon. A 100-gallon [solid surface soaking tub](/product/freestanding-bathtub-814/) filled with water and an adult bather can easily exceed 1,200 pounds total weight concentrated within a small four-by-six-foot footprint.
 
 ## Concrete Slab Foundations
 

@@ -54,7 +54,7 @@ Engineered quartz responds differently because natural quartz crystals and polye
 
 ## Chemical and Bathroom Stain Testing Results
 
-Both sintered stone and engineered quartz resist everyday bathroom grime such as liquid hand soap, fluoride toothpaste, shampoo, and hard water mineral rings, provided spills are wiped down routinely. The performance gap widens sharply during prolonged 24-hour exposure to hair coloring agents, cosmetic solvents, and commercial cleaning chemicals.
+Both sintered stone and engineered quartz resist everyday bathroom grime such as liquid hand soap, fluoride toothpaste, shampoo, and [hard water](/news/descale-shower-glass-faucets-hard-water-regions/) mineral rings, provided spills are wiped down routinely. The performance gap widens sharply during prolonged 24-hour exposure to hair coloring agents, cosmetic solvents, and commercial cleaning chemicals.
 
 ### Standardized 24-Hour Reagent Trials
 
@@ -111,7 +111,7 @@ For hotels, serviced apartments, and boutique resorts, sintered stone delivers l
 
 ### Residential and OEM Vanity Sizing
 
-For custom residential cabinetry and OEM bathroom vanity production, thickness and weight dictate structural support. A 12mm sintered stone top weighs roughly 29 to 30 kg per square meter, compared to 48 to 50 kg per square meter for a 20mm engineered quartz top. This 40% weight reduction simplifies wall-hung floating vanity installations and reduces international container freight loads. Manufacturers such as XC Bath pre-fabricate precision CNC-cut sintered stone and engineered quartz vanity tops with reinforced backing frames and pre-mounted undermount ceramic basins, ensuring consistent miter joints and strict dimensional tolerances across bulk project orders.
+For custom residential cabinetry and OEM [bathroom vanity](/product/cabinets/) production, thickness and weight dictate structural support. A 12mm sintered stone top weighs roughly 29 to 30 kg per square meter, compared to 48 to 50 kg per square meter for a 20mm engineered quartz top. This 40% weight reduction simplifies wall-hung floating vanity installations and reduces international container freight loads. Manufacturers such as XC Bath pre-fabricate precision CNC-cut sintered stone and engineered quartz vanity tops with reinforced backing frames and pre-mounted undermount ceramic basins, ensuring consistent miter joints and strict dimensional tolerances across bulk project orders.
 
 ## Maintenance Protocols to Preserve Vanity Surfaces
 

@@ -1,0 +1,305 @@
+---
+import { getCollection } from "astro:content";
+import { Image } from "astro:assets";
+import { getRelatedProductsForPost } from "../../utils/relatedProducts";
+
+interface Props {
+	title: string;
+	description?: string;
+	slug?: string;
+	body?: string;
+}
+
+const { title, description = "", slug = "", body = "" } = Astro.props;
+const allProducts = await getCollection("products");
+const result = getRelatedProductsForPost(
+	allProducts,
+	{ title, description, slug, body },
+	3,
+);
+
+const getBadgeClass = (tag?: string) => {
+	switch (tag?.toLowerCase()) {
+		case "bathtubs":
+			return "rp-badge-bathtubs";
+		case "showers":
+			return "rp-badge-showers";
+		case "cabinets":
+			return "rp-badge-cabinets";
+		default:
+			return "rp-badge-default";
+	}
+};
+---
+
+{
+	result.products.length > 0 && (
+		<section
+			class="xc-related-products"
+			aria-labelledby="xc-related-products-heading"
+			data-fallback={result.isFallback ? "true" : "false"}
+		>
+			<div class="rp-header">
+				<div>
+					<h2 id="xc-related-products-heading" class="rp-title">
+						{result.heading}
+					</h2>
+					<p class="rp-subtitle">{result.subtitle}</p>
+				</div>
+				<a href={result.ctaHref} class="rp-all-link">
+					{result.ctaLabel} &rarr;
+				</a>
+			</div>
+
+			<div class="rp-grid">
+				{result.products.map((product) => {
+					const primaryTag = product.data.tags?.[0];
+					const altText =
+						product.data.imageAlt ||
+						product.data.title ||
+						"XC Bath Product";
+
+					return (
+						<a
+							href={`/product/${product.id}/`} 						class="rp-card" 					> 						<div class="rp-thumb"> 							{product.data.image && 								(typeof product.data.image === "string" ? ( 									<img 										src={product.data.image} 										alt={altText} 										loading="lazy" 										decoding="async" 									/> 								) : ( 									<Image 										src={product.data.image} 										alt={altText} 										width={480} 										height={360} 										loading="lazy" 										decoding="async" 									/> 								))} 							{primaryTag && ( 								<span 									class={`rp-badge ${getBadgeClass(primaryTag)}`}
+									>
+										{primaryTag}
+									</span>
+								)}
+							</div>
+
+							<div class="rp-body">
+								<h3 class="rp-card-title">
+									{product.data.title}
+								</h3>
+								<p class="rp-card-desc">
+									{product.data.description}
+								</p>
+								<span class="rp-card-cta">
+									View Specifications &rarr;
+								</span>
+							</div>
+						</a>
+					);
+				})}
+			</div>
+		</section>
+	)
+}
+
+<style lang="less">
+	.xc-related-products {
+		margin-top: 3rem;
+		padding-top: 2rem;
+		border-top: 1px solid #e2e8f0;
+	}
+
+	.rp-header {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		align-items: flex-end;
+		gap: 0.75rem 1rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.rp-title {
+		font-size: 1.35rem;
+		font-weight: 800;
+		color: #004b87;
+		margin: 0 0 0.35rem 0;
+		line-height: 1.3;
+	}
+
+	.rp-subtitle {
+		font-size: 0.9rem;
+		color: #64748b;
+		margin: 0;
+		line-height: 1.5;
+		max-width: 36rem;
+	}
+
+	.rp-all-link {
+		font-size: 0.875rem;
+		font-weight: 700;
+		color: #004b87;
+		text-decoration: none;
+		white-space: nowrap;
+		padding: 0.45rem 0.9rem;
+		border: 1px solid #cbd5e1;
+		border-radius: 9999px;
+		transition: all 0.2s ease;
+
+		&:hover {
+			background-color: #004b87;
+			border-color: #004b87;
+			color: #ffffff;
+		}
+	}
+
+	.rp-grid {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 1rem;
+	}
+
+	.rp-card {
+		display: flex;
+		flex-direction: column;
+		text-decoration: none;
+		color: inherit;
+		background-color: #f8fafc;
+		border: 1px solid #e2e8f0;
+		border-radius: 0.5rem;
+		overflow: hidden;
+		transition:
+			transform 0.25s ease,
+			border-color 0.25s ease,
+			box-shadow 0.25s ease;
+
+		&:hover {
+			transform: translateY(-3px);
+			border-color: #004b87;
+			box-shadow: 0 10px 18px -6px rgba(0, 75, 135, 0.14);
+
+			.rp-card-cta {
+				color: #c5a059;
+			}
+		}
+	}
+
+	.rp-thumb {
+		position: relative;
+		width: 100%;
+		aspect-ratio: 4 / 3;
+		background-color: #e2e8f0;
+		overflow: hidden;
+
+		img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			display: block;
+		}
+	}
+
+	.rp-badge {
+		position: absolute;
+		top: 0.5rem;
+		right: 0.5rem;
+		font-size: 0.7rem;
+		font-weight: 600;
+		padding: 0.15rem 0.55rem;
+		border-radius: 9999px;
+		color: #ffffff;
+		line-height: 1.4;
+	}
+
+	.rp-badge-bathtubs {
+		background-color: #004b87;
+	}
+
+	.rp-badge-showers {
+		background-color: #c5a059;
+	}
+
+	.rp-badge-cabinets {
+		background-color: #64748b;
+	}
+
+	.rp-badge-default {
+		background-color: #334155;
+	}
+
+	.rp-body {
+		padding: 0.9rem;
+		display: flex;
+		flex-direction: column;
+		flex-grow: 1;
+	}
+
+	.rp-card-title {
+		font-size: 0.95rem;
+		font-weight: 700;
+		color: #0f172a;
+		margin: 0 0 0.4rem 0;
+		line-height: 1.35;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+
+	.rp-card-desc {
+		font-size: 0.8rem;
+		color: #64748b;
+		margin: 0 0 0.75rem 0;
+		line-height: 1.45;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+		flex-grow: 1;
+	}
+
+	.rp-card-cta {
+		font-size: 0.8rem;
+		font-weight: 700;
+		color: #004b87;
+		transition: color 0.2s ease;
+	}
+
+	@media only screen and (max-width: 720px) {
+		.rp-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	:global(body.dark-mode) {
+		.xc-related-products {
+			border-top-color: #334155;
+		}
+
+		.rp-title {
+			color: #f8fafc;
+		}
+
+		.rp-subtitle {
+			color: #94a3b8;
+		}
+
+		.rp-all-link {
+			color: #e2e8f0;
+			border-color: #334155;
+			background-color: #1e293b;
+
+			&:hover {
+				background-color: #004b87;
+				border-color: #004b87;
+				color: #ffffff;
+			}
+		}
+
+		.rp-card {
+			background-color: #1e293b;
+			border-color: #334155;
+
+			&:hover {
+				border-color: #c5a059;
+				box-shadow: 0 10px 18px -6px rgba(0, 0, 0, 0.35);
+			}
+		}
+
+		.rp-card-title {
+			color: #f8fafc;
+		}
+
+		.rp-card-desc {
+			color: #94a3b8;
+		}
+
+		.rp-card-cta {
+			color: #c5a059;
+		}
+	}
+</style>
