@@ -422,7 +422,7 @@ const blogPostingSchema = getBlogPostingSchema(
         }
     }
 
-    /* Global Markdown Divider Override */
+        /* Global Markdown Divider & Bold Override */
     #blog-content {
         :global(hr) {
             display: block !important;
@@ -434,5 +434,25 @@ const blogPostingSchema = getBlogPostingSchema(
             padding: 0 !important;
             clear: both !important;
         }
+
+        /* 取消正文段落和列表句中的杂乱加粗，避免阅读像斑马线 */
+        p strong,
+        li strong {
+            font-weight: 400 !important;
+            color: inherit !important;
+        }
+
+        /* 仅保留列表项开头小标题（如 Plumbness: / Squareness:）的轻微强调 */
+        li > strong:first-child,
+        li > p > strong:first-child {
+            font-weight: 600 !important;
+        }
+
+        /* 表格首列和表头降为 600，不再死黑刺眼 */
+        th,
+        td strong {
+            font-weight: 600 !important;
+        }
     }
+
 </style>

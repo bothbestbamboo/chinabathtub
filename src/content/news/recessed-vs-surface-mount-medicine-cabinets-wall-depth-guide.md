@@ -8,11 +8,11 @@ imageAlt: "Recessed vs. surface-mount medicine cabinets in a stone-tiled archite
 isFeatured: false
 ---
 
-Choose a **recessed medicine cabinet** when the finished wall offers at least 95 to 110 mm (3.75 to 4.35 in) of clear cavity depth free of plumbing vents, supply risers, fire-rated barriers, or exterior insulation. Choose a **surface-mount cabinet** on masonry, concrete block, party walls, or fast-track renovations where cutting structural framing is impractical. **Semi-recessed units** bridge the gap, offering deeper internal shelf storage than shallow walls otherwise permit while limiting forward projection over narrow vanities. Comparing wall construction, hidden utilities, vanity depth, and anchoring hardware before issuing rough-in drawings prevents costly field rework and keeps project schedules intact.
+Choose a recessed medicine cabinet when the finished wall offers at least 95 to 110 mm (3.75 to 4.35 in) of clear cavity depth free of plumbing vents, supply risers, fire-rated barriers, or exterior insulation. Choose a surface-mount cabinet on masonry, concrete block, party walls, or fast-track renovations where cutting structural framing is impractical. Semi-recessed units bridge the gap, offering deeper internal shelf storage than shallow walls otherwise permit while limiting forward projection over narrow vanities. Comparing wall construction, hidden utilities, vanity depth, and anchoring hardware before issuing rough-in drawings prevents costly field rework and keeps project schedules intact.
 
 ## Wall Cavity Depth Requirements by Mounting Type
 
-Effective cabinet fit depends on separating **total box depth** (front glass face to back panel) from **recessed box depth** (rear body seated inside the finished wall). Most standard residential and hospitality medicine cabinets fall between 100 mm and 150 mm (4 to 6 in) in overall depth, leaving roughly 85 to 105 mm (3.35 to 4.1 in) of usable interior shelf depth once door hinges and back panels are subtracted.
+Effective cabinet fit depends on separating total box depth (front glass face to back panel) from recessed box depth (rear body seated inside the finished wall). Most standard residential and hospitality medicine cabinets fall between 100 mm and 150 mm (4 to 6 in) in overall depth, leaving roughly 85 to 105 mm (3.35 to 4.1 in) of usable interior shelf depth once door hinges and back panels are subtracted.
 
 Dimensions below reflect typical architectural ranges for framed and solid-wall installations; exact rough-in clearances vary by brand carcass profile and hinge hardware.
 
@@ -47,7 +47,7 @@ Combined, these finish layers turn a raw 89 mm (3.5 in) timber stud into roughly
 
 Across commercial and residential developments in the Middle East, Africa, South America, and Central or West Asia, bathroom wet walls are routinely built from 100 mm, 150 mm, or 200 mm hollow concrete block, aerated autoclaved concrete (AAC), or clay brick rendered with cement plaster. Chasing deep rectangular pockets into these walls creates severe dust, slows structural schedules, weakens lateral wall integrity, and raises the risk of breaching adjacent room plaster or embedded conduits.
 
-When architects still want a flush recessed mirror profile on masonry construction, the practical alternative is a **furred-out wet wall**—building a 90 to 120 mm steel-stud false wall in front of the blockwork. This dry-lined void houses concealed cistern frames, supply manifolds, electrical chases, and recessed medicine cabinets simultaneously while leaving the structural block untouched. On single-unit renovations without room to lose floor space, surface-mount cabinets installed directly onto masonry anchors remain the most economical specification.
+When architects still want a flush recessed mirror profile on masonry construction, the practical alternative is a furred-out wet wall—building a 90 to 120 mm steel-stud false wall in front of the blockwork. This dry-lined void houses concealed cistern frames, supply manifolds, electrical chases, and recessed medicine cabinets simultaneously while leaving the structural block untouched. On single-unit renovations without room to lose floor space, surface-mount cabinets installed directly onto masonry anchors remain the most economical specification.
 
 ### Shear, Fire, and Acoustic Partitions
 
@@ -74,13 +74,13 @@ Rerouting a single low-voltage wire or light switch loop is generally modest in 
 
 ### Rough Opening Clearance Rules
 
-Framing a recessed opening accurately allows the carcass to slide in square without stressing the glass doors or warping aluminum side rails. Carpenters typically frame the clear rough opening about 6 mm (1/4 in) wider and 6 mm (1/4 in) taller than the manufacturer's published **recessed box dimensions**—leaving just enough shimming space for plumb adjustment while letting the perimeter flange conceal the cut tile edge.
+Framing a recessed opening accurately allows the carcass to slide in square without stressing the glass doors or warping aluminum side rails. Carpenters typically frame the clear rough opening about 6 mm (1/4 in) wider and 6 mm (1/4 in) taller than the manufacturer's published recessed box dimensions—leaving just enough shimming space for plumb adjustment while letting the perimeter flange conceal the cut tile edge.
 
 Multi-door cabinets spanning 900 mm (36 in) to 1,500 mm (60 in) cross one or more vertical studs. Those cut studs need a proper horizontal header spanning across the opening to adjacent full-height king studs, paired with a flat horizontal sill channel supporting the bottom weight of the cabinet. Framing bays out of square or installing tile walls slightly out of plumb causes mirrored doors to rub, twist out of alignment, or leave tapering silicone gaps around the outer bevel.
 
 ## Semi-Recessed and Surface-Mount Projection
 
-Once cavity depth dictates how far a cabinet extends into the room, the specification focus shifts to **forward projection**. A well-proportioned medicine cabinet balances easy shelf access with comfortable sightlines, headroom over the basin, and clear swinging paths for adjacent fixtures.
+Once cavity depth dictates how far a cabinet extends into the room, the specification focus shifts to forward projection. A well-proportioned medicine cabinet balances easy shelf access with comfortable sightlines, headroom over the basin, and clear swinging paths for adjacent fixtures.
 
 Typical pairings below reflect common residential and hospitality vanity proportions; exact clearances vary with faucet height, user reach, and local accessibility codes.
 
@@ -99,7 +99,7 @@ Under common North American accessibility rules such as ADA standards, wall obje
 
 Surface-mount and semi-recessed installations expose the left, right, and top cabinet walls to constant side viewing angles—especially near bathroom entry doors. Raw brushed aluminum sides or unfinished screw heads make even high-grade interiors appear utilitarian unless dressed properly.
 
-Most commercial-grade models solve this with factory **mirrored side kits** or anodized matte color trims (black, brushed bronze, satin nickel, or crisp white) sized precisely to match cabinet depth. Keep side mirror kits in mind when calculating total width against corner walls or adjacent shower enclosures: add roughly 3 to 6 mm (1/8 to 1/4 in) per side plus extra finger or hinge clearance so doors can open at least 95 to 110 degrees without tapping adjacent towel bars, ceramic tile trims, or glass screens.
+Most commercial-grade models solve this with factory mirrored side kits or anodized matte color trims (black, brushed bronze, satin nickel, or crisp white) sized precisely to match cabinet depth. Keep side mirror kits in mind when calculating total width against corner walls or adjacent shower enclosures: add roughly 3 to 6 mm (1/8 to 1/4 in) per side plus extra finger or hinge clearance so doors can open at least 95 to 110 degrees without tapping adjacent towel bars, ceramic tile trims, or glass screens.
 
 ### Lighting and Faucet Swing Conflicts
 
@@ -130,18 +130,18 @@ On framed stud partitions, specify continuous 18 mm (3/4 in) exterior-grade plyw
 
 ### Wiring and Damp-Zone Ratings
 
-Illuminated medicine cabinets integrate LED drivers, heated demister pads, interior shaver or GFCI/RCD sockets, and touch or motion sensors. Before selecting a mounting type, verify where the internal **power supply access hatch** resides. In recessed installations, a hardwired driver buried solely behind a sealed back plate forces removal of the entire carcass for simple maintenance. Specifying units with front-accessible interior driver compartments lets hotel maintenance staff swap a failed component in minutes without breaking silicone perimeter joints.
+Illuminated medicine cabinets integrate LED drivers, heated demister pads, interior shaver or GFCI/RCD sockets, and touch or motion sensors. Before selecting a mounting type, verify where the internal power supply access hatch resides. In recessed installations, a hardwired driver buried solely behind a sealed back plate forces removal of the entire carcass for simple maintenance. Specifying units with front-accessible interior driver compartments lets hotel maintenance staff swap a failed component in minutes without breaking silicone perimeter joints.
 
-Confirm **IP44 splash resistance** as a practical baseline for illuminated cabinets installed adjacent to basins and steam-heavy rooms, paired with local electrical code separation from direct shower spray zones. For surface-mount retrofits replacing unlit flat mirrors, check whether the existing wall wire drop aligns cleanly within the cabinet's rear wiring chase; misaligned cables can pinch the housing away from the tile face.
+Confirm IP44 splash resistance as a practical baseline for illuminated cabinets installed adjacent to basins and steam-heavy rooms, paired with local electrical code separation from direct shower spray zones. For surface-mount retrofits replacing unlit flat mirrors, check whether the existing wall wire drop aligns cleanly within the cabinet's rear wiring chase; misaligned cables can pinch the housing away from the tile face.
 
 ## Selection Guide by Project Scenario
 
 Matching mounting method directly to site constraints simplifies procurement and keeps MEP, framing, and finishing trades aligned:
 
-* **Compact urban apartments and narrow powder rooms:** Specify **standard recessed cabinets** in 2x4 or 90 to 100 mm framed interior partitions to save every centimeter above shallow 400 mm (16 in) vanities.
-* **Masonry and concrete block renovations:** Select **surface-mount cabinets with mirrored side kits** to avoid structural chasing, wet-wall reconstruction, and unnecessary dust or noise delays.
-* **High-rise hotels and rated demising walls:** Favor **surface-mount installations** or **dedicated furred wet walls** so fire barriers, acoustic ratings, and room-to-room sound isolation remain unbroken.
-* **Cold-climate exterior bathroom walls:** Use **surface-mount cabinets** to keep wall insulation and continuous vapor membranes intact without condensation risks inside cold metal housings.
-* **Luxury primary suites needing generous storage:** Design **2x6 (140 mm) framed wet walls** for deep recessed multi-door models fitted with internal outlets, adjustable glass shelving, and front-serviceable LED drivers.
+* **Compact urban apartments and narrow powder rooms:** Specify standard recessed cabinets in 2x4 or 90 to 100 mm framed interior partitions to save every centimeter above shallow 400 mm (16 in) vanities.
+* **Masonry and concrete block renovations:** Select surface-mount cabinets with mirrored side kits to avoid structural chasing, wet-wall reconstruction, and unnecessary dust or noise delays.
+* **High-rise hotels and rated demising walls:** Favor surface-mount installations or dedicated furred wet walls so fire barriers, acoustic ratings, and room-to-room sound isolation remain unbroken.
+* **Cold-climate exterior bathroom walls:** Use surface-mount cabinets to keep wall insulation and continuous vapor membranes intact without condensation risks inside cold metal housings.
+* **Luxury primary suites needing generous storage:** Design 2x6 (140 mm) framed wet walls for deep recessed multi-door models fitted with internal outlets, adjustable glass shelving, and front-serviceable LED drivers.
 
 Before finalizing purchase orders or container quantities with sanitary ware suppliers such as XC Bath, attach dimensioned wall cross-sections showing finished tile thickness, clear stud depth, utility locations, and hinge swing arcs to the approved submittal sheet. Confirming those measurements upfront ensures cabinets seat tight, align cleanly with lighting and vanity edges, and deliver consistent long-term performance across every unit in the build.

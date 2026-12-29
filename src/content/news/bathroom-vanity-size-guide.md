@@ -27,13 +27,13 @@ Unlike height or depth, width is often constrained by walls, doors, toilets, and
 
 Manufacturers organize vanities into clear width categories. Knowing these categories makes shopping easier and helps you communicate with contractors and designers.
 
-**18 to 24 inches:** These compact vanities work in powder rooms, half baths, and guest bathrooms where floor space is limited. They typically hold a single small sink and minimal storage.
+18 to 24 inches: These compact vanities work in powder rooms, half baths, and guest bathrooms where floor space is limited. They typically hold a single small sink and minimal storage.
 
-**30 to 36 inches:** This is the most common range for single-sink vanities in family bathrooms. A 36-inch vanity offers a generous countertop and enough cabinet space for one or two users without dominating the room.
+30 to 36 inches: This is the most common range for single-sink vanities in family bathrooms. A 36-inch vanity offers a generous countertop and enough cabinet space for one or two users without dominating the room.
 
-**42 to 48 inches:** These wider single-sink vanities suit larger guest bathrooms or compact master bathrooms. They provide extra counter space and storage while keeping plumbing simple with one sink.
+42 to 48 inches: These wider single-sink vanities suit larger guest bathrooms or compact master bathrooms. They provide extra counter space and storage while keeping plumbing simple with one sink.
 
-**60 to 72 inches:** This range is designed for double sinks. A 60-inch [double vanity](/product/bathroom-cabinet-2701-double-sink-vanity/) is the standard choice for shared bathrooms, while 72-inch models offer luxury spacing and abundant storage.
+60 to 72 inches: This range is designed for double sinks. A 60-inch [double vanity](/product/bathroom-cabinet-2701-double-sink-vanity/) is the standard choice for shared bathrooms, while 72-inch models offer luxury spacing and abundant storage.
 
 Custom widths are available, but they cost more and take longer to deliver. If you can find a stock size that fits your layout, you will usually save money and avoid installation complications.
 

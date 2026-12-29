@@ -8,7 +8,7 @@ imageAlt: "Shower Enclosure vs. Shower Screen Architectural Comparison"
 isFeatured: false
 ---
 
-Choose a **shower enclosure** if complete water containment, warm air retention, and a dry adjacent bathroom floor are top priorities—especially in compact bathrooms under 5 square meters or setups with high-pressure body jets. Choose a **shower screen** if your bathroom has a properly sloped wet-room floor (at least a 1.5% to 2% gradient toward a linear drain), requires barrier-free access without a raised curb, and calls for minimal hardware upkeep.
+Choose a shower enclosure if complete water containment, warm air retention, and a dry adjacent bathroom floor are top priorities—especially in compact bathrooms under 5 square meters or setups with high-pressure body jets. Choose a shower screen if your bathroom has a properly sloped wet-room floor (at least a 1.5% to 2% gradient toward a linear drain), requires barrier-free access without a raised curb, and calls for minimal hardware upkeep.
 
 Although homeowners and remodelers often use these terms interchangeably, a [shower enclosure](/news/frameless-vs-semi-frameless-shower-enclosures-glass-hardware/) and a shower screen solve two distinct architectural problems. One creates a sealed micro-climate inside the bathroom; the other acts as a splash baffle that preserves open floor sightlines. Comparing their structural specs, drainage rules, hardware wear, and installation tolerances makes the right choice clear before tile work even begins.
 

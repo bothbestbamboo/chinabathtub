@@ -42,7 +42,7 @@ LED vanity mirrors rely on two distinct optical layouts, and choosing the wrong 
 
 ### CRI 90+ and Color Temperature
 
-Raw brightness means very little if the light distorts skin tones. Entry-level LED mirrors often use inexpensive diodes with a Color Rendering Index (CRI) around 80, which dulls red wavelengths and gives skin a flat, slightly gray appearance. Quality bathroom vanity mirrors specify **CRI 90 or higher** alongside strong R9 red-spectrum values so complexion tones and cosmetics match natural outdoor daylight.
+Raw brightness means very little if the light distorts skin tones. Entry-level LED mirrors often use inexpensive diodes with a Color Rendering Index (CRI) around 80, which dulls red wavelengths and gives skin a flat, slightly gray appearance. Quality bathroom vanity mirrors specify CRI 90 or higher alongside strong R9 red-spectrum values so complexion tones and cosmetics match natural outdoor daylight.
 
 Correlated Color Temperature (CCT) further shapes daily usability. Most modern LED mirrors include multi-tone switching across three practical presets:
 
@@ -69,13 +69,13 @@ Hot showers saturate bathroom air with moisture, coating cold glass in condensat
 
 ### Stepless Dimming and Memory
 
-Full-brightness task lighting feels jarring at 2:00 AM. Capacitive touch buttons allow stepless dimming from 100% output down to 10% night-light levels. Equally important is a **power-loss memory chip**: when wired to a standard wall switch, a memory-equipped mirror restores your exact brightness and Kelvin setting every time the room switch turns on, rather than defaulting back to maximum cool white.
+Full-brightness task lighting feels jarring at 2:00 AM. Capacitive touch buttons allow stepless dimming from 100% output down to 10% night-light levels. Equally important is a power-loss memory chip: when wired to a standard wall switch, a memory-equipped mirror restores your exact brightness and Kelvin setting every time the room switch turns on, rather than defaulting back to maximum cool white.
 
 ![Close-up of anti-fog LED vanity mirror surface after a hot shower](@assets/images/blog/20261129-led-mirror-defogger-detail.jpg)
 
 ### Copper-Free Glass Longevity
 
-Traditional mirrors coat silver reflective layers with a copper backing that oxidizes when exposed to humid bathroom air, eventually forming unsightly black corrosion spots along the bottom edge. Reputable LED vanity mirrors use **5mm copper-free silver glass** sealed with moisture-resistant epoxy edges. Combined with an anodized aluminum chassis, copper-free glass resists delamination for well over a decade even in [high-humidity](/news/pvc-vs-plywood-bathroom-vanities-high-humidity/) master baths.
+Traditional mirrors coat silver reflective layers with a copper backing that oxidizes when exposed to humid bathroom air, eventually forming unsightly black corrosion spots along the bottom edge. Reputable LED vanity mirrors use 5mm copper-free silver glass sealed with moisture-resistant epoxy edges. Combined with an anodized aluminum chassis, copper-free glass resists delamination for well over a decade even in [high-humidity](/news/pvc-vs-plywood-bathroom-vanities-high-humidity/) master baths.
 
 ## Electrical Requirements and Installation Realities
 
@@ -83,13 +83,13 @@ A smooth installation depends on planning the wall rough-in before tile or drywa
 
 ### Hardwired vs. Plug-In Setup
 
-Most commercial-grade LED mirrors support both plug-in and hardwired connections, though hardwiring delivers a cleaner architectural finish. Plug-in cords require a recessed clock-style outlet box directly behind the mirror; if plugged into an adjacent countertop GFCI receptacle, an exposed cord hangs visibly beside the vanity cabinet. Hardwiring connects the mirror's whip directly inside a shallow recessed junction box concealed behind the aluminum frame, leaving zero visible wiring. Regardless of connection style, local electrical codes require **GFCI circuit protection** for all bathroom vanity lighting.
+Most commercial-grade LED mirrors support both plug-in and hardwired connections, though hardwiring delivers a cleaner architectural finish. Plug-in cords require a recessed clock-style outlet box directly behind the mirror; if plugged into an adjacent countertop GFCI receptacle, an exposed cord hangs visibly beside the vanity cabinet. Hardwiring connects the mirror's whip directly inside a shallow recessed junction box concealed behind the aluminum frame, leaving zero visible wiring. Regardless of connection style, local electrical codes require GFCI circuit protection for all bathroom vanity lighting.
 
 ### Wall Switch and Driver Access
 
 Confirm how the mirror interacts with your wall switch before purchasing. Some budget touch-sensor mirrors remain completely off after wall power is restored until someone taps the glass icon—a frustrating quirk if you expect the room light switch to turn the mirror on automatically. Always verify that the model supports direct wall-switch activation with memory retention.
 
-Serviceability is equally critical. While quality SMD 2835 or COB LED strips last 50,000 hours, the internal **12V or 24V Class 2 LED driver** is the component most likely to wear out after 7 to 12 years. Choose mirrors built with a detachable rear access plate and plug-and-play driver connectors so a technician can swap a $30 power supply in ten minutes without replacing the entire mirror.
+Serviceability is equally critical. While quality SMD 2835 or COB LED strips last 50,000 hours, the internal 12V or 24V Class 2 LED driver is the component most likely to wear out after 7 to 12 years. Choose mirrors built with a detachable rear access plate and plug-and-play driver connectors so a technician can swap a $30 power supply in ten minutes without replacing the entire mirror.
 
 ## When an LED Vanity Mirror Is Not the Right Choice
 
@@ -106,8 +106,8 @@ An integrated LED mirror is not universally ideal for every bathroom layout or i
 Before finalizing an LED mirror bathroom vanity for a residential remodel or hospitality project, verify five non-negotiable engineering benchmarks:
 
 1. **Safety Certification:** Confirm genuine UL, ETL, or CE/RoHS listing on both the complete fixture and the internal low-voltage power supply.
-2. **Color Accuracy:** Require documented **CRI 90+** ratings rather than vague "natural daylight" marketing labels.
-3. **Moisture Protection:** Select **IP44 minimum** (IP54 preferred) sealed driver housings for full bathrooms with showers or soaking tubs.
+2. **Color Accuracy:** Require documented CRI 90+ ratings rather than vague "natural daylight" marketing labels.
+3. **Moisture Protection:** Select IP44 minimum (IP54 preferred) sealed driver housings for full bathrooms with showers or soaking tubs.
 4. **Replaceable Power Supply:** Ensure the 12V/24V LED driver mounts accessibly inside the rear aluminum frame rather than being permanently glued behind the glass.
 5. **Wall-Switch Memory Recall:** Verify that toggling the main wall switch restores your last saved brightness and color temperature automatically.
 

@@ -12,7 +12,7 @@ In 2026, the bathtub market has two commercial winners rather than one style win
 
 ## Freestanding Bathtub vs Built-In: 2026 Sales Answer
 
-**Direct answer:** Built-in bathtubs sell better by total unit volume in 2026. [Freestanding bathtubs](/product/bathtubs/) sell better by revenue per sale, premium showroom conversion, and design-led online engagement. A dealer that stocks only one format leaves either volume or margin on the table.
+Direct answer: Built-in bathtubs sell better by total unit volume in 2026. [Freestanding bathtubs](/product/bathtubs/) sell better by revenue per sale, premium showroom conversion, and design-led online engagement. A dealer that stocks only one format leaves either volume or margin on the table.
 
 | Sales metric | Freestanding bathtub | Built-in bathtub |
 |---|---|---|
@@ -40,7 +40,7 @@ Built-in bathtubs sell better in builder programs, value renovations, rental pro
 
 ## Material and Engineering Differences That Drive Sales
 
-**Direct answer:** Material choice controls weight, insulation, repairability, installation labor, and warranty exposure. Acrylic and solid surface dominate freestanding sales; enamelled steel, cast iron, acrylic, and fiberglass dominate built-in sales. The material must match the channel and the service model.
+Direct answer: Material choice controls weight, insulation, repairability, installation labor, and warranty exposure. Acrylic and solid surface dominate freestanding sales; enamelled steel, cast iron, acrylic, and fiberglass dominate built-in sales. The material must match the channel and the service model.
 
 | Material | Common format | Typical empty weight | Insulation | Repair profile | Sales fit |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Freestanding installation depends on exact floor drain position, level subfloor,
 
 ## Bathroom Footprint and Installation Impact
 
-**Direct answer:** Built-in bathtubs sell better in small and alcove bathrooms because they use the room envelope efficiently. Freestanding bathtubs need clear surround space, a precise floor drain, and enough floor strength. In tight rooms, a built-in tub often wins the practical sale even when the buyer prefers freestanding style.
+Direct answer: Built-in bathtubs sell better in small and alcove bathrooms because they use the room envelope efficiently. Freestanding bathtubs need clear surround space, a precise floor drain, and enough floor strength. In tight rooms, a built-in tub often wins the practical sale even when the buyer prefers freestanding style.
 
 | Parameter | Freestanding bathtub | Built-in bathtub |
 |---|---|---|
@@ -93,7 +93,7 @@ The common freestanding failure is not the tub itself but the floor and drain. O
 
 ## Dealer, E-Commerce, and Project Sales Patterns
 
-**Direct answer:** Channel decides the winner. Premium showrooms and design-led e-commerce convert better with freestanding tubs. Builder, hospitality, and value renovation channels convert better with built-in tubs. A mixed stock plan usually outperforms a single-format showroom.
+Direct answer: Channel decides the winner. Premium showrooms and design-led e-commerce convert better with freestanding tubs. Builder, hospitality, and value renovation channels convert better with built-in tubs. A mixed stock plan usually outperforms a single-format showroom.
 
 | Channel | Stronger seller | Why |
 |---|---|---|
@@ -118,7 +118,7 @@ Builder and hospitality buyers value service access, standard connections, and p
 
 ## Cost, Margin, and After-Sales Comparison
 
-**Direct answer:** Freestanding bathtubs carry higher product cost, higher freight risk, and higher installation labor, but they support premium margins. Built-in bathtubs carry lower product cost and easier service access, while tile labor and waterproofing can raise the installed cost. In 2026, margin management matters more than sticker price alone.
+Direct answer: Freestanding bathtubs carry higher product cost, higher freight risk, and higher installation labor, but they support premium margins. Built-in bathtubs carry lower product cost and easier service access, while tile labor and waterproofing can raise the installed cost. In 2026, margin management matters more than sticker price alone.
 
 | Cost element | Freestanding bathtub | Built-in bathtub |
 |---|---|---|
@@ -143,7 +143,7 @@ Freestanding service calls often involve drain access, leveling, or finish repai
 
 ## Which Style Should You Stock or Specify?
 
-**Direct answer:** Stock both formats, but set the mix by channel. A premium showroom should lead with freestanding; a builder or hospitality counter should lead with built-in. The 2026 winning strategy is a deliberate ratio, not a single-style bet.
+Direct answer: Stock both formats, but set the mix by channel. A premium showroom should lead with freestanding; a builder or hospitality counter should lead with built-in. The 2026 winning strategy is a deliberate ratio, not a single-style bet.
 
 | Business profile | Recommended mix | Reason |
 |---|---|---|
