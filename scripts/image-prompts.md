@@ -133,3 +133,34 @@ Photorealistic 16:9 interior construction photograph of a framed commercial hote
 ```
 
 ---
+
+## Whirlpool vs. Air Jet Massage Bathtubs: Pump and Piping Guide
+- **发布时间**: 2026-12-29T10:04:55.344Z
+- **生成模型**: `Pro`
+- **文章 Slug**: `whirlpool-vs-air-jet-massage-bathtubs-pump-piping-guide`
+- **图片总计**: 1 张封面图 + 2 张正文配图（16:9）
+
+### 封面图：`whirlpool-vs-air-jet-massage-bathtubs-pump-piping-guide.jpg`
+- **保存路径**: `src/assets/images/blog/whirlpool-vs-air-jet-massage-bathtubs-pump-piping-guide.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 architectural editorial photograph of a luxury modern stone-tiled bathroom showroom displaying a matte white freestanding acrylic massage bathtub positioned slightly forward from a recessed tiled bay. Inside the neatly recessed light-gray concrete wall alcove behind the tub, clean engineering sample boards display precision brushed steel water jet nozzles on one side and fine chrome floor air diffuser ports on the other, with a subtle brass laser-etched nameplate reading 'XC Bath' on the low travertine plinth. Soft diffused daylight pours through floor-to-ceiling frosted architectural glazing, highlighting subtle gentle rippling water inside the soaking tub, natural warm limestone floor tiles, minimalist matte black floor-mounted tub filler, ultra-sharp commercial photography, balanced neutral tones, no competitor trademarks, no watermarks, 16:9 aspect ratio.
+```
+
+### 正文配图 1：`whirlpool-pump-vs-air-jet-blower-piping-diagram.jpg`
+- **保存路径**: `src/assets/images/blog/whirlpool-pump-vs-air-jet-blower-piping-diagram.jpg`
+- **正文嵌入代码**: `![Side-by-side cutaway architectural diagram comparing a whirlpool centrifugal water pump loop against a heated air jet blower with a Hartford anti-siphon loop](@assets/images/blog/whirlpool-pump-vs-air-jet-blower-piping-diagram.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Clean 16:9 architectural engineering cutaway illustration comparing two bathtub massage piping systems side by side on a matte warm off-white drafting background. Left side depicts a whirlpool bathtub cross-section with a low footwell suction cover, bottom-mounted centrifugal water pump on rubber isolation pads, rigid light-blue sloped Schedule 40 PVC main loop, and horizontal side-wall venturi water jets. Right side depicts an air jet bathtub cross-section with a raised heated air blower module, an overhead inverted U-shaped Hartford anti-siphon loop rising above the flood rim, spring check valves, slim amber air tubing, and flush floor micro air diffusers. Crisp technical linework in slate blue, charcoal, muted amber, and brushed steel tones, clean minimal schematic labels without dense paragraph text, subtle 'ChinaBathtub' specification stamp in the lower-right title block, flat vector realism, no competitor logos, 16:9 aspect ratio.
+```
+
+### 正文配图 2：`massage-bathtub-service-hatch-pump-isolation-detail.jpg`
+- **保存路径**: `src/assets/images/blog/massage-bathtub-service-hatch-pump-isolation-detail.jpg`
+- **正文嵌入代码**: `![Clean bathtub service bay showing an elastomeric-mounted pump, rigid PVC union couplings, insulated air blower ducting, and a waterproofed 350 x 450 mm access hatch](@assets/images/blog/massage-bathtub-service-hatch-pump-isolation-detail.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 architectural construction photograph looking inside a spacious, impeccably finished under-tub equipment bay behind an open flush-mounted tiled service access hatch. Visible inside are a compact cast-aluminum and thermoplastic hydromassage pump resting on thick black elastomeric anti-vibration pads, rigid white Schedule 40 PVC pipe runs with heavy-duty threaded union couplings, a labeled wall-mounted IPX5 sealed electrical junction box with conduit entry glands, and a small matte-finished steel inspection plate subtly engraved with 'XC Bath'. Even cool-neutral LED task lighting illuminating clean concrete floor waterproofing, crisp mortar joints, and neatly clipped pipe brackets, sharp technical documentary photography, no competitor trademarks, no watermarks, 16:9 aspect ratio.
+```
+
+---
