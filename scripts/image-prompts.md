@@ -125,3 +125,34 @@ Photorealistic 16:9 architectural construction photograph looking inside a spaci
 ```
 
 ---
+
+## Bathroom Exhaust Fans: CFM Sizing, Ducting, and Noise Levels
+- **发布时间**: 2026-12-30T10:14:57.301Z
+- **生成模型**: `Pro`
+- **文章 Slug**: `bathroom-exhaust-fans-cfm-sizing-ducting-noise-levels`
+- **图片总计**: 1 张封面图 + 2 张正文配图（16:9）
+
+### 封面图：`bathroom-exhaust-fans-cfm-sizing-ducting-noise-levels.jpg`
+- **保存路径**: `src/assets/images/blog/bathroom-exhaust-fans-cfm-sizing-ducting-noise-levels.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 architectural editorial photograph of a luxury modern residential bathroom designed by an architectural studio, highlighting a clean flush-mounted matte-white perimeter-slot ceiling exhaust fan grille positioned strategically outside a frameless low-iron glass walk-in shower enclosure. Below sit warm honed travertine wall tiles, a freestanding sculpted matte-white stone resin soaking tub, a floating ribbed oak double vanity with an edge-lit rectangular mirror, and a subtle brushed-brass engraved trim nameplate reading 'XC Bath' on the low niche plinth. Soft diffused natural daylight entering through frosted clerestory glazing reveals crisp plaster ceiling lines with zero visible condensation haze on the mirror, balanced neutral architectural color palette, ultra-sharp commercial interior photography, no competitor trademarks, no watermarks, 16:9 aspect ratio.
+```
+
+### 正文配图 1：`bathroom-exhaust-fan-duct-routing-static-pressure-diagram.jpg`
+- **保存路径**: `src/assets/images/blog/bathroom-exhaust-fan-duct-routing-static-pressure-diagram.jpg`
+- **正文嵌入代码**: `![Cutaway architectural diagram illustrating smooth rigid insulated bathroom exhaust ducting pitched outward to a baffled exterior hood with makeup air undercut](@assets/images/blog/bathroom-exhaust-fan-duct-routing-static-pressure-diagram.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Clean 16:9 architectural engineering cutaway illustration on a matte warm off-white drafting background showing proper bathroom exhaust fan duct routing. Depicts a ceiling-mounted brushless DC exhaust fan positioned near a tiled shower bay discharging through a straight run of smooth rigid galvanized steel duct wrapped in R-8 thermal insulation, sweeping gentle 45-degree elbows, slight downward slope toward an exterior wall hood with a spring-loaded backdraft damper, and dashed airflow arrows showing makeup air entering beneath a 19 mm bathroom door undercut. Crisp technical linework in slate blue, charcoal, muted amber, and brushed steel tones, clean minimal schematic labels without dense paragraphs, subtle 'ChinaBathtub' specification stamp in the lower-right title block, flat vector realism, no competitor logos, no watermarks, 16:9 aspect ratio.
+```
+
+### 正文配图 2：`quiet-ceiling-exhaust-fan-motor-sound-isolation-detail.jpg`
+- **保存路径**: `src/assets/images/blog/quiet-ceiling-exhaust-fan-motor-sound-isolation-detail.jpg`
+- **正文嵌入代码**: `![Close-up installation bay showing a low-sone brushless DC exhaust fan housing mounted on elastomeric isolation brackets with sealed 150 mm rigid steel ducting](@assets/images/blog/quiet-ceiling-exhaust-fan-motor-sound-isolation-detail.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 architectural construction documentary photograph looking upward into an impeccably finished ceiling framing cavity before drywall closure. Shows a compact galvanized-steel low-sone brushless DC bathroom exhaust fan housing suspended from structural joists on thick black elastomeric anti-vibration isolation brackets, coupled via a mastic-sealed and foil-taped 150 mm (6 in.) rigid sheet-metal collar into insulated galvanized round ducting, with neat liquid-tight electrical conduit entering the junction box and a small matte-steel inspection tag subtly laser-etched 'XC Bath'. Even cool-neutral LED inspection lighting revealing crisp vapor-barrier seams and disciplined mechanical craftsmanship, razor-sharp commercial documentation, no competitor trademarks, no watermarks, 16:9 aspect ratio.
+```
+
+---
