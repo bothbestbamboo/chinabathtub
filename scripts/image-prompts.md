@@ -125,3 +125,34 @@ Photorealistic 16:9 architectural construction documentary photograph looking up
 ```
 
 ---
+
+## Undermount vs. Vessel Bathroom Sinks: Countertop Cutout Guide
+- **发布时间**: 2026-12-31T10:04:09.776Z
+- **生成模型**: `Pro`
+- **文章 Slug**: `undermount-vs-vessel-bathroom-sinks-countertop-cutout-guide`
+- **图片总计**: 1 张封面图 + 2 张正文配图（16:9）
+
+### 封面图：`undermount-vs-vessel-bathroom-sinks-countertop-cutout-guide.jpg`
+- **保存路径**: `src/assets/images/blog/undermount-vs-vessel-bathroom-sinks-countertop-cutout-guide.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 architectural editorial photograph inside a serene modern bathroom design studio comparing two vanity countertop configurations side by side under crisp diffused daylight from frosted clerestory windows. On the left vanity, an undermount matte white rectangular ceramic sink sits beneath a precision CNC-polished 20 mm white-veined engineered quartz countertop with a subtle 3 mm negative reveal and brushed chrome deck-mount faucet. On the right vanity, positioned slightly lower on a warm walnut fluted cabinet, a smooth round matte white ceramic vessel basin rests atop a honed solid surface slab paired with a minimalist brushed nickel wall-mounted mixer. Soft travertine wall tiles, crisp architectural shadows, zero clutter, and a discreet matte brass display plaque subtly laser-etched with 'XC Bath' on the foreground limestone plinth. Ultra-sharp commercial interior photography, 35mm architectural lens, neutral balanced lighting, no competitor trademarks, no watermarks, 16:9 aspect ratio.
+```
+
+### 正文配图 1：`undermount-vs-vessel-countertop-cutout-diagram.jpg`
+- **保存路径**: `src/assets/images/blog/undermount-vs-vessel-countertop-cutout-diagram.jpg`
+- **正文嵌入代码**: `![Architectural cutaway engineering diagram comparing undermount sink negative reveal cutout dimensions with vessel sink 45 to 55 mm drain core hole](@assets/images/blog/undermount-vs-vessel-countertop-cutout-diagram.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Clean 16:9 architectural engineering cutaway illustration on a matte warm off-white drafting background comparing two countertop sink cutouts side by side. Left elevation depicts an undermount ceramic basin clamped below a 20 mm stone slab with brass threaded insert clips, continuous silicone seal, 65 to 75 mm front rail margin, 10 to 15 mm rounded inner cutout corners, and subtle 3 mm negative reveal. Right elevation depicts a round ceramic vessel basin resting on top of a reduced-height countertop pierced only by a chamfered 45 to 55 mm drain core hole with an unslotted brass pop-up waste, rubber mounting ring, and dual silicone locknut washers. Crisp slate blue, charcoal, muted terracotta, and brushed steel drafting linework, minimal clean technical callouts without dense text paragraphs, subtle 'ChinaBathtub' specification stamp in the lower-right title block corner, flat vector realism, no competitor logos, no watermarks, 16:9 aspect ratio.
+```
+
+### 正文配图 2：`vessel-vs-undermount-vanity-rim-height-elevation.jpg`
+- **保存路径**: `src/assets/images/blog/vessel-vs-undermount-vanity-rim-height-elevation.jpg`
+- **正文嵌入代码**: `![Side-by-side vanity elevation showing matching 850 mm ergonomic rim heights, lowered vessel cabinet deck, and adjusted P-trap rough-in elevations](@assets/images/blog/vessel-vs-undermount-vanity-rim-height-elevation.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 architectural studio elevation drawing rendered with clean material shading comparing vanity heights for undermount and vessel bathroom sinks against a shared horizontal 850 mm finished rim height datum line. Left side shows a standard 830 mm fluted wood vanity topped with a 20 mm quartz slab and recessed undermount basin, deck-mounted faucet spout, and 500 mm wall waste stub-out. Right side shows a lower 680 mm wall-hung cabinet supporting a 20 mm solid surface slab and a 150 mm tall matte white ceramic vessel bowl reaching the identical 850 mm rim line, paired with a wall-mounted mixer faucet positioned 150 mm above the rim and a lowered 400 mm P-trap stub-out. Soft warm architectural gray background, clean subtle measurement ticks in charcoal and slate blue, small brushed steel corner plate marked 'XC Bath', crisp technical editorial illustration, no competitor trademarks, no watermarks, 16:9 aspect ratio.
+```
+
+---
