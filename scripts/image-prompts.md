@@ -125,3 +125,34 @@ Photorealistic 16:9 architectural studio elevation drawing rendered with clean m
 ```
 
 ---
+
+## Duravit vs. Villeroy & Boch: European Bathtub and Vanity Design
+- **发布时间**: 2027-01-01T10:05:02.310Z
+- **生成模型**: `Pro`
+- **文章 Slug**: `duravit-vs-villeroy-boch-european-bathtub-vanity-design`
+- **图片总计**: 1 张封面图 + 2 张正文配图（16:9）
+
+### 封面图：`duravit-vs-villeroy-boch-european-bathtub-vanity-design.jpg`
+- **保存路径**: `src/assets/images/blog/duravit-vs-villeroy-boch-european-bathtub-vanity-design.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Wide 16:9 architectural editorial photograph of a serene European luxury master bathroom showroom contrasting two iconic design directions. Foreground left features a matte white sculpted freestanding solid surface bathtub resting on honed warm travertine floor tiles beside a minimalist floor-mounted brushed nickel bath filler. Background right showcases a wall-mounted warm smoked oak double vanity topped with ultra-thin 5 mm rimmed white ceramic rectangular basins and backlit rimless rectangular mirrors. Soft natural daylight pouring through sheer linen floor-to-ceiling curtains, crisp plaster walls in muted greige, architectural composition shot on 28mm tilt-shift lens, realistic porcelain glaze reflections and velvety matte mineral texture, subtle engraved brushed steel specification plaque on the wall base reading 'XC Bath', photorealistic, high dynamic range, no competitor logos, no trademarks, no watermarks, 16:9 aspect ratio.
+```
+
+### 正文配图 1：`durasolid-vs-quaryl-bathtub-cross-section-comparison.jpg`
+- **保存路径**: `src/assets/images/blog/durasolid-vs-quaryl-bathtub-cross-section-comparison.jpg`
+- **正文嵌入代码**: `![Architectural material cutaway comparing matte solid surface mineral cast bathtub wall thickness against quartz-acrylic composite bathtub structure](@assets/images/blog/durasolid-vs-quaryl-bathtub-cross-section-comparison.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Clean 16:9 architectural studio photography and technical cutaway display on a warm pale limestone workbench comparing two freestanding bathtub shell cross-sections side by side. Left cutaway block shows a homogeneous velvety matte white mineral cast solid surface wall with crisp rounded rim and fine-grained uniform core texture. Right cutaway block shows a glossy alpine white quartz-acrylic composite wall exhibiting a dense sparkling mineral-filled inner matrix and narrow geometric lip profile. Soft diffused directional studio lighting, neutral slate gray architectural drafting mat underneath, brass caliper resting neatly beside the samples for scale, small understated anodized aluminum label tag stamped 'ChinaBathtub' in the lower-right corner, sharp macro material clarity, photorealistic editorial style, no text paragraphs, no competitor logos, no watermarks, 16:9 aspect ratio.
+```
+
+### 正文配图 2：`european-thin-rim-ceramic-vanity-joinery-detail.jpg`
+- **保存路径**: `src/assets/images/blog/european-thin-rim-ceramic-vanity-joinery-detail.jpg`
+- **正文嵌入代码**: `![Close-up architectural detail of a 5 mm thin-rim white ceramic basin seamlessly aligned flush with a fluted oak wall-mounted bathroom vanity](@assets/images/blog/european-thin-rim-ceramic-vanity-joinery-detail.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Photorealistic 16:9 close-up architectural interior photograph highlighting precision European vanity joinery. A thin 5 mm vertical-edge glossy white ceramic countertop washbasin sits flush against a mitered walnut-veneered wall-mounted vanity front with an exact crisp 4 mm shadow-gap reveal between ceramic and cabinetry, paired with a satin brushed steel wall-mounted spout emerging from micro-cement plaster. Warm indirect under-cabinet LED strip softly illuminates the matte fluted drawer faces and honed limestone wall slab below. Captured at shallow architectural depth of field on a 50mm lens, authentic tactile detail on wood grain, beveled edges, and fired ceramic glaze, subtle stainless corner badge marked 'XC Bath' inside the lower drawer edge frame, zero competitor branding, no watermarks, 16:9 aspect ratio.
+```
+
+---
