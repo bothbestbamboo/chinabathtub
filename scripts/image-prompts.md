@@ -125,3 +125,34 @@ Photorealistic 16:9 close-up architectural interior photograph highlighting prec
 ```
 
 ---
+
+## Sliding vs. Pivot Shower Doors: Space Clearance and Track Guide
+- **发布时间**: 2027-01-02T10:10:45.725Z
+- **生成模型**: `Pro`
+- **文章 Slug**: `sliding-vs-pivot-shower-doors-space-clearance-track-guide`
+- **图片总计**: 1 张封面图 + 2 张正文配图（16:9）
+
+### 封面图：`sliding-vs-pivot-shower-doors-space-clearance-track-guide.jpg`
+- **保存路径**: `src/assets/images/blog/sliding-vs-pivot-shower-doors-space-clearance-track-guide.jpg`
+- **英文生图提示词 (16:9)**:
+```text
+Wide architectural interior photograph of a bright luxury modern bathroom showroom featuring two side-by-side tempered glass shower enclosures mounted against large-format honed limestone walls: on the left, a sleek top-hung frameless sliding shower door with brushed 304 stainless steel overhead tubular rail and minimal recessed floor guide; on the right, a clear 8mm frameless pivot shower door with top-and-bottom brushed stainless steel pivot blocks opened slightly outward showing clear walkway clearance beside a compact matte white stone vanity. Subtle laser-etched XC Bath logo on the lower corner of the fixed glass panel. Natural diffused daylight from a high clerestory window, clean architectural composition, crisp focus, no text overlay, no watermark, 16:9 widescreen aspect ratio
+```
+
+### 正文配图 1：`sliding-vs-pivot-shower-door-clearance-layout-plan.jpg`
+- **保存路径**: `src/assets/images/blog/sliding-vs-pivot-shower-door-clearance-layout-plan.jpg`
+- **正文嵌入代码**: `![Elevated three-quarter architectural view illustrating a narrow bathroom vanity adjacent to a zero-swing sliding shower enclosure versus outward pivot door arc clearance](@assets/images/blog/sliding-vs-pivot-shower-door-clearance-layout-plan.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Elevated three-quarter photorealistic architectural photograph inside a contemporary compact boutique hotel bathroom demonstrating shower door space clearance: a frameless glass sliding shower enclosure fitted parallel to a wall-hung oak vanity with a narrow walkway where a swinging door would collide, clean porcelain floor tiles with linear stainless floor drain visible inside the enclosure, minimalist matte white stone tray with low 30 mm threshold, soft neutral daylight, crisp straight vertical lines, subtle XC Bath branding etched on glass corner, no text overlay, no labels, no watermark, 16:9 widescreen aspect ratio
+```
+
+### 正文配图 2：`shower-door-overhead-roller-rail-vs-pivot-hinge-detail.jpg`
+- **保存路径**: `src/assets/images/blog/shower-door-overhead-roller-rail-vs-pivot-hinge-detail.jpg`
+- **正文嵌入代码**: `![Close-up detail of brushed 304 stainless steel overhead sliding shower door roller carriage and anti-jump pin next to heavy tempered glass edge and low-profile drain track](@assets/images/blog/shower-door-overhead-roller-rail-vs-pivot-hinge-detail.jpg)`
+- **英文生图提示词 (16:9)**:
+```text
+Sharp close-up architectural hardware macro photograph showing a brushed 304 stainless steel top-hung sliding shower door roller wheel carriage with dark gray POM wheel rim and sealed ball bearing riding cleanly along a solid rectangular stainless steel track mounted to 10mm low-iron tempered safety glass, neutral cool daylight reflecting softly across matte honed travertine bathroom tile background, shallow depth of field focusing tightly on precision CNC-machined fasteners and nylon bushing tolerances, subtle ChinaBathtub stamped mark on inner stainless bracket edge, photorealistic product engineering photography, no text overlay, no watermark, 16:9 widescreen aspect ratio
+```
+
+---
